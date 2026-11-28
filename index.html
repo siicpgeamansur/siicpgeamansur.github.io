@@ -27,7 +27,6 @@
             --shadow-hover: 0 12px 24px -6px rgba(0, 112, 184, 0.16);
         }
 
-        /* Vrai mode sombre pur (#000000) */
         [data-theme="dark"] {
             --ggb-blue: #3898EC;
             --ggb-blue-dark: #60A5FA;
@@ -46,15 +45,8 @@
             --shadow-hover: 0 12px 24px -6px rgba(0, 0, 0, 0.9);
         }
 
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
 
         body {
             font-family: 'Source Sans 3', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -64,13 +56,8 @@
             transition: background-color 0.2s ease, color 0.2s ease;
         }
 
-        .container {
-            max-width: 1240px;
-            margin: 0 auto;
-            padding: 0 1.5rem;
-        }
+        .container { max-width: 1240px; margin: 0 auto; padding: 0 1.5rem; }
 
-        /* ==================== NAVBAR ==================== */
         .navbar {
             background-color: var(--bg-surface);
             border-bottom: 2px solid var(--active-theme-color);
@@ -81,643 +68,189 @@
             transition: border-color 0.25s ease;
         }
 
-        .navbar .container {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            min-height: 76px;
-            gap: 1rem;
-        }
+        .navbar .container { display: flex; justify-content: space-between; align-items: center; min-height: 76px; gap: 1rem; }
 
-        .brand {
-            display: flex;
-            align-items: center;
-            gap: 0.85rem;
-            text-decoration: none;
-            color: var(--text-main);
-            flex-shrink: 0;
-        }
+        .brand { display: flex; align-items: center; gap: 0.85rem; text-decoration: none; color: var(--text-main); flex-shrink: 0; }
+        .brand-logo { width: 40px; height: 40px; flex-shrink: 0; }
+        .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
+        .brand-title { font-size: 1.15rem; font-weight: 800; letter-spacing: -0.01em; color: var(--text-main); }
+        .brand-sub { font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--active-theme-color); transition: color 0.25s ease; }
 
-        .brand-logo {
-            width: 40px;
-            height: 40px;
-            flex-shrink: 0;
-        }
-
-        .brand-text {
-            display: flex;
-            flex-direction: column;
-            line-height: 1.15;
-        }
-
-        .brand-title {
-            font-size: 1.15rem;
-            font-weight: 800;
-            letter-spacing: -0.01em;
-            color: var(--text-main);
-        }
-
-        .brand-sub {
-            font-size: 0.75rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.06em;
-            color: var(--active-theme-color);
-            transition: color 0.25s ease;
-        }
-
-        /* Centre de la navbar */
-        .nav-center {
-            display: flex;
-            align-items: center;
-            gap: 0.45rem;
-            flex-wrap: wrap;
-            justify-content: center;
-        }
+        .nav-center { display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap; justify-content: center; }
 
         .nav-link {
-            background: none;
-            border: none;
-            font-family: inherit;
-            font-size: 0.92rem;
-            font-weight: 700;
-            color: var(--text-secondary);
-            padding: 0.5rem 0.9rem;
-            border-radius: 7px;
-            cursor: pointer;
-            transition: all 0.15s ease;
+            background: none; border: none; font-family: inherit; font-size: 0.92rem; font-weight: 700;
+            color: var(--text-secondary); padding: 0.5rem 0.9rem; border-radius: 7px; cursor: pointer; transition: all 0.15s ease;
         }
+        .nav-link:hover, .nav-link.active { color: var(--active-theme-color); background-color: var(--bg-subtle); }
 
-        .nav-link:hover, .nav-link.active {
-            color: var(--active-theme-color);
-            background-color: var(--bg-subtle);
-        }
-
-        /* Menus déroulants SII & ITC corrigés (sans espace mort) */
-        .dropdown {
-            position: relative;
-            display: inline-block;
-            padding-bottom: 4px; /* Zone tampon invisible mais connectée */
-            margin-bottom: -4px;
-        }
+        .dropdown { position: relative; display: inline-block; padding-bottom: 4px; margin-bottom: -4px; }
 
         .dropdown-content {
-            display: none;
-            position: absolute;
-            top: 100%;
-            left: 0;
-            background-color: var(--bg-surface);
-            min-width: 270px;
-            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.16);
-            border: 1px solid var(--border-color);
-            border-radius: 10px;
-            z-index: 200;
-            padding: 0.45rem;
-            margin-top: 0px; /* Collé au conteneur */
+            display: none; position: absolute; top: 100%; left: 0; background-color: var(--bg-surface);
+            min-width: 270px; box-shadow: 0 12px 28px rgba(0, 0, 0, 0.16); border: 1px solid var(--border-color);
+            border-radius: 10px; z-index: 200; padding: 0.45rem; margin-top: 0px;
         }
-
-        [data-theme="dark"] .dropdown-content {
-            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.95);
-        }
+        [data-theme="dark"] .dropdown-content { box-shadow: 0 12px 28px rgba(0, 0, 0, 0.95); }
 
         .dropdown-content button {
-            width: 100%;
-            text-align: left;
-            background: none;
-            border: none;
-            padding: 0.6rem 0.85rem;
-            border-radius: 6px;
-            font-family: inherit;
-            font-size: 0.88rem;
-            font-weight: 600;
-            color: var(--text-secondary);
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            gap: 0.6rem;
-            transition: all 0.15s ease;
+            width: 100%; text-align: left; background: none; border: none; padding: 0.6rem 0.85rem; border-radius: 6px;
+            font-family: inherit; font-size: 0.88rem; font-weight: 600; color: var(--text-secondary); cursor: pointer;
+            display: flex; align-items: center; gap: 0.6rem; transition: all 0.15s ease;
         }
-
-        .dropdown-content button .swatch {
-            width: 10px;
-            height: 10px;
-            border-radius: 50%;
-            flex-shrink: 0;
-        }
-
-        .dropdown-content button:hover {
-            background-color: var(--bg-subtle);
-            color: var(--text-main);
-        }
-
-        .dropdown:hover .dropdown-content {
-            display: block;
-        }
+        .dropdown-content button .swatch { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+        .dropdown-content button:hover { background-color: var(--bg-subtle); color: var(--text-main); }
+        .dropdown:hover .dropdown-content { display: block; }
 
         .nav-github-link {
-            font-size: 0.85rem;
-            font-weight: 600;
-            color: var(--text-muted);
-            text-decoration: none;
-            padding: 0.45rem 0.75rem;
-            border-radius: 6px;
-            border: 1px dashed var(--border-color);
-            transition: all 0.15s;
-            white-space: nowrap;
+            font-size: 0.85rem; font-weight: 600; color: var(--text-muted); text-decoration: none;
+            padding: 0.45rem 0.75rem; border-radius: 6px; border: 1px dashed var(--border-color); transition: all 0.15s; white-space: nowrap;
         }
+        .nav-github-link:hover { color: var(--active-theme-color); border-color: var(--active-theme-color); background-color: var(--bg-subtle); }
 
-        .nav-github-link:hover {
-            color: var(--active-theme-color);
-            border-color: var(--active-theme-color);
-            background-color: var(--bg-subtle);
-        }
-
-        /* Droite de la navbar */
-        .nav-right {
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-            flex-shrink: 0;
-        }
+        .nav-right { display: flex; align-items: center; gap: 0.75rem; flex-shrink: 0; }
 
         .nav-search {
-            display: flex;
-            align-items: center;
-            background: var(--bg-subtle);
-            border: 1px solid var(--border-color);
-            border-radius: 8px;
-            padding: 0.32rem 0.65rem;
-            width: 210px;
-            transition: border-color 0.15s, width 0.2s;
+            display: flex; align-items: center; background: var(--bg-subtle); border: 1px solid var(--border-color);
+            border-radius: 8px; padding: 0.32rem 0.65rem; width: 210px; transition: border-color 0.15s, width 0.2s;
         }
-
-        .nav-search:focus-within {
-            border-color: var(--active-theme-color);
-            width: 260px;
-            background: var(--bg-surface);
-        }
-
-        .nav-search svg {
-            width: 16px;
-            height: 16px;
-            color: var(--text-muted);
-            flex-shrink: 0;
-            margin-right: 0.4rem;
-        }
-
-        .nav-search input {
-            border: none;
-            outline: none;
-            width: 100%;
-            font-family: inherit;
-            font-size: 0.88rem;
-            color: var(--text-main);
-            background: transparent;
-        }
+        .nav-search:focus-within { border-color: var(--active-theme-color); width: 260px; background: var(--bg-surface); }
+        .nav-search svg { width: 16px; height: 16px; color: var(--text-muted); flex-shrink: 0; margin-right: 0.4rem; }
+        .nav-search input { border: none; outline: none; width: 100%; font-family: inherit; font-size: 0.88rem; color: var(--text-main); background: transparent; }
 
         .theme-toggle {
-            background: var(--bg-subtle);
-            border: 1px solid var(--border-color);
-            color: var(--text-main);
-            width: 36px;
-            height: 36px;
-            border-radius: 8px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            cursor: pointer;
-            font-size: 1rem;
-            transition: border-color 0.15s;
+            background: var(--bg-subtle); border: 1px solid var(--border-color); color: var(--text-main);
+            width: 36px; height: 36px; border-radius: 8px; display: flex; align-items: center; justify-content: center;
+            cursor: pointer; font-size: 1rem; transition: border-color 0.15s;
         }
+        .theme-toggle:hover { border-color: var(--active-theme-color); }
 
-        .theme-toggle:hover {
-            border-color: var(--active-theme-color);
-        }
-
-        /* ==================== BANNIÈRE DE THÉMATIQUE COLORÉE ==================== */
-        .theme-hero {
-            display: none;
-            padding: 2rem 0;
-            color: #FFFFFF;
-            margin-bottom: 0.5rem;
-            transition: background 0.25s ease;
-        }
-
-        .theme-hero.visible {
-            display: block;
-        }
-
-        .theme-hero-inner {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 1.25rem;
-        }
-
+        .theme-hero { display: none; padding: 2rem 0; color: #FFFFFF; margin-bottom: 0.5rem; transition: background 0.25s ease; }
+        .theme-hero.visible { display: block; }
+        .theme-hero-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.25rem; }
         .theme-hero-kicker {
-            display: inline-block;
-            font-size: 0.78rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            background: rgba(255, 255, 255, 0.2);
-            padding: 0.2rem 0.65rem;
-            border-radius: 999px;
-            margin-bottom: 0.5rem;
+            display: inline-block; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em;
+            background: rgba(255, 255, 255, 0.2); padding: 0.2rem 0.65rem; border-radius: 999px; margin-bottom: 0.5rem;
         }
-
-        .theme-hero h1 {
-            font-size: 1.85rem;
-            font-weight: 800;
-            letter-spacing: -0.02em;
-            line-height: 1.2;
-        }
-
-        .theme-hero p {
-            font-size: 1rem;
-            opacity: 0.92;
-            margin-top: 0.35rem;
-            max-width: 720px;
-        }
+        .theme-hero h1 { font-size: 1.85rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; }
+        .theme-hero p { font-size: 1rem; opacity: 0.92; margin-top: 0.35rem; max-width: 720px; }
 
         .back-home-btn {
-            background: rgba(255, 255, 255, 0.16);
-            border: 1px solid rgba(255, 255, 255, 0.45);
-            color: #FFFFFF;
-            font-family: inherit;
-            font-size: 0.88rem;
-            font-weight: 700;
-            padding: 0.55rem 1rem;
-            border-radius: 8px;
-            cursor: pointer;
-            transition: background 0.15s ease;
-            white-space: nowrap;
+            background: rgba(255, 255, 255, 0.16); border: 1px solid rgba(255, 255, 255, 0.45); color: #FFFFFF;
+            font-family: inherit; font-size: 0.88rem; font-weight: 700; padding: 0.55rem 1rem; border-radius: 8px;
+            cursor: pointer; transition: background 0.15s ease; white-space: nowrap;
         }
+        .back-home-btn:hover { background: rgba(255, 255, 255, 0.28); }
 
-        .back-home-btn:hover {
-            background: rgba(255, 255, 255, 0.28);
-        }
-
-        /* ==================== BARRE DE FILTRAGE & RÉSULTATS ==================== */
         .filter-toolbar {
-            padding: 1.5rem 0 0.5rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 1rem;
-            border-bottom: 1px solid var(--border-color);
-            margin-bottom: 2rem;
+            padding: 1.5rem 0 0.5rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
+            gap: 1rem; border-bottom: 1px solid var(--border-color); margin-bottom: 2rem;
         }
-
-        .level-filters {
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
-
+        .level-filters { display: flex; align-items: center; gap: 0.5rem; }
         .level-btn {
-            background: var(--bg-surface);
-            border: 1px solid var(--border-color);
-            color: var(--text-secondary);
-            font-family: inherit;
-            font-size: 0.82rem;
-            font-weight: 600;
-            padding: 0.35rem 0.8rem;
-            border-radius: 6px;
-            cursor: pointer;
-            transition: all 0.15s ease;
+            background: var(--bg-surface); border: 1px solid var(--border-color); color: var(--text-secondary);
+            font-family: inherit; font-size: 0.82rem; font-weight: 600; padding: 0.35rem 0.8rem; border-radius: 6px;
+            cursor: pointer; transition: all 0.15s ease;
         }
+        .level-btn:hover, .level-btn.active { background: var(--active-theme-color); border-color: var(--active-theme-color); color: #FFFFFF; }
+        .results-info { font-size: 0.9rem; color: var(--text-muted); font-weight: 500; }
 
-        .level-btn:hover, .level-btn.active {
-            background: var(--active-theme-color);
-            border-color: var(--active-theme-color);
-            color: #FFFFFF;
-        }
-
-        .results-info {
-            font-size: 0.9rem;
-            color: var(--text-muted);
-            font-weight: 500;
-        }
-
-        /* ==================== CATALOG SECTIONS ==================== */
-        main {
-            padding: 0.5rem 0 4.5rem;
-        }
-
-        .domain-block {
-            margin-bottom: 3.5rem;
-        }
-
+        main { padding: 0.5rem 0 4.5rem; }
+        .domain-block { margin-bottom: 3.5rem; }
         .domain-banner {
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-end;
-            flex-wrap: wrap;
-            gap: 1rem;
-            margin-bottom: 1.5rem;
-            padding-bottom: 0.85rem;
-            border-bottom: 1px solid var(--border-color);
+            display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 1rem;
+            margin-bottom: 1.5rem; padding-bottom: 0.85rem; border-bottom: 1px solid var(--border-color);
         }
-
-        .domain-title-wrap {
-            border-left: 5px solid var(--active-theme-color);
-            padding-left: 1rem;
-        }
-
+        .domain-title-wrap { border-left: 5px solid var(--active-theme-color); padding-left: 1rem; }
         .domain-kicker {
-            display: block;
-            font-size: 0.78rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            color: var(--active-theme-color);
-            margin-bottom: 0.15rem;
+            display: block; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em;
+            color: var(--active-theme-color); margin-bottom: 0.15rem;
         }
-
-        .domain-banner h2 {
-            font-size: 1.55rem;
-            font-weight: 800;
-            color: var(--text-main);
-            letter-spacing: -0.015em;
-        }
-
-        .domain-banner p {
-            color: var(--text-secondary);
-            font-size: 0.95rem;
-            margin-top: 0.2rem;
-        }
+        .domain-banner h2 { font-size: 1.55rem; font-weight: 800; color: var(--text-main); letter-spacing: -0.015em; }
+        .domain-banner p { color: var(--text-secondary); font-size: 0.95rem; margin-top: 0.2rem; }
 
         .repo-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.4rem;
-            padding: 0.4rem 0.85rem;
-            border-radius: 6px;
-            border: 1px solid var(--border-color);
-            background: var(--bg-surface);
-            color: var(--text-main);
-            text-decoration: none;
-            font-size: 0.84rem;
-            font-weight: 600;
-            transition: all 0.15s ease;
+            display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.4rem 0.85rem; border-radius: 6px;
+            border: 1px solid var(--border-color); background: var(--bg-surface); color: var(--text-main);
+            text-decoration: none; font-size: 0.84rem; font-weight: 600; transition: all 0.15s ease;
         }
+        .repo-btn:hover { border-color: var(--active-theme-color); color: var(--active-theme-color); }
 
-        .repo-btn:hover {
-            border-color: var(--active-theme-color);
-            color: var(--active-theme-color);
-        }
-
-        .sub-group {
-            margin-bottom: 2rem;
-        }
-
+        .sub-group { margin-bottom: 2rem; }
         .sub-group-title {
-            font-size: 1.08rem;
-            font-weight: 700;
-            color: var(--text-main);
-            margin-bottom: 0.9rem;
-            display: flex;
-            align-items: center;
-            gap: 0.6rem;
+            font-size: 1.08rem; font-weight: 700; color: var(--text-main); margin-bottom: 0.9rem;
+            display: flex; align-items: center; gap: 0.6rem;
         }
+        .sub-group-title span.dot { width: 8px; height: 8px; border-radius: 50%; background-color: var(--active-theme-color); }
 
-        .sub-group-title span.dot {
-            width: 8px;
-            height: 8px;
-            border-radius: 50%;
-            background-color: var(--active-theme-color);
-        }
-
-        /* ==================== CARTES INTERACTIVES ==================== */
-        .cards-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(305px, 1fr));
-            gap: 1.1rem;
-        }
+        .cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(305px, 1fr)); gap: 1.1rem; }
 
         .sim-card {
-            background: var(--bg-surface);
-            border: 1px solid var(--border-color);
-            border-top: 3px solid var(--card-accent, var(--ggb-blue));
-            border-radius: 10px;
-            padding: 1.15rem 1.25rem;
-            text-decoration: none;
-            color: inherit;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            box-shadow: var(--shadow-card);
-            transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+            background: var(--bg-surface); border: 1px solid var(--border-color);
+            border-top: 3px solid var(--card-accent, var(--ggb-blue)); border-radius: 10px; padding: 1.15rem 1.25rem;
+            text-decoration: none; color: inherit; display: flex; flex-direction: column; justify-content: space-between;
+            box-shadow: var(--shadow-card); transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
         }
+        .sim-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); border-color: var(--card-accent, var(--ggb-blue)); }
 
-        .sim-card:hover {
-            transform: translateY(-3px);
-            box-shadow: var(--shadow-hover);
-            border-color: var(--card-accent, var(--ggb-blue));
-        }
-
-        .sim-card-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-            gap: 0.65rem;
-            margin-bottom: 0.5rem;
-        }
-
-        .sim-card-title {
-            font-size: 1.05rem;
-            font-weight: 700;
-            color: var(--text-main);
-            line-height: 1.3;
-            transition: color 0.15s;
-        }
-
-        .sim-card:hover .sim-card-title {
-            color: var(--card-accent, var(--ggb-blue));
-        }
-
-        .sim-card-meta {
-            display: flex;
-            align-items: center;
-            gap: 0.4rem;
-            flex-shrink: 0;
-        }
+        .sim-card-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.65rem; margin-bottom: 0.5rem; }
+        .sim-card-title { font-size: 1.05rem; font-weight: 700; color: var(--text-main); line-height: 1.3; transition: color 0.15s; }
+        .sim-card:hover .sim-card-title { color: var(--card-accent, var(--ggb-blue)); }
+        .sim-card-meta { display: flex; align-items: center; gap: 0.4rem; flex-shrink: 0; }
 
         .badge-discipline {
-            font-size: 0.7rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            padding: 0.15rem 0.4rem;
-            border-radius: 4px;
-            background: var(--bg-subtle);
-            color: var(--text-secondary);
+            font-size: 0.7rem; font-weight: 700; text-transform: uppercase; padding: 0.15rem 0.4rem; border-radius: 4px;
+            background: var(--bg-subtle); color: var(--text-secondary);
         }
-
-        .badge-discipline.sii {
-            background: rgba(0, 112, 184, 0.1);
-            color: #0070B8;
-        }
-
-        .badge-discipline.itc {
-            background: rgba(230, 81, 0, 0.1);
-            color: #E65100;
-        }
+        .badge-discipline.sii { background: rgba(0, 112, 184, 0.1); color: #0070B8; }
+        .badge-discipline.itc { background: rgba(230, 81, 0, 0.1); color: #E65100; }
 
         .badge-level {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 0.72rem;
-            font-weight: 500;
-            padding: 0.15rem 0.45rem;
-            border-radius: 4px;
-            background: var(--bg-subtle);
-            color: var(--text-secondary);
-            white-space: nowrap;
+            font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; font-weight: 500; padding: 0.15rem 0.45rem;
+            border-radius: 4px; background: var(--bg-subtle); color: var(--text-secondary); white-space: nowrap;
         }
 
-        .sim-card-desc {
-            font-size: 0.9rem;
-            color: var(--text-secondary);
-            line-height: 1.45;
-        }
+        .sim-card-desc { font-size: 0.9rem; color: var(--text-secondary); line-height: 1.45; }
 
         .sim-card-action {
-            margin-top: 1rem;
-            padding-top: 0.65rem;
-            border-top: 1px solid var(--bg-subtle);
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            font-size: 0.84rem;
-            font-weight: 700;
+            margin-top: 1rem; padding-top: 0.65rem; border-top: 1px solid var(--bg-subtle); display: flex;
+            align-items: center; justify-content: space-between; font-size: 0.84rem; font-weight: 700;
             color: var(--card-accent, var(--ggb-blue));
         }
-
-        .sim-card-action svg {
-            width: 15px;
-            height: 15px;
-            transition: transform 0.15s ease;
-        }
-
-        .sim-card:hover .sim-card-action svg {
-            transform: translateX(4px);
-        }
+        .sim-card-action svg { width: 15px; height: 15px; transition: transform 0.15s ease; }
+        .sim-card:hover .sim-card-action svg { transform: translateX(4px); }
 
         .empty-msg {
-            display: none;
-            text-align: center;
-            padding: 3.5rem 1.5rem;
-            background: var(--bg-surface);
-            border: 1px dashed var(--border-color);
-            border-radius: 12px;
-            color: var(--text-secondary);
+            display: none; text-align: center; padding: 3.5rem 1.5rem; background: var(--bg-surface);
+            border: 1px dashed var(--border-color); border-radius: 12px; color: var(--text-secondary);
         }
-
         .empty-msg button {
-            margin-top: 1rem;
-            background: var(--active-theme-color);
-            color: #FFFFFF;
-            border: none;
-            padding: 0.55rem 1.1rem;
-            border-radius: 7px;
-            font-family: inherit;
-            font-size: 0.9rem;
-            font-weight: 700;
-            cursor: pointer;
+            margin-top: 1rem; background: var(--active-theme-color); color: #FFFFFF; border: none;
+            padding: 0.55rem 1.1rem; border-radius: 7px; font-family: inherit; font-size: 0.9rem; font-weight: 700; cursor: pointer;
         }
 
-        /* ==================== FOOTER ==================== */
-        footer {
-            background-color: var(--bg-surface);
-            color: var(--text-secondary);
-            padding: 2.75rem 0 2rem;
-            border-top: 1px solid var(--border-color);
-        }
+        footer { background-color: var(--bg-surface); color: var(--text-secondary); padding: 2.75rem 0 2rem; border-top: 1px solid var(--border-color); }
+        .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 2.5rem; padding-bottom: 2rem; border-bottom: 1px solid var(--border-color); }
+        .footer-title { color: var(--text-main); font-size: 1.05rem; font-weight: 700; margin-bottom: 0.75rem; }
+        .footer-text { font-size: 0.9rem; color: var(--text-muted); line-height: 1.6; }
+        .footer-links { list-style: none; display: flex; flex-direction: column; gap: 0.45rem; font-size: 0.9rem; }
+        .footer-links a { color: var(--text-secondary); text-decoration: none; transition: color 0.15s; }
+        .footer-links a:hover { color: var(--ggb-blue); }
+        .footer-bottom { padding-top: 1.5rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; font-size: 0.84rem; color: var(--text-muted); }
 
-        .footer-grid {
-            display: grid;
-            grid-template-columns: 1.5fr 1fr 1fr;
-            gap: 2.5rem;
-            padding-bottom: 2rem;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .footer-title {
-            color: var(--text-main);
-            font-size: 1.05rem;
-            font-weight: 700;
-            margin-bottom: 0.75rem;
-        }
-
-        .footer-text {
-            font-size: 0.9rem;
-            color: var(--text-muted);
-            line-height: 1.6;
-        }
-
-        .footer-links {
-            list-style: none;
-            display: flex;
-            flex-direction: column;
-            gap: 0.45rem;
-            font-size: 0.9rem;
-        }
-
-        .footer-links a {
-            color: var(--text-secondary);
-            text-decoration: none;
-            transition: color 0.15s;
-        }
-
-        .footer-links a:hover {
-            color: var(--ggb-blue);
-        }
-
-        .footer-bottom {
-            padding-top: 1.5rem;
-            display: flex;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 1rem;
-            font-size: 0.84rem;
-            color: var(--text-muted);
-        }
-
-        .hidden {
-            display: none !important;
-        }
+        .hidden { display: none !important; }
 
         @media (max-width: 1050px) {
-            .navbar .container {
-                flex-direction: column;
-                padding-top: 0.75rem;
-                padding-bottom: 0.75rem;
-                gap: 0.75rem;
-            }
-            .nav-center {
-                width: 100%;
-                justify-content: center;
-            }
-            .nav-right {
-                width: 100%;
-                justify-content: space-between;
-            }
-            .nav-search {
-                flex-grow: 1;
-                max-width: none;
-            }
-            .footer-grid {
-                grid-template-columns: 1fr;
-                gap: 1.5rem;
-            }
+            .navbar .container { flex-direction: column; padding-top: 0.75rem; padding-bottom: 0.75rem; gap: 0.75rem; }
+            .nav-center { width: 100%; justify-content: center; }
+            .nav-right { width: 100%; justify-content: space-between; }
+            .nav-search { flex-grow: 1; max-width: none; }
+            .footer-grid { grid-template-columns: 1fr; gap: 1.5rem; }
         }
     </style>
 </head>
 <body>
 
-    <!-- Barre de navigation supérieure -->
     <header class="navbar">
         <div class="container">
             <a href="#" class="brand" onclick="selectFilter('all'); return false;">
@@ -736,11 +269,9 @@
                 </div>
             </a>
 
-            <!-- Bandeau : Tout, SII, ITC, Gestion CPGE -->
             <nav class="nav-center" aria-label="Navigation principale">
                 <button class="nav-link active" id="btn-all" onclick="selectFilter('all')">Tout</button>
 
-                <!-- Menu déroulant SII (Tons froids et techniques : Bleus, Cyan, Émeraude, Violet) -->
                 <div class="dropdown">
                     <button class="nav-link" id="btn-sii" onclick="selectFilter('sii')">SII ▾</button>
                     <div class="dropdown-content">
@@ -755,7 +286,6 @@
                     </div>
                 </div>
 
-                <!-- Menu déroulant ITC (Tons chauds & informatiques : Oranges, Cuivres, Briques, Pourpres) -->
                 <div class="dropdown">
                     <button class="nav-link" id="btn-itc" onclick="selectFilter('itc')">ITC ▾</button>
                     <div class="dropdown-content">
@@ -773,7 +303,6 @@
                 <a class="nav-github-link" href="https://github.com/siicpgeamansur" target="_blank" rel="noopener">GitHub ↗</a>
             </nav>
 
-            <!-- Recherche & Mode sombre -->
             <div class="nav-right">
                 <div class="nav-search">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
@@ -790,7 +319,6 @@
         </div>
     </header>
 
-    <!-- Bandeau coloré dynamique lorsqu'une thématique est sélectionnée -->
     <section class="theme-hero" id="themeHero">
         <div class="container theme-hero-inner">
             <div>
@@ -802,10 +330,8 @@
         </div>
     </section>
 
-    <!-- Contenu principal -->
     <main class="container">
 
-        <!-- Barre de filtres avancés (Niveau & Compteur) -->
         <div class="filter-toolbar">
             <div class="level-filters">
                 <span style="font-size: 0.85rem; font-weight: 700; color: var(--text-secondary); margin-right: 0.25rem;">Niveau :</span>
@@ -814,7 +340,7 @@
                 <button class="level-btn" data-level="2" onclick="selectLevel('2')">2e année</button>
             </div>
             <div class="results-info">
-                <span id="resultCounter">68 ressources affichées</span> • <span style="font-size: 0.82rem;">PCSI • PSI • MPSI • MP</span>
+                <span id="resultCounter">71 ressources affichées</span> • <span style="font-size: 0.82rem;">PCSI • PSI • MPSI • MP</span>
             </div>
         </div>
 
@@ -845,10 +371,10 @@
                     <a class="sim-card" href="https://siicpgeamansur.github.io/mecanique/figures_geometrales.html" data-lvl="1">
                         <div>
                             <div class="sim-card-header">
-                                <span class="sim-card-title">Figures géométrales</span>
+                                <span class="sim-card-title">Figures géométriques</span>
                                 <div class="sim-card-meta"><span class="badge-discipline sii">SII</span><span class="badge-level">1re année</span></div>
                             </div>
-                            <p class="sim-card-desc">Visualiser et s'entraîner à manipuler les figures géométrales et leurs projections.</p>
+                            <p class="sim-card-desc">Visualiser et s'entraîner à manipuler les figures géométriques et leurs projections.</p>
                         </div>
                         <div class="sim-card-action"><span>Lancer la simulation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
                     </a>
@@ -858,7 +384,7 @@
                                 <span class="sim-card-title">Loi entrée-sortie</span>
                                 <div class="sim-card-meta"><span class="badge-discipline sii">SII</span><span class="badge-level">1re année</span></div>
                             </div>
-                            <p class="sim-card-desc">Visualiser et s'entraîner aux lois entrée-sortie des mécanismes.</p>
+                            <p class="sim-card-desc">Visualiser et s'entraîner aux lois entrée-sortie.</p>
                         </div>
                         <div class="sim-card-action"><span>Lancer la simulation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
                     </a>
@@ -884,7 +410,7 @@
                                 <span class="sim-card-title">Champ vectoriel d'un torseur</span>
                                 <div class="sim-card-meta"><span class="badge-discipline sii">SII</span><span class="badge-level">1re année</span></div>
                             </div>
-                            <p class="sim-card-desc">Visualiser le champ vectoriel associé à un torseur en tout point de l'espace.</p>
+                            <p class="sim-card-desc">Visualiser le champ vectoriel associé à un torseur.</p>
                         </div>
                         <div class="sim-card-action"><span>Lancer la simulation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
                     </a>
@@ -900,7 +426,7 @@
                                 <span class="sim-card-title">Bras robotisé 2R</span>
                                 <div class="sim-card-meta"><span class="badge-discipline sii">SII</span><span class="badge-level">1re année</span></div>
                             </div>
-                            <p class="sim-card-desc">Animation de deux bras en liaison pivot : modification des longueurs et positions angulaires pour visualiser la zone inaccessible.</p>
+                            <p class="sim-card-desc">Animation de deux bras en liaison pivot entre eux, l'un étant en liaison pivot avec le bâti. Modification des longueurs des bras et des positions angulaires des pivots pour visualiser la zone inaccessible.</p>
                         </div>
                         <div class="sim-card-action"><span>Lancer la simulation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
                     </a>
@@ -910,7 +436,7 @@
                                 <span class="sim-card-title">Roulement sans glissement</span>
                                 <div class="sim-card-meta"><span class="badge-discipline sii">SII</span><span class="badge-level">1re année</span></div>
                             </div>
-                            <p class="sim-card-desc">Animation pour comprendre le glissement et la condition de roulement sans glissement d'une roue sur le sol.</p>
+                            <p class="sim-card-desc">Comprendre le glissement et la condition de roulement sans glissement d'une roue sur le sol.</p>
                         </div>
                         <div class="sim-card-action"><span>Lancer la simulation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
                     </a>
@@ -920,7 +446,7 @@
                                 <span class="sim-card-title">Réducteurs</span>
                                 <div class="sim-card-meta"><span class="badge-discipline sii">SII</span><span class="badge-level">2e année</span></div>
                             </div>
-                            <p class="sim-card-desc">Réducteurs à train d'engrenages simples ou à train épicycloïdaux.</p>
+                            <p class="sim-card-desc">Visualiser des réducteurs à train d'engrenages simple ou à train épicycloïdal.</p>
                         </div>
                         <div class="sim-card-action"><span>Lancer la simulation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
                     </a>
@@ -930,7 +456,7 @@
                                 <span class="sim-card-title">Théorie des mécanismes</span>
                                 <div class="sim-card-meta"><span class="badge-discipline sii">SII</span><span class="badge-level">2e année</span></div>
                             </div>
-                            <p class="sim-card-desc">Degré de mobilité, hyperstatisme et détermination de la liaison équivalente.</p>
+                            <p class="sim-card-desc">Déterminer le degré de mobilité, l'hyperstatisme et la liaison équivalente d'un mécanisme.</p>
                         </div>
                         <div class="sim-card-action"><span>Lancer la simulation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
                     </a>
@@ -938,7 +464,7 @@
             </div>
 
             <div class="sub-group">
-                <h3 class="sub-group-title"><span class="dot" style="background:#0070B8;"></span>Cinétique et énergie</h3>
+                <h3 class="sub-group-title"><span class="dot" style="background:#0070B8;"></span>Cinétique et inertie</h3>
                 <div class="cards-grid">
                     <a class="sim-card" href="https://siicpgeamansur.github.io/mecanique/cinetique.html" data-lvl="2">
                         <div>
@@ -946,17 +472,23 @@
                                 <span class="sim-card-title">Matrices d'inertie et symétries</span>
                                 <div class="sim-card-meta"><span class="badge-discipline sii">SII</span><span class="badge-level">2e année</span></div>
                             </div>
-                            <p class="sim-card-desc">Comprendre comment la matrice d'inertie se simplifie selon les plans et axes de symétrie du solide.</p>
+                            <p class="sim-card-desc">Comprendre comment la matrice d'inertie se simplifie selon la géométrie du solide.</p>
                         </div>
                         <div class="sim-card-action"><span>Lancer la simulation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
                     </a>
+                </div>
+            </div>
+
+            <div class="sub-group">
+                <h3 class="sub-group-title"><span class="dot" style="background:#0070B8;"></span>Énergie cinétique et TEC</h3>
+                <div class="cards-grid">
                     <a class="sim-card" href="https://siicpgeamansur.github.io/mecanique/TEC.html" data-lvl="2">
                         <div>
                             <div class="sim-card-header">
                                 <span class="sim-card-title">Théorème de l'énergie cinétique (TEC)</span>
                                 <div class="sim-card-meta"><span class="badge-discipline sii">SII</span><span class="badge-level">2e année</span></div>
                             </div>
-                            <p class="sim-card-desc">Choisir le point pertinent où écrire le théorème de l'énergie cinétique.</p>
+                            <p class="sim-card-desc">Choisir le point où écrire le théorème de l'énergie cinétique.</p>
                         </div>
                         <div class="sim-card-action"><span>Lancer la simulation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
                     </a>
@@ -972,7 +504,7 @@
                                 <span class="sim-card-title">Arc-boutement</span>
                                 <div class="sim-card-meta"><span class="badge-discipline sii">SII</span><span class="badge-level">1re année</span></div>
                             </div>
-                            <p class="sim-card-desc">Visualiser le phénomène d'arc-boutement et les cônes de frottement.</p>
+                            <p class="sim-card-desc">Visualiser le phénomène d'arc-boutement.</p>
                         </div>
                         <div class="sim-card-action"><span>Lancer la simulation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
                     </a>
@@ -982,7 +514,7 @@
                                 <span class="sim-card-title">Poulies, courroies et palan</span>
                                 <div class="sim-card-meta"><span class="badge-discipline sii">SII</span><span class="badge-level">1re année</span></div>
                             </div>
-                            <p class="sim-card-desc">Visualiser les poulies et comprendre le principe mécanique d'un palan.</p>
+                            <p class="sim-card-desc">Visualiser les poulies et comprendre le principe du palan.</p>
                         </div>
                         <div class="sim-card-action"><span>Lancer la simulation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
                     </a>
@@ -992,7 +524,7 @@
                                 <span class="sim-card-title">Équilibrage dynamique d'un rotor</span>
                                 <div class="sim-card-meta"><span class="badge-discipline sii">SII</span><span class="badge-level">2e année</span></div>
                             </div>
-                            <p class="sim-card-desc">Visualiser l'équilibrage dynamique d'un rotor et l'annulation des actions aux paliers.</p>
+                            <p class="sim-card-desc">Visualiser l'équilibrage dynamique d'un rotor.</p>
                         </div>
                         <div class="sim-card-action"><span>Lancer la simulation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
                     </a>
@@ -1002,7 +534,37 @@
                                 <span class="sim-card-title">Équations différentielles du mouvement</span>
                                 <div class="sim-card-meta"><span class="badge-discipline sii">SII</span><span class="badge-level">2e année</span></div>
                             </div>
-                            <p class="sim-card-desc">Établir et résoudre les équations différentielles du mouvement d'un système mécanique.</p>
+                            <p class="sim-card-desc">Établir et résoudre les équations différentielles du mouvement.</p>
+                        </div>
+                        <div class="sim-card-action"><span>Lancer la simulation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+                    </a>
+                    <a class="sim-card" href="https://siicpgeamansur.github.io/mecanique/gyroscope.html" data-lvl="2">
+                        <div>
+                            <div class="sim-card-header">
+                                <span class="sim-card-title">Effets gyroscopiques</span>
+                                <div class="sim-card-meta"><span class="badge-discipline sii">SII</span><span class="badge-level">2e année</span></div>
+                            </div>
+                            <p class="sim-card-desc">Visualiser et comprendre les effets gyroscopiques.</p>
+                        </div>
+                        <div class="sim-card-action"><span>Lancer la simulation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+                    </a>
+                    <a class="sim-card" href="https://siicpgeamansur.github.io/mecanique/hydronettoyeur.html" data-lvl="1">
+                        <div>
+                            <div class="sim-card-header">
+                                <span class="sim-card-title">Hydro-nettoyeur</span>
+                                <div class="sim-card-meta"><span class="badge-discipline sii">SII</span><span class="badge-level">1re année</span></div>
+                            </div>
+                            <p class="sim-card-desc">Visualiser l'hydro-nettoyeur vu en TD.</p>
+                        </div>
+                        <div class="sim-card-action"><span>Lancer la simulation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+                    </a>
+                    <a class="sim-card" href="https://siicpgeamansur.github.io/mecanique/pertes_dynamiques.html" data-lvl="2">
+                        <div>
+                            <div class="sim-card-header">
+                                <span class="sim-card-title">Pertes dynamiques</span>
+                                <div class="sim-card-meta"><span class="badge-discipline sii">SII</span><span class="badge-level">2e année</span></div>
+                            </div>
+                            <p class="sim-card-desc">Visualiser les pertes dynamiques.</p>
                         </div>
                         <div class="sim-card-action"><span>Lancer la simulation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
                     </a>
@@ -1015,10 +577,10 @@
                     <a class="sim-card" href="https://siicpgeamansur.github.io/mecanique/trapeze_de_vitesse.html" data-lvl="2">
                         <div>
                             <div class="sim-card-header">
-                                <span class="sim-card-title">Trapèze de vitesse & dimensionnement</span>
+                                <span class="sim-card-title">Trapèze de vitesse</span>
                                 <div class="sim-card-meta"><span class="badge-discipline sii">SII</span><span class="badge-level">2e année</span></div>
                             </div>
-                            <p class="sim-card-desc">Commande en trapèze de vitesse sur un palan (moteur, réducteur, tambour, charge) : couples statique, dynamique, efficace et inertie équivalente.</p>
+                            <p class="sim-card-desc">Dimensionner un actionneur commandé en trapèze de vitesse sur l'exemple d'un palan (moteur, réducteur à deux étages, tambour, charge) : animation du cycle, couple statique de maintien, couple dynamique en accélération, inertie équivalente et vérification du moteur (couple de pic, couple efficace, vitesse, accélération maximale admissible).</p>
                         </div>
                         <div class="sim-card-action"><span>Lancer la simulation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
                     </a>
@@ -1086,7 +648,7 @@
                                 <span class="sim-card-title">Étude des pôles</span>
                                 <div class="sim-card-meta"><span class="badge-discipline sii">SII</span><span class="badge-level">2e année</span></div>
                             </div>
-                            <p class="sim-card-desc">Tracer et analyser l'influence de la position des pôles dans le plan complexe.</p>
+                            <p class="sim-card-desc">Visualiser les pôles dans le domaine complexe et temporel.</p>
                         </div>
                         <div class="sim-card-action"><span>Lancer la simulation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
                     </a>
@@ -1100,13 +662,23 @@
                         </div>
                         <div class="sim-card-action"><span>Lancer la simulation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
                     </a>
+                    <a class="sim-card" href="https://siicpgeamansur.github.io/SLCI/linearisation_matrisation_slci.html" data-lvl="2">
+                        <div>
+                            <div class="sim-card-header">
+                                <span class="sim-card-title">Linéarisation, matrisation</span>
+                                <div class="sim-card-meta"><span class="badge-discipline sii">SII</span><span class="badge-level">2e année</span></div>
+                            </div>
+                            <p class="sim-card-desc">Écriture matricielle d'un système et linéarisation autour d'un point d'équilibre.</p>
+                        </div>
+                        <div class="sim-card-action"><span>Lancer la simulation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+                    </a>
                     <a class="sim-card" href="https://siicpgeamansur.github.io/SLCI/performances.html" data-lvl="1">
                         <div>
                             <div class="sim-card-header">
                                 <span class="sim-card-title">Performances des SLCI</span>
                                 <div class="sim-card-meta"><span class="badge-discipline sii">SII</span><span class="badge-level">1re année</span></div>
                             </div>
-                            <p class="sim-card-desc">Rappels des performances (stabilité, précision, rapidité) et expérimentation des formules.</p>
+                            <p class="sim-card-desc">Rappels des performances (stabilité, précision, rapidité) et expérimentation des formules pour bien les assimiler.</p>
                         </div>
                         <div class="sim-card-action"><span>Lancer la simulation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
                     </a>
@@ -1126,7 +698,7 @@
                                 <span class="sim-card-title">Correcteurs SLCI : vision physique</span>
                                 <div class="sim-card-meta"><span class="badge-discipline sii">SII</span><span class="badge-level">2e année</span></div>
                             </div>
-                            <p class="sim-card-desc">Simulateur complet (P, I, PI, PD, PID, avance de phase) avec Bode, marges, démarche de réglage, quiz et mode examen.</p>
+                            <p class="sim-card-desc">Comprendre ce que fait chaque correcteur (P, I, PI, PD, PID, avance de phase) sur la stabilité, la précision et la rapidité. Réponse temporelle, Bode de la FTBO avec marges, démarches de réglage pas à pas, quiz et mode examen chronométré.</p>
                         </div>
                         <div class="sim-card-action"><span>Lancer la simulation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
                     </a>
@@ -1146,7 +718,7 @@
                                 <span class="sim-card-title">Correcteurs numériques</span>
                                 <div class="sim-card-meta"><span class="badge-discipline sii">SII</span><span class="badge-level">2e année</span></div>
                             </div>
-                            <p class="sim-card-desc">Discrétisation et comportement des SLCI en temps discret.</p>
+                            <p class="sim-card-desc">Les SLCI dans la vraie vie sont discrets et non continus : discrétisation et comportement en temps discret.</p>
                         </div>
                         <div class="sim-card-action"><span>Lancer la simulation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
                     </a>
@@ -1156,7 +728,7 @@
                                 <span class="sim-card-title">IA et asservissement</span>
                                 <div class="sim-card-meta"><span class="badge-discipline sii">SII</span><span class="badge-level">2e année</span></div>
                             </div>
-                            <p class="sim-card-desc">L'intelligence artificielle pour asservir des systèmes non linéaires.</p>
+                            <p class="sim-card-desc">L'IA pour asservir l'impossible : des systèmes non linéaires.</p>
                         </div>
                         <div class="sim-card-action"><span>Lancer la simulation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
                     </a>
@@ -1164,7 +736,7 @@
             </div>
 
             <div class="sub-group">
-                <h3 class="sub-group-title"><span class="dot" style="background:#673AB7;"></span>Capteurs & Actionneurs</h3>
+                <h3 class="sub-group-title"><span class="dot" style="background:#673AB7;"></span>Capteurs</h3>
                 <div class="cards-grid">
                     <a class="sim-card" href="https://siicpgeamansur.github.io/SLCI/codeur_incremental.html" data-lvl="1">
                         <div>
@@ -1172,7 +744,7 @@
                                 <span class="sim-card-title">Codeur incrémental</span>
                                 <div class="sim-card-meta"><span class="badge-discipline sii">SII</span><span class="badge-level">1re année</span></div>
                             </div>
-                            <p class="sim-card-desc">Principe de fonctionnement et chronogrammes des signaux d'un codeur incrémental.</p>
+                            <p class="sim-card-desc">Principe et signaux d'un codeur incrémental.</p>
                         </div>
                         <div class="sim-card-action"><span>Lancer la simulation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
                     </a>
@@ -1206,6 +778,12 @@
                         </div>
                         <div class="sim-card-action"><span>Lancer la simulation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
                     </a>
+                </div>
+            </div>
+
+            <div class="sub-group">
+                <h3 class="sub-group-title"><span class="dot" style="background:#673AB7;"></span>Énergie et actionneurs</h3>
+                <div class="cards-grid">
                     <a class="sim-card" href="https://siicpgeamansur.github.io/SLCI/alimentation_elec.html" data-lvl="1">
                         <div>
                             <div class="sim-card-header">
@@ -1659,7 +1237,6 @@
             </div>
         </section>
 
-        <!-- Message affiché si une thématique est vide ou si la recherche ne donne rien -->
         <div class="empty-msg" id="emptyMsg">
             <p id="emptyMsgText"><strong>Aucun simulateur trouvé</strong> pour cette sélection.</p>
             <button onclick="selectFilter('all')">Revenir à toutes les ressources</button>
@@ -1667,7 +1244,6 @@
 
     </main>
 
-    <!-- Pied de page -->
     <footer>
         <div class="container">
             <div class="footer-grid">
@@ -1701,7 +1277,6 @@
     <script>
         // ==================== CONFIGURATION DES THÉMATIQUES ====================
         const THEMES = {
-            // SII (Tons froids / techniques)
             'sii-is': {
                 discipline: 'sii',
                 kicker: 'SII — Thématique',
@@ -1766,7 +1341,6 @@
                 color: '#059669',
                 gradient: 'linear-gradient(135deg, #047857 0%, #059669 100%)'
             },
-            // ITC (Tons chauds / informatiques)
             'itc-bases': {
                 discipline: 'itc',
                 kicker: 'ITC — Thématique',
