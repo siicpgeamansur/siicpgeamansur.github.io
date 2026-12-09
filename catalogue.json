@@ -444,27 +444,11 @@
      "color": "#673AB7",
      "pages": [
       {
-       "t": "Codeur incrémental",
-       "u": "https://siicpgeamansur.github.io/SLCI/codeur_incremental.html",
+       "t": "Capteurs de position angulaire",
+       "u": "https://siicpgeamansur.github.io/SLCI/capteurs.html",
        "lvl": "1",
        "lvlLabel": "1re année",
-       "d": "Principe et signaux d'un codeur incrémental.",
-       "badge": "SII"
-      },
-      {
-       "t": "Codeur absolu",
-       "u": "https://siicpgeamansur.github.io/SLCI/codeur_absolu.html",
-       "lvl": "1",
-       "lvlLabel": "1re année",
-       "d": "Principe et codage binaire / Gray d'un codeur absolu.",
-       "badge": "SII"
-      },
-      {
-       "t": "Potentiomètre rotatif",
-       "u": "https://siicpgeamansur.github.io/SLCI/potentiometre_rotatif.html",
-       "lvl": "1",
-       "lvlLabel": "1re année",
-       "d": "Fonctionnement d'un potentiomètre rotatif comme capteur de position angulaire.",
+       "d": "Trois onglets : potentiomètre rotatif (pont diviseur, sensibilité), codeur incrémental (signaux, vitesse, quadrature) et codeur absolu (binaire et code Gray).",
        "badge": "SII"
       },
       {
