@@ -1,0 +1,1026 @@
+{
+ "themes": {
+  "sii-mecanique": {
+   "discipline": "sii",
+   "kicker": "SII — Thématique",
+   "title": "Mécanique",
+   "desc": "Cinématique, torseurs, liaisons, statique, dynamique et dimensionnement des actionneurs.",
+   "color": "#0070B8",
+   "gradient": "linear-gradient(135deg, #004E82 0%, #0070B8 100%)"
+  },
+  "sii-slci": {
+   "discipline": "sii",
+   "kicker": "SII — Thématique",
+   "title": "SLCI & Asservissements",
+   "desc": "Systèmes Linéaires Continus et Invariants, correction, instrumentation et conversion électromécanique.",
+   "color": "#673AB7",
+   "gradient": "linear-gradient(135deg, #4527A0 0%, #673AB7 100%)"
+  },
+  "sii-numerique": {
+   "discipline": "sii",
+   "kicker": "SII — Thématique",
+   "title": "Ingénierie numérique",
+   "desc": "Résolution numérique d’équations, traitement de données expérimentales et IA appliquée aux sciences de l’ingénieur.",
+   "color": "#00897B",
+   "gradient": "linear-gradient(135deg, #00695C 0%, #00897B 100%)"
+  },
+  "sii-jumeaux": {
+   "discipline": "sii",
+   "kicker": "SII — Thématique",
+   "title": "Jumeaux numériques",
+   "desc": "Simulation virtuelle interactive de systèmes pluritechnologiques de laboratoire (MaxPID, attelle CPM, CoMax, trieuse, Doshydro).",
+   "color": "#0891B2",
+   "gradient": "linear-gradient(135deg, #0E7490 0%, #0891B2 100%)"
+  },
+  "itc-bases": {
+   "discipline": "itc",
+   "kicker": "ITC — Thématique",
+   "title": "Bases de la programmation",
+   "desc": "Structures de contrôle, structures de données fondamentales, modules, images et récursivité en Python.",
+   "color": "#E65100",
+   "gradient": "linear-gradient(135deg, #BF360C 0%, #E65100 100%)"
+  },
+  "itc-algorithmique": {
+   "discipline": "itc",
+   "kicker": "ITC — Thématique",
+   "title": "Algorithmique classique",
+   "desc": "Recherche séquentielle, dichotomie, algorithmes gloutons et algorithmes de tri.",
+   "color": "#EA580C",
+   "gradient": "linear-gradient(135deg, #C2410C 0%, #EA580C 100%)"
+  },
+  "itc-complexite": {
+   "discipline": "itc",
+   "kicker": "ITC — Thématique",
+   "title": "Complexité & validation",
+   "desc": "Preuve de terminaison, correction d’algorithmes et analyse de complexité temporelle et spatiale.",
+   "color": "#B45309",
+   "gradient": "linear-gradient(135deg, #92400E 0%, #B45309 100%)"
+  },
+  "itc-donnees": {
+   "discipline": "itc",
+   "kicker": "ITC — Thématique",
+   "title": "Représentation des données",
+   "desc": "Codage binaire des entiers, flottants IEEE 754 et tables de hachage.",
+   "color": "#C2410C",
+   "gradient": "linear-gradient(135deg, #9A3412 0%, #C2410C 100%)"
+  },
+  "itc-graphes": {
+   "discipline": "itc",
+   "kicker": "ITC — Thématique",
+   "title": "Graphes & chemins",
+   "desc": "Modélisation par graphes, parcours en profondeur (DFS), en largeur (BFS), Dijkstra et A*.",
+   "color": "#9A3412",
+   "gradient": "linear-gradient(135deg, #7C2D12 0%, #9A3412 100%)"
+  },
+  "itc-bdd": {
+   "discipline": "itc",
+   "kicker": "ITC — Thématique",
+   "title": "Bases de données (SQL)",
+   "desc": "Modèle relationnel, requêtes SQL, jointures, agrégations et interaction avec Python.",
+   "color": "#0D9488",
+   "gradient": "linear-gradient(135deg, #0F766E 0%, #0D9488 100%)"
+  },
+  "itc-ia": {
+   "discipline": "itc",
+   "kicker": "ITC — Thématique",
+   "title": "Programmation dynamique & IA",
+   "desc": "Optimisation par programmation dynamique, apprentissage automatique (k-NN, k-moyennes) et théorie des jeux.",
+   "color": "#7C3AED",
+   "gradient": "linear-gradient(135deg, #5B21B6 0%, #7C3AED 100%)"
+  }
+ },
+ "domains": [
+  {
+   "id": "sii-mecanique",
+   "discipline": "sii",
+   "kicker": "SII — Mécanique",
+   "title": "Mécanique",
+   "desc": "Cinématique, torseurs, liaisons, dynamique, statique et dimensionnement des actionneurs.",
+   "color": "#0070B8",
+   "repo": "https://github.com/siicpgeamansur/mecanique",
+   "groups": [
+    {
+     "id": null,
+     "title": "Géométrie et paramétrage",
+     "color": "#0070B8",
+     "pages": [
+      {
+       "t": "Coordonnées d'un point",
+       "u": "https://siicpgeamansur.github.io/mecanique/coordonnees.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Visualiser les différents systèmes de coordonnées d'un point : cartésiennes, cylindriques et sphériques.",
+       "badge": "SII"
+      },
+      {
+       "t": "Figures géométriques",
+       "u": "https://siicpgeamansur.github.io/mecanique/figures_geometrales.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Visualiser et s'entraîner à manipuler les figures géométriques et leurs projections.",
+       "badge": "SII"
+      },
+      {
+       "t": "Loi entrée-sortie",
+       "u": "https://siicpgeamansur.github.io/mecanique/loi_entree_sortie.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Visualiser et s'entraîner aux lois entrée-sortie.",
+       "badge": "SII"
+      }
+     ]
+    },
+    {
+     "id": null,
+     "title": "Liaisons et torseurs",
+     "color": "#0070B8",
+     "pages": [
+      {
+       "t": "Liaisons usuelles",
+       "u": "https://siicpgeamansur.github.io/mecanique/liaisons_usuelles.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Visualiser et s'entraîner à connaître les torseurs statiques et cinématiques de chaque liaison usuelle.",
+       "badge": "SII"
+      },
+      {
+       "t": "Champ vectoriel d'un torseur",
+       "u": "https://siicpgeamansur.github.io/mecanique/champ_vectoriel.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Visualiser le champ vectoriel associé à un torseur.",
+       "badge": "SII"
+      }
+     ]
+    },
+    {
+     "id": null,
+     "title": "Cinématique des mécanismes",
+     "color": "#0070B8",
+     "pages": [
+      {
+       "t": "Bras robotisé 2R",
+       "u": "https://siicpgeamansur.github.io/mecanique/animation_2R.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Animation de deux bras en liaison pivot entre eux, l'un étant en liaison pivot avec le bâti. Modification des longueurs des bras et des positions angulaires des pivots pour visualiser la zone inaccessible.",
+       "badge": "SII"
+      },
+      {
+       "t": "Roulement sans glissement",
+       "u": "https://siicpgeamansur.github.io/mecanique/rsg.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Comprendre le glissement et la condition de roulement sans glissement d'une roue sur le sol.",
+       "badge": "SII"
+      },
+      {
+       "t": "Réducteurs",
+       "u": "https://siicpgeamansur.github.io/mecanique/reducteurs.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "Visualiser des réducteurs à train d'engrenages simple ou à train épicycloïdal.",
+       "badge": "SII"
+      },
+      {
+       "t": "Théorie des mécanismes",
+       "u": "https://siicpgeamansur.github.io/mecanique/TdM.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "Déterminer le degré de mobilité, l'hyperstatisme et la liaison équivalente d'un mécanisme.",
+       "badge": "SII"
+      }
+     ]
+    },
+    {
+     "id": null,
+     "title": "Cinétique et inertie",
+     "color": "#0070B8",
+     "pages": [
+      {
+       "t": "Matrices d'inertie et symétries",
+       "u": "https://siicpgeamansur.github.io/mecanique/cinetique.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "Comprendre comment la matrice d'inertie se simplifie selon la géométrie du solide.",
+       "badge": "SII"
+      }
+     ]
+    },
+    {
+     "id": null,
+     "title": "Énergie cinétique et TEC",
+     "color": "#0070B8",
+     "pages": [
+      {
+       "t": "Théorème de l'énergie cinétique (TEC)",
+       "u": "https://siicpgeamansur.github.io/mecanique/TEC.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "Choisir le point où écrire le théorème de l'énergie cinétique.",
+       "badge": "SII"
+      }
+     ]
+    },
+    {
+     "id": null,
+     "title": "Statique, frottement et dynamique",
+     "color": "#0070B8",
+     "pages": [
+      {
+       "t": "Arc-boutement",
+       "u": "https://siicpgeamansur.github.io/mecanique/arc-boutement.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Visualiser le phénomène d'arc-boutement.",
+       "badge": "SII"
+      },
+      {
+       "t": "Poulies, courroies et palan",
+       "u": "https://siicpgeamansur.github.io/mecanique/poulies_courroies_palan.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Visualiser les poulies et comprendre le principe du palan.",
+       "badge": "SII"
+      },
+      {
+       "t": "Équilibrage dynamique d'un rotor",
+       "u": "https://siicpgeamansur.github.io/mecanique/equilibrage_dynamique.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "Visualiser l'équilibrage dynamique d'un rotor.",
+       "badge": "SII"
+      },
+      {
+       "t": "Équations différentielles du mouvement",
+       "u": "https://siicpgeamansur.github.io/mecanique/equation_differentielle_mouvement.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "Établir et résoudre les équations différentielles du mouvement.",
+       "badge": "SII"
+      },
+      {
+       "t": "Effets gyroscopiques",
+       "u": "https://siicpgeamansur.github.io/mecanique/gyroscope.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "Visualiser et comprendre les effets gyroscopiques.",
+       "badge": "SII"
+      },
+      {
+       "t": "Hydro-nettoyeur",
+       "u": "https://siicpgeamansur.github.io/mecanique/hydronettoyeur.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Visualiser l'hydro-nettoyeur vu en TD.",
+       "badge": "SII"
+      },
+      {
+       "t": "Pertes dynamiques",
+       "u": "https://siicpgeamansur.github.io/mecanique/pertes_dynamiques.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "Visualiser les pertes dynamiques.",
+       "badge": "SII"
+      }
+     ]
+    },
+    {
+     "id": null,
+     "title": "Actionneurs et dimensionnement",
+     "color": "#0070B8",
+     "pages": [
+      {
+       "t": "Trapèze de vitesse",
+       "u": "https://siicpgeamansur.github.io/mecanique/trapeze_de_vitesse.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "Dimensionner un actionneur commandé en trapèze de vitesse sur l'exemple d'un palan (moteur, réducteur à deux étages, tambour, charge) : animation du cycle, couple statique de maintien, couple dynamique en accélération, inertie équivalente et vérification du moteur (couple de pic, couple efficace, vitesse, accélération maximale admissible).",
+       "badge": "SII"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sii-slci",
+   "discipline": "sii",
+   "kicker": "SII — SLCI & Asservissements",
+   "title": "SLCI — Automatique, Capteurs & Actionneurs",
+   "desc": "Systèmes Linéaires Continus et Invariants, correction, instrumentation et conversion électromécanique.",
+   "color": "#673AB7",
+   "repo": "https://github.com/siicpgeamansur/SLCI",
+   "groups": [
+    {
+     "id": null,
+     "title": "Automatique et asservissements",
+     "color": "#673AB7",
+     "pages": [
+      {
+       "t": "Réponse du 2nd ordre et abaques",
+       "u": "https://siicpgeamansur.github.io/SLCI/abaques_reponse_echelon_unitaire.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Visualiser le lien entre les abaques et la réponse d'un système du second ordre à un échelon unitaire.",
+       "badge": "SII"
+      },
+      {
+       "t": "Identification temporelle",
+       "u": "https://siicpgeamansur.github.io/SLCI/identification_temporelle.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Identification temporelle d'une fonction de transfert (1er et 2nd ordre) à partir d'une réponse.",
+       "badge": "SII"
+      },
+      {
+       "t": "Calcul de FTBF",
+       "u": "https://siicpgeamansur.github.io/SLCI/calcul_ftbf.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Calculer les fonctions de transfert en boucle fermée de différents schémas-blocs.",
+       "badge": "SII"
+      },
+      {
+       "t": "Diagramme de Bode",
+       "u": "https://siicpgeamansur.github.io/SLCI/Bode.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "Tracer le diagramme de Bode d'un produit de fonctions de transfert et lire les marges de stabilité (gain et phase).",
+       "badge": "SII"
+      },
+      {
+       "t": "Étude des pôles",
+       "u": "https://siicpgeamansur.github.io/SLCI/etude_poles.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "Visualiser les pôles dans le domaine complexe et temporel.",
+       "badge": "SII"
+      },
+      {
+       "t": "Non-linéarités",
+       "u": "https://siicpgeamansur.github.io/SLCI/non_linearites.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "Étude des principales non-linéarités (saturation, seuil, hystérésis, jeu) et de leur impact sur les systèmes asservis.",
+       "badge": "SII"
+      },
+      {
+       "t": "Linéarisation, matrisation",
+       "u": "https://siicpgeamansur.github.io/SLCI/linearisation_matrisation_slci.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "Écriture matricielle d'un système et linéarisation autour d'un point d'équilibre.",
+       "badge": "SII"
+      },
+      {
+       "t": "Performances des SLCI",
+       "u": "https://siicpgeamansur.github.io/SLCI/performances.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Rappels des performances (stabilité, précision, rapidité) et expérimentation des formules pour bien les assimiler.",
+       "badge": "SII"
+      },
+      {
+       "t": "Correcteurs P, PI et PID",
+       "u": "https://siicpgeamansur.github.io/SLCI/asservissement_P_PI_PID.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "Observer l'effet des correcteurs proportionnel, intégral et dérivé sur un asservissement.",
+       "badge": "SII"
+      },
+      {
+       "t": "Correcteurs SLCI : vision physique",
+       "u": "https://siicpgeamansur.github.io/SLCI/correcteurs_SLCI_vision_physique.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "Comprendre ce que fait chaque correcteur (P, I, PI, PD, PID, avance de phase) sur la stabilité, la précision et la rapidité. Réponse temporelle, Bode de la FTBO avec marges, démarches de réglage pas à pas, quiz et mode examen chronométré.",
+       "badge": "SII"
+      },
+      {
+       "t": "Réglages de correcteurs",
+       "u": "https://siicpgeamansur.github.io/SLCI/reglage_correcteurs.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "Méthodes de réglage des différents types de correcteurs.",
+       "badge": "SII"
+      },
+      {
+       "t": "Correcteurs numériques",
+       "u": "https://siicpgeamansur.github.io/SLCI/correcteurs_numeriques.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "Les SLCI dans la vraie vie sont discrets et non continus : discrétisation et comportement en temps discret.",
+       "badge": "SII"
+      },
+      {
+       "t": "IA et asservissement",
+       "u": "https://siicpgeamansur.github.io/SLCI/ia.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "L'IA pour asservir l'impossible : des systèmes non linéaires.",
+       "badge": "SII"
+      },
+      {
+       "t": "CAN, CNA et récurrences",
+       "u": "https://siicpgeamansur.github.io/SLCI/CAN_CNA.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "badge": "SII",
+       "d": "Échantillonnage, quantification, Shannon, bloqueur d'ordre zéro, discrétisation d'Euler et correcteur PI numérique."
+      },
+      {
+       "t": "Identification fréquentielle",
+       "u": "https://siicpgeamansur.github.io/SLCI/identification_frequentielle.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "badge": "SII",
+       "d": "Identifier un premier ou un second ordre à partir d'un diagramme de Bode : réponse harmonique, lecture des asymptotes, ajustement."
+      }
+     ]
+    },
+    {
+     "id": null,
+     "title": "Capteurs",
+     "color": "#673AB7",
+     "pages": [
+      {
+       "t": "Codeur incrémental",
+       "u": "https://siicpgeamansur.github.io/SLCI/codeur_incremental.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Principe et signaux d'un codeur incrémental.",
+       "badge": "SII"
+      },
+      {
+       "t": "Codeur absolu",
+       "u": "https://siicpgeamansur.github.io/SLCI/codeur_absolu.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Principe et codage binaire / Gray d'un codeur absolu.",
+       "badge": "SII"
+      },
+      {
+       "t": "Potentiomètre rotatif",
+       "u": "https://siicpgeamansur.github.io/SLCI/potentiometre_rotatif.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Fonctionnement d'un potentiomètre rotatif comme capteur de position angulaire.",
+       "badge": "SII"
+      },
+      {
+       "t": "Pont de Wheatstone",
+       "u": "https://siicpgeamansur.github.io/SLCI/pont_Wheatstone.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Étude du pont de Wheatstone pour le conditionnement de capteurs résistifs.",
+       "badge": "SII"
+      }
+     ]
+    },
+    {
+     "id": null,
+     "title": "Énergie et actionneurs",
+     "color": "#673AB7",
+     "pages": [
+      {
+       "t": "Alimentation réglable AC ou DC",
+       "u": "https://siicpgeamansur.github.io/SLCI/alimentation_elec.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Principe d'une alimentation réglable en alternatif ou en continu.",
+       "badge": "SII"
+      },
+      {
+       "t": "Moteurs électriques",
+       "u": "https://siicpgeamansur.github.io/SLCI/moteurs_electriques.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "Fonctionnement et caractéristiques des moteurs électriques.",
+       "badge": "SII"
+      },
+      {
+       "t": "Identification d'une MCC",
+       "u": "https://siicpgeamansur.github.io/SLCI/identification_mcc.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "Identification des paramètres d'un moteur à courant continu (MCC).",
+       "badge": "SII"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sii-numerique",
+   "discipline": "sii",
+   "kicker": "SII — Ingénierie Numérique",
+   "title": "Ingénierie Numérique",
+   "desc": "Résolution numérique, traitement des signaux et intelligence artificielle appliqués aux sciences de l'ingénieur.",
+   "color": "#00897B",
+   "repo": "https://github.com/siicpgeamansur/ingenierie_numerique",
+   "groups": [
+    {
+     "id": null,
+     "title": null,
+     "color": "#00897B",
+     "pages": [
+      {
+       "t": "Résolution d'équations",
+       "u": "https://siicpgeamansur.github.io/ingenierie_numerique/resolution_equations.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Méthodes numériques de résolution d'équations algébriques et différentielles.",
+       "badge": "SII"
+      },
+      {
+       "t": "Traitement de données",
+       "u": "https://siicpgeamansur.github.io/ingenierie_numerique/traitement_donnees.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Manipulation, filtrage et exploitation de jeux de données expérimentales.",
+       "badge": "SII"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sii-jumeaux",
+   "discipline": "sii",
+   "kicker": "SII — Jumeaux Numériques",
+   "title": "Jumeaux Numériques",
+   "desc": "Simulation virtuelle interactive de systèmes pluritechnologiques de laboratoire (cinématique, dynamique et asservissement).",
+   "color": "#0891B2",
+   "repo": "https://github.com/siicpgeamansur/Jumeaux_numeriques",
+   "groups": [
+    {
+     "id": null,
+     "title": null,
+     "color": "#0891B2",
+     "pages": [
+      {
+       "t": "MaxPID",
+       "u": "https://siicpgeamansur.github.io/Jumeaux_numeriques/MaxPID.html",
+       "lvl": "1",
+       "lvlLabel": "1re/2e",
+       "d": "Jumeau numérique du bras articulé asservi MaxPID : modélisation, réponse temporelle et réglage de la boucle de commande.",
+       "badge": "SII"
+      },
+      {
+       "t": "Attelle de genou (CPM)",
+       "u": "https://siicpgeamansur.github.io/Jumeaux_numeriques/attelle_CPM.html",
+       "lvl": "1",
+       "lvlLabel": "1re/2e",
+       "d": "Jumeau numérique d'une attelle de rééducation fonctionnelle du genou : cinématique et analyse des mouvements.",
+       "badge": "SII"
+      },
+      {
+       "t": "CoMax",
+       "u": "https://siicpgeamansur.github.io/Jumeaux_numeriques/CoMax.html",
+       "lvl": "1",
+       "lvlLabel": "1re/2e",
+       "d": "Jumeau numérique du système CoMax : étude comportementale, transmission de puissance et performances.",
+       "badge": "SII"
+      },
+      {
+       "t": "Trieuse de pièces",
+       "u": "https://siicpgeamansur.github.io/Jumeaux_numeriques/trieuse.html",
+       "lvl": "1",
+       "lvlLabel": "1re/2e",
+       "d": "Jumeau numérique d'une trieuse automatisée de pièces : chaîne d'information, détection et pilotage.",
+       "badge": "SII"
+      },
+      {
+       "t": "Pompe Doshydro",
+       "u": "https://siicpgeamansur.github.io/Jumeaux_numeriques/Doshydro.html",
+       "lvl": "1",
+       "lvlLabel": "1re/2e",
+       "d": "Jumeau numérique de la pompe doseuse Doshydro : transformation de mouvement, débit et régulation.",
+       "badge": "SII"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itc",
+   "discipline": "itc",
+   "kicker": "ITC — Informatique Tronc Commun",
+   "title": "Informatique pour Tous (ITC)",
+   "desc": "Algorithmique, structures de données, programmation Python, architecture, IA et SQL (1re et 2e année).",
+   "color": "#E65100",
+   "repo": "https://github.com/siicpgeamansur/ITC",
+   "groups": [
+    {
+     "id": "itc-bases",
+     "title": "Bases de la programmation",
+     "color": "#E65100",
+     "pages": [
+      {
+       "t": "Structures de contrôle et données",
+       "u": "https://siicpgeamansur.github.io/ITC/structures_controle.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Types de base, chaînes, tuples, listes et structures de contrôle (if, while, for) : ateliers, cours et QCM.",
+       "badge": "ITC"
+      },
+      {
+       "t": "Modules et bibliothèques",
+       "u": "https://siicpgeamansur.github.io/ITC/modules_bibliotheques.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Découverte des modules et bibliothèques en Python.",
+       "badge": "ITC"
+      },
+      {
+       "t": "Matrices de pixels et images",
+       "u": "https://siicpgeamansur.github.io/ITC/matrices_de_pixels_images.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Manipulation d'images numériques comme matrices de pixels.",
+       "badge": "ITC"
+      },
+      {
+       "t": "Récursivité",
+       "u": "https://siicpgeamansur.github.io/ITC/recursivite.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Visualisation de la pile d'appels et apprentissage des concepts de base de la récursivité.",
+       "badge": "ITC"
+      }
+     ]
+    },
+    {
+     "id": "itc-algorithmique",
+     "title": "Algorithmique classique",
+     "color": "#EA580C",
+     "pages": [
+      {
+       "t": "Recherche séquentielle & boucles",
+       "u": "https://siicpgeamansur.github.io/ITC/recherche_sequentielle_boucles_imbriquees.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Entraînement à la recherche séquentielle et aux boucles imbriquées.",
+       "badge": "ITC"
+      },
+      {
+       "t": "Dichotomie",
+       "u": "https://siicpgeamansur.github.io/ITC/dichotomie.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Visualisation et pratique pas à pas de la recherche dichotomique.",
+       "badge": "ITC"
+      },
+      {
+       "t": "Algorithmes gloutons",
+       "u": "https://siicpgeamansur.github.io/ITC/algorithmes_gloutons.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Illustration du principe glouton et de ses applications classiques.",
+       "badge": "ITC"
+      },
+      {
+       "t": "Algorithmes de tri",
+       "u": "https://siicpgeamansur.github.io/ITC/algorithmes_tri.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "Visualisation et entraînement sur les principaux algorithmes de tri.",
+       "badge": "ITC"
+      }
+     ]
+    },
+    {
+     "id": "itc-complexite",
+     "title": "Complexité & validation",
+     "color": "#B45309",
+     "pages": [
+      {
+       "t": "Méthodes et analyse algorithmique",
+       "u": "https://siicpgeamansur.github.io/ITC/methodes_analyse_algorithmes.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Méthodes de conception, terminaison, correction et complexité asymptotique.",
+       "badge": "ITC"
+      }
+     ]
+    },
+    {
+     "id": "itc-donnees",
+     "title": "Représentation des données",
+     "color": "#C2410C",
+     "pages": [
+      {
+       "t": "Entiers et flottants en mémoire",
+       "u": "https://siicpgeamansur.github.io/ITC/representation_entiers_flottants.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Visualisation du codage binaire des entiers et de la norme IEEE 754 (virgule flottante).",
+       "badge": "ITC"
+      },
+      {
+       "t": "Tables de hachage",
+       "u": "https://siicpgeamansur.github.io/ITC/tables_de_hachage.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "Fonctionnement interne des dictionnaires, fonctions de hachage et gestion des collisions.",
+       "badge": "ITC"
+      }
+     ]
+    },
+    {
+     "id": "itc-graphes",
+     "title": "Graphes & chemins",
+     "color": "#9A3412",
+     "pages": [
+      {
+       "t": "Graphes & plus court chemin (Dijkstra, A*)",
+       "u": "https://siicpgeamansur.github.io/ITC/dfs_bfs_dijkstra.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Parcours de graphes (DFS, BFS) et recherche de plus court chemin.",
+       "badge": "ITC"
+      },
+      {
+       "t": "Parcours de graphes (animation)",
+       "u": "https://siicpgeamansur.github.io/ITC/parcours_graphes.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "Animation interactive des différents parcours de graphes au programme de 2e année.",
+       "badge": "ITC"
+      },
+      {
+       "t": "Parcours de graphes animés",
+       "u": "https://siicpgeamansur.github.io/ITC/Parcours_de_graphes_animation.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "badge": "ITC",
+       "d": "Animation pas à pas des parcours en largeur et en profondeur, de Dijkstra, Bellman-Ford et Floyd-Warshall."
+      }
+     ]
+    },
+    {
+     "id": "itc-bdd",
+     "title": "Bases de données (SQL)",
+     "color": "#0D9488",
+     "pages": [
+      {
+       "t": "Bases de données & SQL",
+       "u": "https://siicpgeamansur.github.io/ITC/sql.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "Console SQL interactive embarquée : jointures, agrégats, HAVING et liaison Python (sqlite3).",
+       "badge": "ITC"
+      }
+     ]
+    },
+    {
+     "id": "itc-ia",
+     "title": "Programmation dynamique & IA",
+     "color": "#7C3AED",
+     "pages": [
+      {
+       "t": "Programmation dynamique",
+       "u": "https://siicpgeamansur.github.io/ITC/programmation_dynamique.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "Illustration de la résolution de problèmes d'optimisation par programmation dynamique.",
+       "badge": "ITC"
+      },
+      {
+       "t": "Intelligence artificielle & Machine Learning",
+       "u": "https://siicpgeamansur.github.io/ITC/ia.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "k-NN, k-moyennes, descente de gradient, arbres de décision, matrice de confusion et perceptron.",
+       "badge": "ITC"
+      },
+      {
+       "t": "Théorie des jeux",
+       "u": "https://siicpgeamansur.github.io/ITC/theorie_des_jeux.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "Exploration des stratégies et des algorithmes de théorie des jeux (MinMax, etc.).",
+       "badge": "ITC"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gestion",
+   "discipline": "gestion",
+   "kicker": "Méthodologie & Organisation",
+   "title": "Gestion en CPGE — Compétences & Révisions",
+   "desc": "Référentiels interactifs de compétences à acquérir en PCSI/PSI et outils de planification des révisions.",
+   "color": "#C2185B",
+   "repo": "https://github.com/siicpgeamansur/gestion",
+   "groups": [
+    {
+     "id": null,
+     "title": null,
+     "color": "#C2185B",
+     "pages": [
+      {
+       "t": "Synthèse, planning & conseils de travail",
+       "u": "https://siicpgeamansur.github.io/gestion/revisions.html",
+       "lvl": "1",
+       "lvlLabel": "Tous",
+       "d": "Synthèse globale des compétences, planning de révision et conseils méthodologiques pour la CPGE.",
+       "badge": "CPGE"
+      },
+      {
+       "t": "Compétences SII CPGE",
+       "u": "https://siicpgeamansur.github.io/gestion/competences_SII.html",
+       "lvl": "1",
+       "lvlLabel": "1re/2e",
+       "d": "Suivi interactif des compétences de Sciences Industrielles de l'Ingénieur.",
+       "badge": "SII"
+      },
+      {
+       "t": "Compétences Maths CPGE",
+       "u": "https://siicpgeamansur.github.io/gestion/competences_maths.html",
+       "lvl": "1",
+       "lvlLabel": "1re/2e",
+       "d": "Suivi interactif des compétences et savoir-faire en Mathématiques.",
+       "badge": "Maths"
+      },
+      {
+       "t": "Compétences Physique / Chimie CPGE",
+       "u": "https://siicpgeamansur.github.io/gestion/competences_PhyChim.html",
+       "lvl": "1",
+       "lvlLabel": "1re/2e",
+       "d": "Suivi interactif des compétences en Physique et Chimie.",
+       "badge": "Physique"
+      },
+      {
+       "t": "Compétences ITC CPGE",
+       "u": "https://siicpgeamansur.github.io/gestion/competences_itc.html",
+       "lvl": "1",
+       "lvlLabel": "1re/2e",
+       "d": "Suivi interactif des compétences en Informatique pour Tous.",
+       "badge": "ITC"
+      },
+      {
+       "t": "Compétences LVA CPGE",
+       "u": "https://siicpgeamansur.github.io/gestion/competences_LVA.html",
+       "lvl": "1",
+       "lvlLabel": "1re/2e",
+       "d": "Suivi interactif des compétences en Langue Vivante A.",
+       "badge": "Langues"
+      },
+      {
+       "t": "Compétences Français / Philosophie CPGE",
+       "u": "https://siicpgeamansur.github.io/gestion/competences_FrPhilo.html",
+       "lvl": "1",
+       "lvlLabel": "1re/2e",
+       "d": "Suivi interactif des compétences littéraires et méthodologiques.",
+       "badge": "Fr-Philo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "snt",
+   "discipline": "snt",
+   "kicker": "Lycée — Seconde",
+   "title": "SNT — Sciences numériques et technologie",
+   "color": "#2E7D32",
+   "desc": "Activités interactives pour découvrir les thèmes du programme de seconde, s'entraîner et se tester.",
+   "repo": "https://github.com/siicpgeamansur/SNT",
+   "groups": [
+    {
+     "id": null,
+     "title": "Fondamentaux",
+     "color": "#2E7D32",
+     "pages": [
+      {
+       "t": "Python",
+       "u": "https://siicpgeamansur.github.io/SNT/activite_snt_python.html",
+       "lvl": "s",
+       "lvlLabel": "Seconde",
+       "badge": "SNT",
+       "d": "Les notions de Python utiles toute l'année."
+      },
+      {
+       "t": "Représentation des nombres",
+       "u": "https://siicpgeamansur.github.io/SNT/activite_snt_representation_nombres.html",
+       "lvl": "s",
+       "lvlLabel": "Seconde",
+       "badge": "SNT",
+       "d": "Binaire, hexadécimal, code Gray : comment un ordinateur représente les nombres."
+      }
+     ]
+    },
+    {
+     "id": null,
+     "title": "Le Web et Internet",
+     "color": "#2E7D32",
+     "pages": [
+      {
+       "t": "Internet",
+       "u": "https://siicpgeamansur.github.io/SNT/activite_snt_internet.html",
+       "lvl": "s",
+       "lvlLabel": "Seconde",
+       "badge": "SNT",
+       "d": "Découvrir le fonctionnement d'Internet : paquets, adresses IP, routage."
+      },
+      {
+       "t": "Web",
+       "u": "https://siicpgeamansur.github.io/SNT/activite_snt_Web.html",
+       "lvl": "s",
+       "lvlLabel": "Seconde",
+       "badge": "SNT",
+       "d": "Les dessous du Web : HTML, CSS, HTTP."
+      },
+      {
+       "t": "Cartographie et GPS",
+       "u": "https://siicpgeamansur.github.io/SNT/activite_snt_carte_GPS.html",
+       "lvl": "s",
+       "lvlLabel": "Seconde",
+       "badge": "SNT",
+       "d": "Comprendre le fonctionnement des cartes et du GPS."
+      }
+     ]
+    },
+    {
+     "id": null,
+     "title": "Données et société",
+     "color": "#2E7D32",
+     "pages": [
+      {
+       "t": "Réseaux sociaux",
+       "u": "https://siicpgeamansur.github.io/SNT/activite_snt_reseaux_sociaux.html",
+       "lvl": "s",
+       "lvlLabel": "Seconde",
+       "badge": "SNT",
+       "d": "Comprendre le fonctionnement des réseaux sociaux."
+      },
+      {
+       "t": "Données structurées",
+       "u": "https://siicpgeamansur.github.io/SNT/activite_snt_donnees_structurees.html",
+       "lvl": "s",
+       "lvlLabel": "Seconde",
+       "badge": "SNT",
+       "d": "Comprendre la structuration des données : tables, descripteurs, formats."
+      }
+     ]
+    },
+    {
+     "id": null,
+     "title": "Objets et images numériques",
+     "color": "#2E7D32",
+     "pages": [
+      {
+       "t": "Photographie numérique",
+       "u": "https://siicpgeamansur.github.io/SNT/activite_snt_photographie_numerique.html",
+       "lvl": "s",
+       "lvlLabel": "Seconde",
+       "badge": "SNT",
+       "d": "Capteur, pixels, traitement : comprendre la photographie numérique."
+      },
+      {
+       "t": "Objets connectés",
+       "u": "https://siicpgeamansur.github.io/SNT/activite_snt_objets_connectes.html",
+       "lvl": "s",
+       "lvlLabel": "Seconde",
+       "badge": "SNT",
+       "d": "Capteurs, actionneurs et communication : comprendre l'Internet des objets."
+      }
+     ]
+    },
+    {
+     "id": null,
+     "title": "S'entraîner et jouer",
+     "color": "#2E7D32",
+     "pages": [
+      {
+       "t": "Entraînement SNT en Python",
+       "u": "https://siicpgeamansur.github.io/SNT/entrainement_snt_interro_ds.html",
+       "lvl": "s",
+       "lvlLabel": "Seconde",
+       "badge": "SNT",
+       "d": "108 questions sur 3 niveaux : mode entraînement corrigé, mode examen chronométré et bilan."
+      },
+      {
+       "t": "Créer une LAN et jouer en ligne",
+       "u": "https://siicpgeamansur.github.io/SNT/activite_snt_lan.html",
+       "lvl": "s",
+       "lvlLabel": "Seconde",
+       "badge": "SNT",
+       "d": "Réseau local, client-serveur et pair à pair, puis un quiz pour débloquer l'arène."
+      },
+      {
+       "t": "Escape game : Opération Cyclope",
+       "u": "https://siicpgeamansur.github.io/SNT/escape_game_snt.html",
+       "lvl": "s",
+       "lvlLabel": "Seconde",
+       "badge": "SNT",
+       "d": "Huit salles, une par thème du programme, pour démasquer la taupe."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
