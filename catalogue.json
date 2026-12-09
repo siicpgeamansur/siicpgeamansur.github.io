@@ -444,19 +444,11 @@
      "color": "#673AB7",
      "pages": [
       {
-       "t": "Capteurs de position angulaire",
+       "t": "Capteurs",
        "u": "https://siicpgeamansur.github.io/SLCI/capteurs.html",
        "lvl": "1",
        "lvlLabel": "1re année",
-       "d": "Trois onglets : potentiomètre rotatif (pont diviseur, sensibilité), codeur incrémental (signaux, vitesse, quadrature) et codeur absolu (binaire et code Gray).",
-       "badge": "SII"
-      },
-      {
-       "t": "Pont de Wheatstone",
-       "u": "https://siicpgeamansur.github.io/SLCI/pont_Wheatstone.html",
-       "lvl": "1",
-       "lvlLabel": "1re année",
-       "d": "Étude du pont de Wheatstone pour le conditionnement de capteurs résistifs.",
+       "d": "Quatre onglets : potentiomètre rotatif, codeur incrémental, codeur absolu (binaire et code Gray), jauge de contrainte et pont de Wheatstone.",
        "badge": "SII"
       }
      ]
