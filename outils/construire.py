@@ -3,6 +3,8 @@
 
 Source unique : catalogue.json (à la racine du dépôt). Pour ajouter une page au site,
 il suffit d'ajouter une entrée dans catalogue.json puis de relancer ce script.
+Une entrée peut fournir son propre texte de recherche (clé « texte ») : la page n'est
+alors pas téléchargée (utile pour les épisodes de podcast, qui partagent la même page).
 
     python3 outils/construire.py                 # télécharge les pages depuis GitHub
     python3 outils/construire.py --sources ..    # lit les pages dans des clones locaux
@@ -21,7 +23,7 @@ ICI = os.path.dirname(os.path.abspath(__file__))
 RACINE = os.path.dirname(ICI)
 BASE = 'https://siicpgeamansur.github.io/'
 ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>'
-ACTION = {'sii': 'Lancer la simulation', 'itc': 'Lancer l’atelier', 'gestion': 'Ouvrir', 'snt': 'Ouvrir l’activité'}
+ACTION = {'sii': 'Lancer la simulation', 'itc': 'Lancer l’atelier', 'podcasts': 'Écouter', 'gestion': 'Ouvrir', 'snt': 'Ouvrir l’activité'}
 MAX_TEXTE = 9000          # caractères de texte conservés par page (pour les extraits)
 
 
@@ -116,6 +118,7 @@ def finaliser(lignes, communes):
 
 # ---------------------------------------------------------------- lecture des pages
 def lire(url, sources):
+    url = url.split('#')[0]
     chemin = url[len(BASE):] if url.startswith(BASE) else None
     if sources and chemin:
         depot, _, fichier = chemin.partition('/')
@@ -138,7 +141,7 @@ def rendu(cat):
     for d in D: par_disc.setdefault(d['discipline'], []).append(d)
     nb = lambda d: sum(len(g['pages']) for g in d['groups'])
     nav.append('<button class="nl" type="button" data-disc="all" aria-pressed="true">Tout</button>')
-    libelles = {'sii': 'SII', 'itc': 'ITC', 'gestion': 'Gestion CPGE', 'snt': 'SNT (2de)'}
+    libelles = {'sii': 'SII', 'itc': 'ITC', 'podcasts': 'Podcasts', 'gestion': 'Gestion CPGE', 'snt': 'SNT (2de)'}
     for disc, doms in par_disc.items():
         items = []
         for d in doms:
@@ -197,6 +200,8 @@ def main():
     for d in cat['domains']:
         for g in d['groups']:
             for p in g['pages']:
+                if p.get('texte'):                                       # texte fourni (ex. épisode de podcast)
+                    brutes.append((p['u'], [p['texte']])); continue
                 try:
                     brutes.append((p['u'], texte_page(lire(p['u'], a.sources))[1]))
                 except Exception as x:                                   # page inaccessible : on garde la carte
