@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SII & ITC en CPGE — Simulateurs et ateliers interactifs</title>
-<meta name="description" content="Simulateurs et ateliers interactifs de Sciences de l'ingénieur et d'Informatique pour la CPGE (PCSI, PSI, MPSI, MP) et activités SNT de seconde.">
+<meta name="description" content="Simulateurs et ateliers interactifs de Sciences de l’ingénieur et d’Informatique pour la CPGE (PCSI, PSI, MPSI, MP), podcasts de cours et activités SNT de seconde.">
 <script>(function(){try{var t=localStorage.getItem('sii-theme')||localStorage.getItem('theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -178,7 +178,7 @@ footer ul a{text-decoration:none}footer ul a:hover{color:var(--accent)}
   'use strict';
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
   const THEMES = JSON.parse($('#themes').textContent);
-  const DISC = { all: ['Simulateurs interactifs', '#0070B8'], sii: ['Sciences de l’ingénieur', '#0070B8'], itc: ['Informatique (ITC)', '#E65100'], gestion: ['Gestion & compétences', '#C2185B'], snt: ['SNT — Seconde', '#2E7D32'] };
+  const DISC = { all: ['Simulateurs interactifs', '#0070B8'], sii: ['Sciences de l’ingénieur', '#0070B8'], itc: ['Informatique (ITC)', '#E65100'], podcasts: ['Podcasts SII & ITC', '#0284C7'], gestion: ['Gestion & compétences', '#C2185B'], snt: ['SNT — Seconde', '#2E7D32'] };
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
   const fold = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/œ/g, 'oe').replace(/æ/g, 'ae').toLowerCase();
   const foldKeep = s => s.split('').map(ch => { const f = fold(ch); return f.length === 1 ? f : (f[0] || ch); }).join('');
