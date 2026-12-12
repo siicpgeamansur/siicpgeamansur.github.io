@@ -779,7 +779,7 @@
    "discipline": "podcasts",
    "kicker": "Podcasts — SII & ITC",
    "title": "Podcasts",
-   "desc": "Synthèses audio à écouter en ligne : ITC de 1re et 2e année (14 épisodes) et série de cours SII en 12 épisodes.",
+   "desc": "Synthèses audio à écouter en ligne : ITC de 1re et 2e année (14 épisodes), série de cours SII en 12 épisodes et épisodes de culture.",
    "color": "#0284C7",
    "repo": "https://github.com/siicpgeamansur/podcasts",
    "groups": [
@@ -925,7 +925,23 @@
     },
     {
      "id": null,
-     "title": "SII — Présentations générales",
+     "title": "ITC — Culture",
+     "color": "#0284C7",
+     "pages": [
+      {
+       "t": "Informaticiens",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_culture_informaticiens",
+       "lvl": "",
+       "lvlLabel": "Culture",
+       "d": "Épisode de culture ITC : Informaticiens.",
+       "badge": "ITC",
+       "texte": "Podcast audio. Culture ITC. Informaticiens. Épisode de culture ITC : Informaticiens."
+      }
+     ]
+    },
+    {
+     "id": null,
+     "title": "SII — Présentation générale",
      "color": "#0284C7",
      "pages": [
       {
@@ -936,15 +952,49 @@
        "d": "Présentation audio générale du domaine SLCI.",
        "badge": "SII",
        "texte": "Podcast audio. Présentation SLCI. Présentation audio générale du domaine SLCI."
+      }
+     ]
+    },
+    {
+     "id": null,
+     "title": "SII — Culture",
+     "color": "#0284C7",
+     "pages": [
+      {
+       "t": "Torseur",
+       "u": "https://siicpgeamansur.github.io/podcasts/#SII_culture_torseur",
+       "lvl": "",
+       "lvlLabel": "Culture",
+       "d": "Épisode de culture SII : Torseur.",
+       "badge": "SII",
+       "texte": "Podcast audio. Culture SII. Torseur. Épisode de culture SII : Torseur."
       },
       {
-       "t": "Présentation Mécanique",
-       "u": "https://siicpgeamansur.github.io/podcasts/#SII_presentation_mecanique",
+       "t": "Capteurs",
+       "u": "https://siicpgeamansur.github.io/podcasts/#SII_culture_capteurs",
        "lvl": "",
-       "lvlLabel": "Présentation",
-       "d": "Présentation audio générale du domaine Mécanique.",
+       "lvlLabel": "Culture",
+       "d": "Épisode de culture SII : Capteurs.",
        "badge": "SII",
-       "texte": "Podcast audio. Présentation Mécanique. Présentation audio générale du domaine Mécanique."
+       "texte": "Podcast audio. Culture SII. Capteurs. Épisode de culture SII : Capteurs."
+      },
+      {
+       "t": "Conversion électrique",
+       "u": "https://siicpgeamansur.github.io/podcasts/#SII_culture_conversion_electrique",
+       "lvl": "",
+       "lvlLabel": "Culture",
+       "d": "Épisode de culture SII : Conversion électrique.",
+       "badge": "SII",
+       "texte": "Podcast audio. Culture SII. Conversion électrique. Épisode de culture SII : Conversion électrique."
+      },
+      {
+       "t": "Ingénieurs",
+       "u": "https://siicpgeamansur.github.io/podcasts/#SII_culture_ingenieurs",
+       "lvl": "",
+       "lvlLabel": "Culture",
+       "d": "Épisode de culture SII : Ingénieurs.",
+       "badge": "SII",
+       "texte": "Podcast audio. Culture SII. Ingénieurs. Épisode de culture SII : Ingénieurs."
       }
      ]
     },
