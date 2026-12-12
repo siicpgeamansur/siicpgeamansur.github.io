@@ -11,14 +11,14 @@ Ce dépôt contient la page d'accueil qui regroupe toutes les ressources interac
 | Ingénierie numérique | CPGE | [ingenierie_numerique](https://github.com/siicpgeamansur/ingenierie_numerique) |
 | Jumeaux numériques | CPGE | [jumeaux_numeriques](https://github.com/siicpgeamansur/jumeaux_numeriques) |
 | Informatique (ITC) | CPGE 1re et 2e année | [ITC](https://github.com/siicpgeamansur/ITC) |
-| Podcasts : synthèses audio ITC et série de cours SII (12 épisodes) | CPGE 1re et 2e année | [podcasts](https://github.com/siicpgeamansur/podcasts) |
+| Podcasts : synthèses audio ITC (1re et 2e année) et série de cours SII (12 épisodes) | CPGE 1re et 2e année | [podcasts](https://github.com/siicpgeamansur/podcasts) |
 | Gestion : compétences et révisions | CPGE | [gestion](https://github.com/siicpgeamansur/gestion) |
 | SNT | Seconde | [SNT](https://github.com/siicpgeamansur/SNT) |
 
 ## Fonctionnement de la page d'accueil
 
 - **Filtrage instantané** par discipline, par thématique (menus SII et ITC) et par niveau.
-- **Podcasts** : une carte par épisode ; elle ouvre le lecteur audio directement sur cet épisode (`podcasts/#9_PFD`, par exemple).
+- **Podcasts** : une carte par épisode ; elle ouvre le lecteur audio directement sur cet épisode (`podcasts/#SII_2A_9_dynamique_PFD`, par exemple).
 - **Recherche plein texte** : la barre de recherche porte sur les titres et sur le contenu de toutes les pages (cours, activités, quiz). Plusieurs mots possibles, accents facultatifs ; un extrait surligné indique où le mot a été trouvé. Raccourcis : <kbd>/</kbd> pour rechercher, <kbd>Échap</kbd> pour effacer.
 - **Lien partageable** : l'adresse reflète la sélection (`?q=bode&n=2`, `?t=itc-graphes`…) ; le bouton « Copier le lien » la copie.
 - **Thème sombre** partagé avec toutes les pages du site.
