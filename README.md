@@ -6,8 +6,9 @@ Ce dépôt contient la page d'accueil qui regroupe toutes les ressources interac
 
 | Domaine | Public | Dépôt |
 |---|---|---|
-| Mécanique (géométrie, liaisons, cinématique, cinétique, dynamique, actionneurs) | CPGE 1re et 2e année | [mecanique](https://github.com/siicpgeamansur/mecanique) |
+| Mécanique (géométrie, liaisons, cinématique, cinétique, dynamique, actionneurs, circuits hydrauliques) | CPGE 1re et 2e année | [mecanique](https://github.com/siicpgeamansur/mecanique) |
 | SLCI : automatique, capteurs, énergie et actionneurs | CPGE 1re et 2e année | [SLCI](https://github.com/siicpgeamansur/SLCI) |
+| Ingénierie système : chaînes fonctionnelles, diagrammes d’états | CPGE 1re année | [ingenierie_systeme](https://github.com/siicpgeamansur/ingenierie_systeme) |
 | Ingénierie numérique | CPGE | [ingenierie_numerique](https://github.com/siicpgeamansur/ingenierie_numerique) |
 | Jumeaux numériques | CPGE | [jumeaux_numeriques](https://github.com/siicpgeamansur/jumeaux_numeriques) |
 | Informatique (ITC) | CPGE 1re et 2e année | [ITC](https://github.com/siicpgeamansur/ITC) |

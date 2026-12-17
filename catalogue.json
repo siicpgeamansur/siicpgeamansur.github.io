@@ -4,7 +4,7 @@
    "discipline": "sii",
    "kicker": "SII — Thématique",
    "title": "Mécanique",
-   "desc": "Cinématique, torseurs, liaisons, statique, dynamique et dimensionnement des actionneurs.",
+   "desc": "Cinématique, torseurs, liaisons, statique, dynamique, dimensionnement des actionneurs et circuits hydrauliques.",
    "color": "#0070B8",
    "gradient": "linear-gradient(135deg, #004E82 0%, #0070B8 100%)"
   },
@@ -31,6 +31,14 @@
    "desc": "Simulation virtuelle interactive de systèmes pluritechnologiques de laboratoire (MaxPID, attelle CPM, CoMax, trieuse, Doshydro).",
    "color": "#0891B2",
    "gradient": "linear-gradient(135deg, #0E7490 0%, #0891B2 100%)"
+  },
+  "sii-systeme": {
+   "discipline": "sii",
+   "kicker": "SII — Thématique",
+   "title": "Ingénierie système",
+   "desc": "Chaînes fonctionnelles, réversibilité, diagrammes d’états et chronogrammes.",
+   "color": "#3949AB",
+   "gradient": "linear-gradient(135deg, #283593 0%, #3949AB 100%)"
   },
   "itc-bases": {
    "discipline": "itc",
@@ -95,7 +103,7 @@
    "discipline": "sii",
    "kicker": "SII — Mécanique",
    "title": "Mécanique",
-   "desc": "Cinématique, torseurs, liaisons, dynamique, statique et dimensionnement des actionneurs.",
+   "desc": "Cinématique, torseurs, liaisons, dynamique, statique, dimensionnement des actionneurs et circuits hydrauliques.",
    "color": "#0070B8",
    "repo": "https://github.com/siicpgeamansur/mecanique",
    "groups": [
@@ -228,6 +236,14 @@
      "color": "#0070B8",
      "pages": [
       {
+       "t": "Stratégies d'isolement",
+       "u": "https://siicpgeamansur.github.io/mecanique/strategie_isolement.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Choisir le système à isoler et faire le bilan des actions mécaniques extérieures pour résoudre un problème de statique.",
+       "badge": "SII"
+      },
+      {
        "t": "Arc-boutement",
        "u": "https://siicpgeamansur.github.io/mecanique/arc-boutement.html",
        "lvl": "1",
@@ -296,6 +312,14 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "d": "Dimensionner un actionneur commandé en trapèze de vitesse sur l'exemple d'un palan (moteur, réducteur à deux étages, tambour, charge) : animation du cycle, couple statique de maintien, couple dynamique en accélération, inertie équivalente et vérification du moteur (couple de pic, couple efficace, vitesse, accélération maximale admissible).",
+       "badge": "SII"
+      },
+      {
+       "t": "Circuits hydrauliques",
+       "u": "https://siicpgeamansur.github.io/mecanique/circuits_hydrauliques.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "Schémas hydrauliques normalisés interactifs : piloter un vérin simple ou double effet, un moteur hydraulique et deux vérins en séquence (distributeurs à commande manuelle ou électrique, limiteur, soupape de séquence, réducteur de débit, accumulateur, vannes). Haute pression en rouge, basse pression en bleu.",
        "badge": "SII"
       }
      ]
@@ -572,6 +596,40 @@
        "lvl": "1",
        "lvlLabel": "1re/2e",
        "d": "Jumeau numérique de la pompe doseuse Doshydro : transformation de mouvement, débit et régulation.",
+       "badge": "SII"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sii-systeme",
+   "discipline": "sii",
+   "kicker": "SII — Ingénierie système",
+   "title": "Ingénierie système",
+   "desc": "Chaînes fonctionnelles, réversibilité des constituants, diagrammes d’états et chronogrammes.",
+   "color": "#3949AB",
+   "repo": "https://github.com/siicpgeamansur/ingenierie_systeme",
+   "groups": [
+    {
+     "id": null,
+     "title": null,
+     "color": "#3949AB",
+     "pages": [
+      {
+       "t": "Chaînes fonctionnelles",
+       "u": "https://siicpgeamansur.github.io/ingenierie_systeme/chaines_fonctionnelles.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Visualiser et s'entraîner à connaître les éléments des chaînes fonctionnelles et la réversibilité des éléments.",
+       "badge": "SII"
+      },
+      {
+       "t": "Diagrammes d'états",
+       "u": "https://siicpgeamansur.github.io/ingenierie_systeme/diagrammes_etats.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Visualiser et s'entraîner à manipuler les diagrammes d'états et les chronogrammes.",
        "badge": "SII"
       }
      ]
