@@ -845,7 +845,7 @@
    "discipline": "podcasts",
    "kicker": "Podcasts — SII & ITC",
    "title": "Podcasts",
-   "desc": "Synthèses audio à écouter en ligne, dans l’ordre des programmes officiels : ITC (17 épisodes), SII (15 épisodes), introductions et épisodes de culture.",
+   "desc": "Synthèses audio à écouter en ligne, dans l’ordre des programmes officiels : ITC (18 épisodes), SII (21 épisodes), introductions et épisodes de culture.",
    "color": "#0284C7",
    "repo": "https://github.com/siicpgeamansur/podcasts",
    "groups": [
@@ -927,22 +927,31 @@
        "texte": "Podcast audio ITC. 8. Prouver et mesurer. Méthodes de programmation et analyse des algorithmes."
       },
       {
-       "t": "9. Les nombres",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_1A_9_representation_nombres",
+       "t": "9. Complexité d'un algorithme",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_1A_9_complexite",
+       "lvl": "1",
+       "lvlLabel": "1re année · S2",
+       "d": "Définition et analyse des complexités d'algorithmes.",
+       "badge": "ITC",
+       "texte": "Podcast audio ITC. 9. Complexité d'un algorithme. Définition et analyse des complexités d'algorithmes."
+      },
+      {
+       "t": "10. Les nombres",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_1A_10_representation_nombres",
        "lvl": "1",
        "lvlLabel": "1re année · S2",
        "d": "Représentation des nombres.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 9. Les nombres. Représentation des nombres."
+       "texte": "Podcast audio ITC. 10. Les nombres. Représentation des nombres."
       },
       {
-       "t": "10. Graphes",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_1A_10_graphes",
+       "t": "11. Graphes",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_1A_11_graphes",
        "lvl": "1",
        "lvlLabel": "1re année · S2",
        "d": "Bases des graphes, plus courts chemins.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 10. Graphes. Bases des graphes, plus courts chemins."
+       "texte": "Podcast audio ITC. 11. Graphes. Bases des graphes, plus courts chemins."
       }
      ]
     },
@@ -952,67 +961,67 @@
      "color": "#0284C7",
      "pages": [
       {
-       "t": "11. Bases de données (SQL)",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_11_SQL",
+       "t": "12. Bases de données (SQL)",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_12_SQL",
        "lvl": "2",
        "lvlLabel": "2e année · S3",
        "d": "Bases de données.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 11. Bases de données (SQL). Bases de données."
+       "texte": "Podcast audio ITC. 12. Bases de données (SQL). Bases de données."
       },
       {
-       "t": "12. Tables de hachage",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_12_tables_hachage",
+       "t": "13. Tables de hachage",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_13_tables_hachage",
        "lvl": "2",
        "lvlLabel": "2e année · S3",
        "d": "Dictionnaires.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 12. Tables de hachage. Dictionnaires."
+       "texte": "Podcast audio ITC. 13. Tables de hachage. Dictionnaires."
       },
       {
-       "t": "13. Programmation dynamique",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_13_programmation_dynamique",
+       "t": "14. Programmation dynamique",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_14_programmation_dynamique",
        "lvl": "2",
        "lvlLabel": "2e année · S3",
        "d": "Dictionnaires et programmation dynamique.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 13. Programmation dynamique. Dictionnaires et programmation dynamique."
+       "texte": "Podcast audio ITC. 14. Programmation dynamique. Dictionnaires et programmation dynamique."
       },
       {
-       "t": "14. Intelligence artificielle",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_14_IA",
+       "t": "15. Intelligence artificielle",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_15_IA",
        "lvl": "2",
        "lvlLabel": "2e année · S3",
        "d": "Algorithmique pour l’intelligence artificielle.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 14. Intelligence artificielle. Algorithmique pour l’intelligence artificielle."
+       "texte": "Podcast audio ITC. 15. Intelligence artificielle. Algorithmique pour l’intelligence artificielle."
       },
       {
-       "t": "15. Théorie des jeux (partie 1)",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_15_theorie_des_jeux_1",
+       "t": "16. Théorie des jeux (partie 1)",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_16_theorie_des_jeux_1",
        "lvl": "2",
        "lvlLabel": "2e année · S3",
        "d": "Algorithmique pour l’étude des jeux.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 15. Théorie des jeux (partie 1). Algorithmique pour l’étude des jeux."
+       "texte": "Podcast audio ITC. 16. Théorie des jeux (partie 1). Algorithmique pour l’étude des jeux."
       },
       {
-       "t": "16. Théorie des jeux (partie 2)",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_16_theorie_des_jeux_2",
+       "t": "17. Théorie des jeux (partie 2)",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_17_theorie_des_jeux_2",
        "lvl": "2",
        "lvlLabel": "2e année · S3",
        "d": "Algorithmique pour l’étude des jeux.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 16. Théorie des jeux (partie 2). Algorithmique pour l’étude des jeux."
+       "texte": "Podcast audio ITC. 17. Théorie des jeux (partie 2). Algorithmique pour l’étude des jeux."
       },
       {
-       "t": "17. Théorie des jeux (partie 3)",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_17_theorie_des_jeux_3",
+       "t": "18. Théorie des jeux (partie 3)",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_18_theorie_des_jeux_3",
        "lvl": "2",
        "lvlLabel": "2e année · S3",
        "d": "Algorithmique pour l’étude des jeux.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 17. Théorie des jeux (partie 3). Algorithmique pour l’étude des jeux."
+       "texte": "Podcast audio ITC. 18. Théorie des jeux (partie 3). Algorithmique pour l’étude des jeux."
       }
      ]
     },
@@ -1099,67 +1108,85 @@
        "texte": "Podcast audio SII. 3. SLCI : modéliser. Boucle fermée, Laplace, 1er ordre · 2e ordre, Bode, identification."
       },
       {
-       "t": "4. Outils géométriques",
-       "u": "https://siicpgeamansur.github.io/podcasts/#SII_1A_4_outils_geometriques",
+       "t": "4. Modélisation causale/acausale",
+       "u": "https://siicpgeamansur.github.io/podcasts/#SII_1A_4_causal_acausal",
        "lvl": "1",
        "lvlLabel": "Épisode 4 · 1re année",
-       "d": "Projection, produit scalaire, moment · Produit vectoriel, torseurs.",
+       "d": "Des efforts/flux à la modélisation acausale numérique.",
        "badge": "SII",
-       "texte": "Podcast audio SII. 4. Outils géométriques. Projection, produit scalaire, moment · Produit vectoriel, torseurs."
+       "texte": "Podcast audio SII. 4. Modélisation causale/acausale. Des efforts/flux à la modélisation acausale numérique."
       },
       {
-       "t": "5. Cinématique",
-       "u": "https://siicpgeamansur.github.io/podcasts/#SII_1A_5_cinematique",
+       "t": "5. Outils géométriques",
+       "u": "https://siicpgeamansur.github.io/podcasts/#SII_1A_5_outils_geometriques",
        "lvl": "1",
        "lvlLabel": "Épisode 5 · 1re année",
-       "d": "Liaisons, V = rω, composition · Torseur cinématique, RSG, CIR, accélération.",
+       "d": "Projection, produit scalaire, moment · Produit vectoriel, torseurs.",
        "badge": "SII",
-       "texte": "Podcast audio SII. 5. Cinématique. Liaisons, V = rω, composition · Torseur cinématique, RSG, CIR, accélération."
+       "texte": "Podcast audio SII. 5. Outils géométriques. Projection, produit scalaire, moment · Produit vectoriel, torseurs."
       },
       {
-       "t": "6. Information numérique",
-       "u": "https://siicpgeamansur.github.io/podcasts/#SII_1A_6_information_numerique",
+       "t": "6. Cinématique",
+       "u": "https://siicpgeamansur.github.io/podcasts/#SII_1A_6_cinematique",
        "lvl": "1",
        "lvlLabel": "Épisode 6 · 1re année",
-       "d": "Binaire, logique, machines à états · CAN, Shannon, Gray, réseaux.",
+       "d": "Liaisons, V = rω, composition · Torseur cinématique, RSG, CIR, accélération.",
        "badge": "SII",
-       "texte": "Podcast audio SII. 6. Information numérique. Binaire, logique, machines à états · CAN, Shannon, Gray, réseaux."
+       "texte": "Podcast audio SII. 6. Cinématique. Liaisons, V = rω, composition · Torseur cinématique, RSG, CIR, accélération."
       },
       {
-       "t": "7. Diagrammes d'états",
-       "u": "https://siicpgeamansur.github.io/podcasts/#SII_1A_7_diagrammes_etat",
+       "t": "7. Information numérique",
+       "u": "https://siicpgeamansur.github.io/podcasts/#SII_1A_7_information_numerique",
        "lvl": "1",
        "lvlLabel": "Épisode 7 · 1re année",
-       "d": "Comportement séquentiel · S2.",
+       "d": "Binaire, logique, machines à états · CAN, Shannon, Gray, réseaux.",
        "badge": "SII",
-       "texte": "Podcast audio SII. 7. Diagrammes d'états. Comportement séquentiel · S2."
+       "texte": "Podcast audio SII. 7. Information numérique. Binaire, logique, machines à états · CAN, Shannon, Gray, réseaux."
       },
       {
-       "t": "8. Transmissions",
-       "u": "https://siicpgeamansur.github.io/podcasts/#SII_1A_8_transmissions",
+       "t": "8. Méthodes numériques",
+       "u": "https://siicpgeamansur.github.io/podcasts/#SII_1A_8_methodes_numeriques",
        "lvl": "1",
        "lvlLabel": "Épisode 8 · 1re année",
-       "d": "Engrenages, vis-écrou, crémaillère · Trains épicycloïdaux, loi entrée-sortie.",
+       "d": "Intégrations, dérivée, résolution d'équations différentielles, .",
        "badge": "SII",
-       "texte": "Podcast audio SII. 8. Transmissions. Engrenages, vis-écrou, crémaillère · Trains épicycloïdaux, loi entrée-sortie."
+       "texte": "Podcast audio SII. 8. Méthodes numériques. Intégrations, dérivée, résolution d'équations différentielles, ."
       },
       {
-       "t": "9. Statique",
-       "u": "https://siicpgeamansur.github.io/podcasts/#SII_1A_9_statique",
+       "t": "9. Diagrammes d'états",
+       "u": "https://siicpgeamansur.github.io/podcasts/#SII_1A_9_diagrammes_etat",
        "lvl": "1",
        "lvlLabel": "Épisode 9 · 1re année",
-       "d": "PFS, leviers, centre de gravité · Stratégie d’isolement, stabilité.",
+       "d": "Comportement séquentiel · S2.",
        "badge": "SII",
-       "texte": "Podcast audio SII. 9. Statique. PFS, leviers, centre de gravité · Stratégie d’isolement, stabilité."
+       "texte": "Podcast audio SII. 9. Diagrammes d'états. Comportement séquentiel · S2."
       },
       {
-       "t": "10. Frottement, hyperstatisme",
-       "u": "https://siicpgeamansur.github.io/podcasts/#SII_1A_10_frottement_hyperstatisme",
+       "t": "10. Transmissions",
+       "u": "https://siicpgeamansur.github.io/podcasts/#SII_1A_10_transmissions",
        "lvl": "1",
        "lvlLabel": "Épisode 10 · 1re année",
+       "d": "Engrenages, vis-écrou, crémaillère · Trains épicycloïdaux, loi entrée-sortie.",
+       "badge": "SII",
+       "texte": "Podcast audio SII. 10. Transmissions. Engrenages, vis-écrou, crémaillère · Trains épicycloïdaux, loi entrée-sortie."
+      },
+      {
+       "t": "11. Statique",
+       "u": "https://siicpgeamansur.github.io/podcasts/#SII_1A_11_statique",
+       "lvl": "1",
+       "lvlLabel": "Épisode 11 · 1re année",
+       "d": "PFS, leviers, centre de gravité · Stratégie d’isolement, stabilité.",
+       "badge": "SII",
+       "texte": "Podcast audio SII. 11. Statique. PFS, leviers, centre de gravité · Stratégie d’isolement, stabilité."
+      },
+      {
+       "t": "12. Frottement, hyperstatisme",
+       "u": "https://siicpgeamansur.github.io/podcasts/#SII_1A_12_frottement_hyperstatisme",
+       "lvl": "1",
+       "lvlLabel": "Épisode 12 · 1re année",
        "d": "Coulomb, arc-boutement · Degré h, liaisons équivalentes.",
        "badge": "SII",
-       "texte": "Podcast audio SII. 10. Frottement, hyperstatisme. Coulomb, arc-boutement · Degré h, liaisons équivalentes."
+       "texte": "Podcast audio SII. 12. Frottement, hyperstatisme. Coulomb, arc-boutement · Degré h, liaisons équivalentes."
       }
      ]
     },
@@ -1169,49 +1196,85 @@
      "color": "#0284C7",
      "pages": [
       {
-       "t": "11. Dynamique (PFD)",
-       "u": "https://siicpgeamansur.github.io/podcasts/#SII_2A_11_dynamique_PFD",
-       "lvl": "2",
-       "lvlLabel": "Épisode 11 · 2e année",
-       "d": "PFD, moment d’inertie, Huygens · Matrice d’inertie, gyroscopie, équilibrage.",
-       "badge": "SII",
-       "texte": "Podcast audio SII. 11. Dynamique (PFD). PFD, moment d’inertie, Huygens · Matrice d’inertie, gyroscopie, équilibrage."
-      },
-      {
-       "t": "12. Énergétique",
-       "u": "https://siicpgeamansur.github.io/podcasts/#SII_2A_12_energetique",
-       "lvl": "2",
-       "lvlLabel": "Épisode 12 · 2e année",
-       "d": "Puissance, TEC, rendement · Inertie équivalente, choix moteur.",
-       "badge": "SII",
-       "texte": "Podcast audio SII. 12. Énergétique. Puissance, TEC, rendement · Inertie équivalente, choix moteur."
-      },
-      {
-       "t": "13. Puissance et RdM",
-       "u": "https://siicpgeamansur.github.io/podcasts/#SII_2A_13_puissance_RdM",
+       "t": "13. Théorie des mécanismes",
+       "u": "https://siicpgeamansur.github.io/podcasts/#SII_2A_13_theorie_mecanismes",
        "lvl": "2",
        "lvlLabel": "Épisode 13 · 2e année",
-       "d": "Wh, MLI, moteur CC · Irréversibilité, traction, flexion.",
+       "d": "Mobilité, hyperstatisme, liaisons équivalentes.",
        "badge": "SII",
-       "texte": "Podcast audio SII. 13. Puissance et RdM. Wh, MLI, moteur CC · Irréversibilité, traction, flexion."
+       "texte": "Podcast audio SII. 13. Théorie des mécanismes. Mobilité, hyperstatisme, liaisons équivalentes."
       },
       {
-       "t": "14. Intelligence artificielle",
-       "u": "https://siicpgeamansur.github.io/podcasts/#SII_2A_14_IA",
+       "t": "14. Dynamique (PFD)",
+       "u": "https://siicpgeamansur.github.io/podcasts/#SII_2A_14_dynamique_PFD",
        "lvl": "2",
        "lvlLabel": "Épisode 14 · 2e année",
-       "d": "Démarche IA, matrice de confusion · S3-S4.",
+       "d": "PFD, moment d’inertie, Huygens · Matrice d’inertie, gyroscopie, équilibrage.",
        "badge": "SII",
-       "texte": "Podcast audio SII. 14. Intelligence artificielle. Démarche IA, matrice de confusion · S3-S4."
+       "texte": "Podcast audio SII. 14. Dynamique (PFD). PFD, moment d’inertie, Huygens · Matrice d’inertie, gyroscopie, équilibrage."
       },
       {
-       "t": "15. SLCI : performances",
-       "u": "https://siicpgeamansur.github.io/podcasts/#SII_2A_15_SLCI_performances",
+       "t": "15. Énergétique",
+       "u": "https://siicpgeamansur.github.io/podcasts/#SII_2A_15_energetique",
        "lvl": "2",
        "lvlLabel": "Épisode 15 · 2e année",
+       "d": "Puissance, TEC, rendement · Inertie équivalente, choix moteur.",
+       "badge": "SII",
+       "texte": "Podcast audio SII. 15. Énergétique. Puissance, TEC, rendement · Inertie équivalente, choix moteur."
+      },
+      {
+       "t": "16. Puissance et RdM",
+       "u": "https://siicpgeamansur.github.io/podcasts/#SII_2A_16_puissance_RdM",
+       "lvl": "2",
+       "lvlLabel": "Épisode 16 · 2e année",
+       "d": "Wh, MLI, moteur CC · Irréversibilité, traction, flexion.",
+       "badge": "SII",
+       "texte": "Podcast audio SII. 16. Puissance et RdM. Wh, MLI, moteur CC · Irréversibilité, traction, flexion."
+      },
+      {
+       "t": "17. Intelligence artificielle",
+       "u": "https://siicpgeamansur.github.io/podcasts/#SII_2A_17_IA",
+       "lvl": "2",
+       "lvlLabel": "Épisode 17 · 2e année",
+       "d": "Démarche IA, matrice de confusion · S3-S4.",
+       "badge": "SII",
+       "texte": "Podcast audio SII. 17. Intelligence artificielle. Démarche IA, matrice de confusion · S3-S4."
+      },
+      {
+       "t": "18. SLCI : performances",
+       "u": "https://siicpgeamansur.github.io/podcasts/#SII_2A_18_SLCI_performances",
+       "lvl": "2",
+       "lvlLabel": "Épisode 18 · 2e année",
        "d": "Stabilité, précision, P-I-D · Marges, correcteurs, non-linéarités.",
        "badge": "SII",
-       "texte": "Podcast audio SII. 15. SLCI : performances. Stabilité, précision, P-I-D · Marges, correcteurs, non-linéarités."
+       "texte": "Podcast audio SII. 18. SLCI : performances. Stabilité, précision, P-I-D · Marges, correcteurs, non-linéarités."
+      },
+      {
+       "t": "19. SLCI : réglages instabilités",
+       "u": "https://siicpgeamansur.github.io/podcasts/#SII_2A_19_reglages_systemes_instables",
+       "lvl": "2",
+       "lvlLabel": "Épisode 19 · 2e année",
+       "d": "Anti-wind up, compensation pôles dominants, réglage fréquentiel.",
+       "badge": "SII",
+       "texte": "Podcast audio SII. 19. SLCI : réglages instabilités. Anti-wind up, compensation pôles dominants, réglage fréquentiel."
+      },
+      {
+       "t": "20. SLCI : stabilité, FTBO et FTBF",
+       "u": "https://siicpgeamansur.github.io/podcasts/#SII_2A_20_stabilite_FTBO_FTBF",
+       "lvl": "2",
+       "lvlLabel": "Épisode 20 · 2e année",
+       "d": "Stabilité en boucle fermée à partir de la FTBO.",
+       "badge": "SII",
+       "texte": "Podcast audio SII. 20. SLCI : stabilité, FTBO et FTBF. Stabilité en boucle fermée à partir de la FTBO."
+      },
+      {
+       "t": "21. Poulies, courroies et palans",
+       "u": "https://siicpgeamansur.github.io/podcasts/#SII_2A_21_poulie_courroie_palan",
+       "lvl": "2",
+       "lvlLabel": "Épisode 21 · 2e année",
+       "d": "Transmission de puissance par lien flexible, palans.",
+       "badge": "SII",
+       "texte": "Podcast audio SII. 21. Poulies, courroies et palans. Transmission de puissance par lien flexible, palans."
       }
      ]
     },
@@ -1264,6 +1327,24 @@
        "d": "Épisode de culture SII : Incertitudes de mesure.",
        "badge": "SII",
        "texte": "Podcast audio SII. Incertitudes de mesure. Épisode de culture SII : Incertitudes de mesure."
+      },
+      {
+       "t": "Roulements à billes",
+       "u": "https://siicpgeamansur.github.io/podcasts/#SII_culture_roulements",
+       "lvl": "",
+       "lvlLabel": "Culture",
+       "d": "Culture SII.",
+       "badge": "SII",
+       "texte": "Podcast audio SII. Roulements à billes. Culture SII."
+      },
+      {
+       "t": "Circuits hydrauliques",
+       "u": "https://siicpgeamansur.github.io/podcasts/#SII_culture_circuits_hydrauliques",
+       "lvl": "",
+       "lvlLabel": "Culture",
+       "d": "Culture SII.",
+       "badge": "SII",
+       "texte": "Podcast audio SII. Circuits hydrauliques. Culture SII."
       }
      ]
     }
