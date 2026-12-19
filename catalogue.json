@@ -381,6 +381,14 @@
        "badge": "SII"
       },
       {
+       "t": "Stabilité d'une FT",
+       "u": "https://siicpgeamansur.github.io/SLCI/stabilite_ft.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "Conclure sur la stabilité : Bode de la FTBO et marges, critère des signes et pôles de la FTBF, 14 exemples avec réponses à un Dirac, un échelon et une rampe.",
+       "badge": "SII"
+      },
+      {
        "t": "Non-linéarités",
        "u": "https://siicpgeamansur.github.io/SLCI/non_linearites.html",
        "lvl": "2",
