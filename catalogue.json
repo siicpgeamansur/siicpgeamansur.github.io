@@ -1561,6 +1561,14 @@
        "lvlLabel": "Seconde",
        "badge": "SNT",
        "d": "Huit salles, une par thème du programme, pour démasquer la taupe."
+      },
+      {
+       "t": "Atelier Rubik's Cube",
+       "u": "https://siicpgeamansur.github.io/SNT/atelier_rubiks_cube.html",
+       "lvl": "s",
+       "lvlLabel": "Seconde",
+       "badge": "SNT",
+       "d": "Un Rubik's Cube en 3D pour comprendre ce qu'est un algorithme : notation, suite inverse et ordre d'une séquence."
       }
      ]
     }
