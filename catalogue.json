@@ -845,7 +845,7 @@
    "discipline": "podcasts",
    "kicker": "Podcasts — SII & ITC",
    "title": "Podcasts",
-   "desc": "Synthèses audio à écouter en ligne, dans l’ordre des programmes officiels : ITC (18 épisodes), SII (21 épisodes), introductions et épisodes de culture.",
+   "desc": "Synthèses audio à écouter en ligne, dans l’ordre des programmes officiels : ITC (20 épisodes), SII (21 épisodes), introductions et épisodes de culture.",
    "color": "#0284C7",
    "repo": "https://github.com/siicpgeamansur/podcasts",
    "groups": [
@@ -864,94 +864,112 @@
        "texte": "Podcast audio ITC. 1. Variables, boucles, fonctions. Langage Python (annexe)."
       },
       {
-       "t": "2. Chercher",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_1A_2_chercher",
+       "t": "2. Programmer proprement",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_1A_2_programmer_proprement",
+       "lvl": "1",
+       "lvlLabel": "1re année · S1",
+       "d": "Bonnes pratiques : spécification, tests, lisibilité.",
+       "badge": "ITC",
+       "texte": "Podcast audio ITC. 2. Programmer proprement. Bonnes pratiques : spécification, tests, lisibilité."
+      },
+      {
+       "t": "3. Chercher",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_1A_3_chercher",
        "lvl": "1",
        "lvlLabel": "1re année · S1",
        "d": "Recherche séquentielle, dictionnaire, dichotomie, exponentiation rapide.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 2. Chercher. Recherche séquentielle, dictionnaire, dichotomie, exponentiation rapide."
+       "texte": "Podcast audio ITC. 3. Chercher. Recherche séquentielle, dictionnaire, dichotomie, exponentiation rapide."
       },
       {
-       "t": "3. Boucles imbriquées et données",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_1A_3_boucles_imbriquees",
+       "t": "4. Boucles imbriquées et données",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_1A_4_boucles_imbriquees",
        "lvl": "1",
        "lvlLabel": "1re année · S1",
        "d": "Structures séquentielles, modules et bibliothèques.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 3. Boucles imbriquées et données. Structures séquentielles, modules et bibliothèques."
+       "texte": "Podcast audio ITC. 4. Boucles imbriquées et données. Structures séquentielles, modules et bibliothèques."
       },
       {
-       "t": "4. Récursivité",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_1A_4_recursivite",
+       "t": "5. Mémoire en Python",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_1A_5_memoire_python",
+       "lvl": "1",
+       "lvlLabel": "1re année · S1",
+       "d": "Variables, références, objets mutables et copies.",
+       "badge": "ITC",
+       "texte": "Podcast audio ITC. 5. Mémoire en Python. Variables, références, objets mutables et copies."
+      },
+      {
+       "t": "6. Récursivité",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_1A_6_recursivite",
        "lvl": "1",
        "lvlLabel": "1re année · S1",
        "d": "Fonctions récursives.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 4. Récursivité. Fonctions récursives."
+       "texte": "Podcast audio ITC. 6. Récursivité. Fonctions récursives."
       },
       {
-       "t": "5. Gloutons",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_1A_5_gloutons",
+       "t": "7. Gloutons",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_1A_7_gloutons",
        "lvl": "1",
        "lvlLabel": "1re année · S1",
        "d": "Algorithmes gloutons.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 5. Gloutons. Algorithmes gloutons."
+       "texte": "Podcast audio ITC. 7. Gloutons. Algorithmes gloutons."
       },
       {
-       "t": "6. Images",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_1A_6_images",
+       "t": "8. Images",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_1A_8_images",
        "lvl": "1",
        "lvlLabel": "1re année · S1",
        "d": "Matrices de pixels et images.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 6. Images. Matrices de pixels et images."
+       "texte": "Podcast audio ITC. 8. Images. Matrices de pixels et images."
       },
       {
-       "t": "7. Tris",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_1A_7_tris",
+       "t": "9. Tris",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_1A_9_tris",
        "lvl": "1",
        "lvlLabel": "1re année · S1",
        "d": "Tris par insertion, sélection, fusion, rapide, comptage.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 7. Tris. Tris par insertion, sélection, fusion, rapide, comptage."
+       "texte": "Podcast audio ITC. 9. Tris. Tris par insertion, sélection, fusion, rapide, comptage."
       },
       {
-       "t": "8. Prouver et mesurer",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_1A_8_prouver_mesurer",
+       "t": "10. Prouver et mesurer",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_1A_10_prouver_mesurer",
        "lvl": "1",
        "lvlLabel": "1re année · S2",
        "d": "Méthodes de programmation et analyse des algorithmes.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 8. Prouver et mesurer. Méthodes de programmation et analyse des algorithmes."
+       "texte": "Podcast audio ITC. 10. Prouver et mesurer. Méthodes de programmation et analyse des algorithmes."
       },
       {
-       "t": "9. Complexité d'un algorithme",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_1A_9_complexite",
+       "t": "11. Complexité d'un algorithme",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_1A_11_complexite",
        "lvl": "1",
        "lvlLabel": "1re année · S2",
        "d": "Définition et analyse des complexités d'algorithmes.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 9. Complexité d'un algorithme. Définition et analyse des complexités d'algorithmes."
+       "texte": "Podcast audio ITC. 11. Complexité d'un algorithme. Définition et analyse des complexités d'algorithmes."
       },
       {
-       "t": "10. Les nombres",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_1A_10_representation_nombres",
+       "t": "12. Les nombres",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_1A_12_representation_nombres",
        "lvl": "1",
        "lvlLabel": "1re année · S2",
        "d": "Représentation des nombres.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 10. Les nombres. Représentation des nombres."
+       "texte": "Podcast audio ITC. 12. Les nombres. Représentation des nombres."
       },
       {
-       "t": "11. Graphes",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_1A_11_graphes",
+       "t": "13. Graphes",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_1A_13_graphes",
        "lvl": "1",
        "lvlLabel": "1re année · S2",
        "d": "Bases des graphes, plus courts chemins.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 11. Graphes. Bases des graphes, plus courts chemins."
+       "texte": "Podcast audio ITC. 13. Graphes. Bases des graphes, plus courts chemins."
       }
      ]
     },
@@ -961,67 +979,67 @@
      "color": "#0284C7",
      "pages": [
       {
-       "t": "12. Bases de données (SQL)",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_12_SQL",
+       "t": "14. Bases de données (SQL)",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_14_SQL",
        "lvl": "2",
        "lvlLabel": "2e année · S3",
        "d": "Bases de données.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 12. Bases de données (SQL). Bases de données."
+       "texte": "Podcast audio ITC. 14. Bases de données (SQL). Bases de données."
       },
       {
-       "t": "13. Tables de hachage",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_13_tables_hachage",
+       "t": "15. Tables de hachage",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_15_tables_hachage",
        "lvl": "2",
        "lvlLabel": "2e année · S3",
        "d": "Dictionnaires.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 13. Tables de hachage. Dictionnaires."
+       "texte": "Podcast audio ITC. 15. Tables de hachage. Dictionnaires."
       },
       {
-       "t": "14. Programmation dynamique",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_14_programmation_dynamique",
+       "t": "16. Programmation dynamique",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_16_programmation_dynamique",
        "lvl": "2",
        "lvlLabel": "2e année · S3",
        "d": "Dictionnaires et programmation dynamique.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 14. Programmation dynamique. Dictionnaires et programmation dynamique."
+       "texte": "Podcast audio ITC. 16. Programmation dynamique. Dictionnaires et programmation dynamique."
       },
       {
-       "t": "15. Intelligence artificielle",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_15_IA",
+       "t": "17. Intelligence artificielle",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_17_IA",
        "lvl": "2",
        "lvlLabel": "2e année · S3",
        "d": "Algorithmique pour l’intelligence artificielle.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 15. Intelligence artificielle. Algorithmique pour l’intelligence artificielle."
+       "texte": "Podcast audio ITC. 17. Intelligence artificielle. Algorithmique pour l’intelligence artificielle."
       },
       {
-       "t": "16. Théorie des jeux (partie 1)",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_16_theorie_des_jeux_1",
+       "t": "18. Théorie des jeux (partie 1)",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_18_theorie_des_jeux_1",
        "lvl": "2",
        "lvlLabel": "2e année · S3",
        "d": "Algorithmique pour l’étude des jeux.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 16. Théorie des jeux (partie 1). Algorithmique pour l’étude des jeux."
+       "texte": "Podcast audio ITC. 18. Théorie des jeux (partie 1). Algorithmique pour l’étude des jeux."
       },
       {
-       "t": "17. Théorie des jeux (partie 2)",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_17_theorie_des_jeux_2",
+       "t": "19. Théorie des jeux (partie 2)",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_19_theorie_des_jeux_2",
        "lvl": "2",
        "lvlLabel": "2e année · S3",
        "d": "Algorithmique pour l’étude des jeux.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 17. Théorie des jeux (partie 2). Algorithmique pour l’étude des jeux."
+       "texte": "Podcast audio ITC. 19. Théorie des jeux (partie 2). Algorithmique pour l’étude des jeux."
       },
       {
-       "t": "18. Théorie des jeux (partie 3)",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_18_theorie_des_jeux_3",
+       "t": "20. Théorie des jeux (partie 3)",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_20_theorie_des_jeux_3",
        "lvl": "2",
        "lvlLabel": "2e année · S3",
        "d": "Algorithmique pour l’étude des jeux.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 18. Théorie des jeux (partie 3). Algorithmique pour l’étude des jeux."
+       "texte": "Podcast audio ITC. 20. Théorie des jeux (partie 3). Algorithmique pour l’étude des jeux."
       }
      ]
     },
