@@ -845,7 +845,7 @@
    "discipline": "podcasts",
    "kicker": "Podcasts — SII & ITC",
    "title": "Podcasts",
-   "desc": "Synthèses audio à écouter en ligne, dans l’ordre des programmes officiels : ITC (20 épisodes), SII (21 épisodes), introductions et épisodes de culture.",
+   "desc": "Synthèses audio à écouter en ligne, dans l’ordre des programmes officiels : ITC (21 épisodes), SII (21 épisodes), introductions et épisodes de culture.",
    "color": "#0284C7",
    "repo": "https://github.com/siicpgeamansur/podcasts",
    "groups": [
@@ -970,6 +970,15 @@
        "d": "Bases des graphes, plus courts chemins.",
        "badge": "ITC",
        "texte": "Podcast audio ITC. 13. Graphes. Bases des graphes, plus courts chemins."
+      },
+      {
+       "t": "14. Graphes : le nombre de Dieu du Rubik's Cube",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_1A_14_nombre_de_Dieu_Rubik",
+       "lvl": "1",
+       "lvlLabel": "1re année · S2",
+       "d": "Une application des graphes : résoudre le Rubik's Cube en un minimum de coups.",
+       "badge": "ITC",
+       "texte": "Podcast audio ITC. 14. Graphes : le nombre de Dieu du Rubik's Cube. Une application des graphes : résoudre le Rubik's Cube en un minimum de coups."
       }
      ]
     },
@@ -979,67 +988,67 @@
      "color": "#0284C7",
      "pages": [
       {
-       "t": "14. Bases de données (SQL)",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_14_SQL",
+       "t": "15. Bases de données (SQL)",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_15_SQL",
        "lvl": "2",
        "lvlLabel": "2e année · S3",
        "d": "Bases de données.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 14. Bases de données (SQL). Bases de données."
+       "texte": "Podcast audio ITC. 15. Bases de données (SQL). Bases de données."
       },
       {
-       "t": "15. Tables de hachage",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_15_tables_hachage",
+       "t": "16. Tables de hachage",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_16_tables_hachage",
        "lvl": "2",
        "lvlLabel": "2e année · S3",
        "d": "Dictionnaires.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 15. Tables de hachage. Dictionnaires."
+       "texte": "Podcast audio ITC. 16. Tables de hachage. Dictionnaires."
       },
       {
-       "t": "16. Programmation dynamique",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_16_programmation_dynamique",
+       "t": "17. Programmation dynamique",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_17_programmation_dynamique",
        "lvl": "2",
        "lvlLabel": "2e année · S3",
        "d": "Dictionnaires et programmation dynamique.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 16. Programmation dynamique. Dictionnaires et programmation dynamique."
+       "texte": "Podcast audio ITC. 17. Programmation dynamique. Dictionnaires et programmation dynamique."
       },
       {
-       "t": "17. Intelligence artificielle",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_17_IA",
+       "t": "18. Intelligence artificielle",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_18_IA",
        "lvl": "2",
        "lvlLabel": "2e année · S3",
        "d": "Algorithmique pour l’intelligence artificielle.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 17. Intelligence artificielle. Algorithmique pour l’intelligence artificielle."
+       "texte": "Podcast audio ITC. 18. Intelligence artificielle. Algorithmique pour l’intelligence artificielle."
       },
       {
-       "t": "18. Théorie des jeux (partie 1)",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_18_theorie_des_jeux_1",
+       "t": "19. Théorie des jeux (partie 1)",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_19_theorie_des_jeux_1",
        "lvl": "2",
        "lvlLabel": "2e année · S3",
        "d": "Algorithmique pour l’étude des jeux.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 18. Théorie des jeux (partie 1). Algorithmique pour l’étude des jeux."
+       "texte": "Podcast audio ITC. 19. Théorie des jeux (partie 1). Algorithmique pour l’étude des jeux."
       },
       {
-       "t": "19. Théorie des jeux (partie 2)",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_19_theorie_des_jeux_2",
+       "t": "20. Théorie des jeux (partie 2)",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_20_theorie_des_jeux_2",
        "lvl": "2",
        "lvlLabel": "2e année · S3",
        "d": "Algorithmique pour l’étude des jeux.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 19. Théorie des jeux (partie 2). Algorithmique pour l’étude des jeux."
+       "texte": "Podcast audio ITC. 20. Théorie des jeux (partie 2). Algorithmique pour l’étude des jeux."
       },
       {
-       "t": "20. Théorie des jeux (partie 3)",
-       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_20_theorie_des_jeux_3",
+       "t": "21. Théorie des jeux (partie 3)",
+       "u": "https://siicpgeamansur.github.io/podcasts/#ITC_2A_21_theorie_des_jeux_3",
        "lvl": "2",
        "lvlLabel": "2e année · S3",
        "d": "Algorithmique pour l’étude des jeux.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 20. Théorie des jeux (partie 3). Algorithmique pour l’étude des jeux."
+       "texte": "Podcast audio ITC. 21. Théorie des jeux (partie 3). Algorithmique pour l’étude des jeux."
       }
      ]
     },
