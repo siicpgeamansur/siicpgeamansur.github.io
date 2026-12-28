@@ -167,11 +167,11 @@
      "color": "#0070B8",
      "pages": [
       {
-       "t": "Bras robotisé 2R",
+       "t": "Bras 2R et éolienne",
        "u": "https://siicpgeamansur.github.io/mecanique/animation_2R.html",
        "lvl": "1",
        "lvlLabel": "1re année",
-       "d": "Animation de deux bras en liaison pivot entre eux, l'un étant en liaison pivot avec le bâti. Modification des longueurs des bras et des positions angulaires des pivots pour visualiser la zone inaccessible.",
+       "d": "Deux pivots en série, et l'ensemble des positions que peut atteindre leur extrémité. Bras plan 2R : modèles géométriques direct et inverse, espace de travail limité par des murs. Éolienne en 3D : portion de sphère atteinte par l'extrémité d'une pale quand la nacelle et le rotor tournent.",
        "badge": "SII"
       },
       {
