@@ -637,6 +637,14 @@
        "lvlLabel": "1re/2e",
        "d": "Jumeau numérique du véhicule autonome ParkLab (oral Centrale) : créneau en 3D, potentiomètre, Jeq et fv, épure d’Ackermann, moindres carrés et asservissement.",
        "badge": "SII"
+      },
+      {
+       "t": "Télescope Astrolab",
+       "u": "https://siicpgeamansur.github.io/Jumeaux_numeriques/astrolab.html",
+       "lvl": "1",
+       "lvlLabel": "1re/2e",
+       "d": "Jumeau numérique du télescope motorisé Astrolab (oral Centrale) : suivi d’une étoile en 3D, réduction et codeur, azimut et élévation, schéma-bloc du moteur, découplage des axes et correcteur PI.",
+       "badge": "SII"
       }
      ]
     }
