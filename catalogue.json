@@ -28,7 +28,7 @@
    "discipline": "sii",
    "kicker": "SII — Thématique",
    "title": "Jumeaux numériques",
-   "desc": "Simulation virtuelle interactive de systèmes pluritechnologiques de laboratoire (MaxPID, attelle CPM, CoMax, trieuse, Doshydro, bras de pelleteuse).",
+   "desc": "Simulation virtuelle interactive de systèmes pluritechnologiques de laboratoire (MaxPID, attelle CPM, CoMax, trieuse, Doshydro, bras de pelleteuse, robot pâtissier).",
    "color": "#0891B2",
    "gradient": "linear-gradient(135deg, #0E7490 0%, #0891B2 100%)"
   },
@@ -612,6 +612,14 @@
        "lvl": "1",
        "lvlLabel": "1re/2e",
        "d": "Jumeau numérique du bras de pelleteuse (oral Centrale) : maquette 3D, charge maximale, frottements et asservissement.",
+       "badge": "SII"
+      },
+      {
+       "t": "Robot pâtissier",
+       "u": "https://siicpgeamansur.github.io/Jumeaux_numeriques/robot_patissier.html",
+       "lvl": "1",
+       "lvlLabel": "1re/2e",
+       "d": "Jumeau numérique du robot pâtissier (oral Centrale) : maquette 3D, train épicycloïdal, volume balayé, moteur, rendement et consommation.",
        "badge": "SII"
       }
      ]
