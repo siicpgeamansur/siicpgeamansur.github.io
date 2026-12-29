@@ -629,6 +629,14 @@
        "lvlLabel": "1re/2e",
        "d": "Jumeau numérique du robot nettoyeur de vitres (oral Centrale) : maquette 3D, vitesse du centre de gravité, capteurs, adhérence et asservissement.",
        "badge": "SII"
+      },
+      {
+       "t": "Véhicule autonome ParkLab",
+       "u": "https://siicpgeamansur.github.io/Jumeaux_numeriques/parklab.html",
+       "lvl": "1",
+       "lvlLabel": "1re/2e",
+       "d": "Jumeau numérique du véhicule autonome ParkLab (oral Centrale) : créneau en 3D, potentiomètre, Jeq et fv, épure d’Ackermann, moindres carrés et asservissement.",
+       "badge": "SII"
       }
      ]
     }
