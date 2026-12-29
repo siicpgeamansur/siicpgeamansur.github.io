@@ -10,7 +10,6 @@ Ce dépôt contient la page d'accueil qui regroupe toutes les ressources interac
 | SLCI : automatique, capteurs, énergie et actionneurs | CPGE 1re et 2e année | [SLCI](https://github.com/siicpgeamansur/SLCI) |
 | Ingénierie système : chaînes fonctionnelles, diagrammes d’états | CPGE 1re année | [ingenierie_systeme](https://github.com/siicpgeamansur/ingenierie_systeme) |
 | Ingénierie numérique | CPGE | [ingenierie_numerique](https://github.com/siicpgeamansur/ingenierie_numerique) |
-| Jumeaux numériques | CPGE | [jumeaux_numeriques](https://github.com/siicpgeamansur/jumeaux_numeriques) |
 | Informatique (ITC) | CPGE 1re et 2e année | [ITC](https://github.com/siicpgeamansur/ITC) |
 | Podcasts : synthèses audio ITC (1re et 2e année) et série de cours SII (21 épisodes) | CPGE 1re et 2e année | [podcasts](https://github.com/siicpgeamansur/podcasts) |
 | Gestion : compétences et révisions | CPGE | [gestion](https://github.com/siicpgeamansur/gestion) |

@@ -24,14 +24,6 @@
    "color": "#00897B",
    "gradient": "linear-gradient(135deg, #00695C 0%, #00897B 100%)"
   },
-  "sii-jumeaux": {
-   "discipline": "sii",
-   "kicker": "SII — Thématique",
-   "title": "Jumeaux numériques",
-   "desc": "Simulation virtuelle interactive de systèmes pluritechnologiques de laboratoire (MaxPID, attelle CPM, CoMax, trieuse, Doshydro, bras de pelleteuse, robot pâtissier, robot nettoyeur de vitres).",
-   "color": "#0891B2",
-   "gradient": "linear-gradient(135deg, #0E7490 0%, #0891B2 100%)"
-  },
   "sii-systeme": {
    "discipline": "sii",
    "kicker": "SII — Thématique",
@@ -546,112 +538,6 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Manipulation, filtrage et exploitation de jeux de données expérimentales.",
-       "badge": "SII"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "sii-jumeaux",
-   "discipline": "sii",
-   "kicker": "SII — Jumeaux Numériques",
-   "title": "Jumeaux Numériques",
-   "desc": "Simulation virtuelle interactive de systèmes pluritechnologiques de laboratoire (cinématique, dynamique et asservissement).",
-   "color": "#0891B2",
-   "repo": "https://github.com/siicpgeamansur/Jumeaux_numeriques",
-   "groups": [
-    {
-     "id": null,
-     "title": null,
-     "color": "#0891B2",
-     "pages": [
-      {
-       "t": "MaxPID",
-       "u": "https://siicpgeamansur.github.io/Jumeaux_numeriques/MaxPID.html",
-       "lvl": "1",
-       "lvlLabel": "1re/2e",
-       "d": "Jumeau numérique du bras articulé asservi MaxPID : modélisation, réponse temporelle et réglage de la boucle de commande.",
-       "badge": "SII"
-      },
-      {
-       "t": "Attelle de genou (CPM)",
-       "u": "https://siicpgeamansur.github.io/Jumeaux_numeriques/attelle_CPM.html",
-       "lvl": "1",
-       "lvlLabel": "1re/2e",
-       "d": "Jumeau numérique d'une attelle de rééducation fonctionnelle du genou : cinématique et analyse des mouvements.",
-       "badge": "SII"
-      },
-      {
-       "t": "CoMax",
-       "u": "https://siicpgeamansur.github.io/Jumeaux_numeriques/CoMax.html",
-       "lvl": "1",
-       "lvlLabel": "1re/2e",
-       "d": "Jumeau numérique du système CoMax : étude comportementale, transmission de puissance et performances.",
-       "badge": "SII"
-      },
-      {
-       "t": "Trieuse de pièces",
-       "u": "https://siicpgeamansur.github.io/Jumeaux_numeriques/trieuse.html",
-       "lvl": "1",
-       "lvlLabel": "1re/2e",
-       "d": "Jumeau numérique d'une trieuse automatisée de pièces : chaîne d'information, détection et pilotage.",
-       "badge": "SII"
-      },
-      {
-       "t": "Pompe Doshydro",
-       "u": "https://siicpgeamansur.github.io/Jumeaux_numeriques/Doshydro.html",
-       "lvl": "1",
-       "lvlLabel": "1re/2e",
-       "d": "Jumeau numérique de la pompe doseuse Doshydro : transformation de mouvement, débit et régulation.",
-       "badge": "SII"
-      },
-      {
-       "t": "Bras de pelleteuse",
-       "u": "https://siicpgeamansur.github.io/Jumeaux_numeriques/pelleteuse.html",
-       "lvl": "1",
-       "lvlLabel": "1re/2e",
-       "d": "Jumeau numérique du bras de pelleteuse (oral Centrale) : maquette 3D, charge maximale, frottements et asservissement.",
-       "badge": "SII"
-      },
-      {
-       "t": "Robot pâtissier",
-       "u": "https://siicpgeamansur.github.io/Jumeaux_numeriques/robot_patissier.html",
-       "lvl": "1",
-       "lvlLabel": "1re/2e",
-       "d": "Jumeau numérique du robot pâtissier (oral Centrale) : maquette 3D, train épicycloïdal, volume balayé, moteur, rendement et consommation.",
-       "badge": "SII"
-      },
-      {
-       "t": "Robot nettoyeur de vitres",
-       "u": "https://siicpgeamansur.github.io/Jumeaux_numeriques/robot_vitres.html",
-       "lvl": "1",
-       "lvlLabel": "1re/2e",
-       "d": "Jumeau numérique du robot nettoyeur de vitres (oral Centrale) : maquette 3D, vitesse du centre de gravité, capteurs, adhérence et asservissement.",
-       "badge": "SII"
-      },
-      {
-       "t": "Véhicule autonome ParkLab",
-       "u": "https://siicpgeamansur.github.io/Jumeaux_numeriques/parklab.html",
-       "lvl": "1",
-       "lvlLabel": "1re/2e",
-       "d": "Jumeau numérique du véhicule autonome ParkLab (oral Centrale) : créneau en 3D, potentiomètre, Jeq et fv, épure d’Ackermann, moindres carrés et asservissement.",
-       "badge": "SII"
-      },
-      {
-       "t": "Télescope Astrolab",
-       "u": "https://siicpgeamansur.github.io/Jumeaux_numeriques/astrolab.html",
-       "lvl": "1",
-       "lvlLabel": "1re/2e",
-       "d": "Jumeau numérique du télescope motorisé Astrolab (oral Centrale) : suivi d’une étoile en 3D, réduction et codeur, azimut et élévation, schéma-bloc du moteur, découplage des axes et correcteur PI.",
-       "badge": "SII"
-      },
-      {
-       "t": "Lyre motorisée Yoke",
-       "u": "https://siicpgeamansur.github.io/Jumeaux_numeriques/yoke.html",
-       "lvl": "1",
-       "lvlLabel": "1re/2e",
-       "d": "Jumeau numérique de la lyre motorisée Yoke (oral Centrale) : vidéoprojecteur orienté en PAN et TILT en 3D, grafcet d’initialisation, codeur incrémental, identification du moteur, trapèze de vitesse et correcteur PI.",
        "badge": "SII"
       }
      ]
