@@ -645,6 +645,14 @@
        "lvlLabel": "1re/2e",
        "d": "Jumeau numérique du télescope motorisé Astrolab (oral Centrale) : suivi d’une étoile en 3D, réduction et codeur, azimut et élévation, schéma-bloc du moteur, découplage des axes et correcteur PI.",
        "badge": "SII"
+      },
+      {
+       "t": "Lyre motorisée Yoke",
+       "u": "https://siicpgeamansur.github.io/Jumeaux_numeriques/yoke.html",
+       "lvl": "1",
+       "lvlLabel": "1re/2e",
+       "d": "Jumeau numérique de la lyre motorisée Yoke (oral Centrale) : vidéoprojecteur orienté en PAN et TILT en 3D, grafcet d’initialisation, codeur incrémental, identification du moteur, trapèze de vitesse et correcteur PI.",
+       "badge": "SII"
       }
      ]
     }
