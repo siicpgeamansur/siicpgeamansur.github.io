@@ -28,7 +28,7 @@
    "discipline": "sii",
    "kicker": "SII — Thématique",
    "title": "Jumeaux numériques",
-   "desc": "Simulation virtuelle interactive de systèmes pluritechnologiques de laboratoire (MaxPID, attelle CPM, CoMax, trieuse, Doshydro).",
+   "desc": "Simulation virtuelle interactive de systèmes pluritechnologiques de laboratoire (MaxPID, attelle CPM, CoMax, trieuse, Doshydro, bras de pelleteuse).",
    "color": "#0891B2",
    "gradient": "linear-gradient(135deg, #0E7490 0%, #0891B2 100%)"
   },
@@ -604,6 +604,14 @@
        "lvl": "1",
        "lvlLabel": "1re/2e",
        "d": "Jumeau numérique de la pompe doseuse Doshydro : transformation de mouvement, débit et régulation.",
+       "badge": "SII"
+      },
+      {
+       "t": "Bras de pelleteuse",
+       "u": "https://siicpgeamansur.github.io/Jumeaux_numeriques/pelleteuse.html",
+       "lvl": "1",
+       "lvlLabel": "1re/2e",
+       "d": "Jumeau numérique du bras de pelleteuse (oral Centrale) : maquette 3D, charge maximale, frottements et asservissement.",
        "badge": "SII"
       }
      ]
