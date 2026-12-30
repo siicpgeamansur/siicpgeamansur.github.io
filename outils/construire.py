@@ -135,8 +135,69 @@ def lire(url, sources):
 # ---------------------------------------------------------------- page d'accueil
 def e(s): return html.escape(s or '', quote=True)
 
+def cle(u): return u[len(BASE):] if u.startswith(BASE) else u
+
+STATUT = '<button class="st" type="button" data-s="" aria-label="Marquer comme faite"></button>'
+ETOILE = ('<button class="fav" type="button" aria-pressed="false" aria-label="Ajouter aux favoris"><svg viewBox="0 0 24 24" aria-hidden="true">'
+          '<path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1L3.2 9.6l6.1-.8z"/></svg></button>')
+LECTURE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>'
+
+def verifier(cat, pages, motifs):
+    """Arrête la construction si le catalogue renvoie à une page, un type ou un motif inexistant."""
+    pb = []
+    for k, (p, d, _) in pages.items():
+        if p.get('type', d.get('type')) not in cat['types']: pb.append(f'{k} : type inconnu')
+        if p.get('motif') and p['motif'] not in motifs: pb.append(f'{k} : motif inconnu « {p["motif"]} »')
+        pb += [f'{k} : podcast introuvable {x}' for x in p.get('podcasts', []) if x not in pages]
+    for q in cat.get('parcours', []):
+        pb += [f'parcours {q["id"]} : page introuvable {x}' for x in q['etapes'] if x not in pages]
+    if pb: sys.exit('catalogue.json à corriger :\n  ' + '\n  '.join(pb))
+
+def carte(cat, d, g, p, pages):
+    ty = cat['types'][p.get('type', d['type'])]
+    motif = f'<svg class="mo" viewBox="0 0 64 64" aria-hidden="true"><use href="#m-{p["motif"]}"/></svg>' if p.get('motif') else ''
+    pods = ''.join(f'<a class="pod" href="{e(BASE + x)}" title="Podcast associé"><span aria-hidden="true">🎧</span><span class="vh">Podcast associé : </span>{e(pages[x][0]["t"])}</a>'
+                   for x in p.get('podcasts', []))
+    return (f'<article class="card" data-k="{e(cle(p["u"]))}" data-d="{d["id"]}" data-g="{e(g.get("id") or "")}" data-disc="{d["discipline"]}" data-n="{e(p.get("lvl") or "")}" data-b="{e(p.get("badge") or "")}">'
+            f'{motif}<div class="meta"><span class="tag d"><span aria-hidden="true">{ty["icone"]}</span> {e(ty["nom"])}</span><span class="tag">{e(p.get("lvlLabel", ""))}</span></div>'
+            f'<h4><a class="lk" href="{e(p["u"])}">{e(p["t"])}</a></h4>'
+            f'<p>{e(p["d"])}</p><div class="hit"></div>' + (f'<div class="pods">{pods}</div>' if pods else '') +
+            f'<div class="go"><span class="act">{ACTION.get(d["discipline"], "Ouvrir")}{ARROW}</span>{ETOILE}{STATUT}</div></article>')
+
+def ligne(d, g, p):
+    """épisode de podcast : une ligne de liste de lecture"""
+    m = re.match(r'(\d+)\. (.*)', p['t'])
+    num, titre = (m.group(1), m.group(2)) if m else ('', p['t'])
+    desc = '' if re.match(r'(Épisode de culture|Culture (SII|ITC))', p['d']) else re.sub(r'[ .,]+$', '', p['d'])
+    return (f'<div class="card row" data-k="{e(cle(p["u"]))}" data-d="{d["id"]}" data-g="{e(g.get("id") or "")}" data-disc="{d["discipline"]}" data-n="{e(p.get("lvl") or "")}" data-b="{e(p.get("badge") or "")} {e(p.get("lvlLabel") or "")} podcast">'
+            f'<span class="play">{LECTURE}</span><span class="num">{num}</span>'
+            f'<div class="rt"><h4><a class="lk" href="{e(p["u"])}" title="{e(p["d"])}">{e(titre)}</a></h4>' + (f'<p>{e(desc)}</p>' if desc else '') + '<div class="hit"></div></div>'
+            f'<span class="tag d">{e(p.get("badge", ""))}</span><span class="dur">{e(p.get("duree", ""))}</span>{ETOILE}{STATUT}</div>')
+
+def rendu_parcours(cat, pages):
+    if not cat.get('parcours'): return ''
+    niv = {'1': '1re année', '2': '2e année', 's': 'Seconde'}
+    h = ['<section class="dom" id="parcours" style="--c:#0F766E"><details class="grp" data-id="parcours" open><summary><h2>Parcours guidés</h2>'
+         '<span class="sd">Podcasts et simulateurs d’un même chapitre, dans l’ordre pour réviser.</span></summary><div class="packs">']
+    for q in cat['parcours']:
+        et = [pages[x] for x in q['etapes']]
+        li = ''.join(f'<li data-k="{e(x)}"><a href="{e(BASE + x)}"><span aria-hidden="true">{cat["types"][p.get("type", d["type"])]["icone"]}</span>'
+                     f'<span>{e(re.sub(r"^[0-9]+[.] ", "", p["t"]))}</span><i aria-hidden="true"></i></a></li>' for x, (p, d, g) in zip(q['etapes'], et))
+        themes = ' '.join(dict.fromkeys(y for p, d, g in et for y in (d['id'], g.get('id')) if y and d['id'] != 'podcasts'))
+        h.append(f'<details class="pack" id="p-{q["id"]}" data-p="{q["id"]}" data-disc="{q["discipline"]}" data-n="{q["lvl"]}" data-t="{themes}" style="--c:{coul(cat, et)}">'
+                 f'<summary><span class="pt"><b>{e(q["t"])}</b><small>{niv.get(q["lvl"], "")} · <span class="pn">{len(et)} étapes</span></small></span><span class="pb" aria-hidden="true"><i></i></span></summary>'
+                 f'<p>{e(q["d"])}</p><ol>{li}</ol><button class="link plink" type="button">Copier le lien du parcours</button></details>')
+    h.append('</div></details></section>')
+    return '\n'.join(h)
+
+def coul(cat, etapes):
+    return next((d['color'] for p, d, g in etapes if d['id'] != 'podcasts'), '#0F766E')
+
 def rendu(cat):
     D, nav, cartes, depots = cat['domains'], [], [], []
+    modele = open(os.path.join(ICI, 'modele.html'), encoding='utf-8').read()
+    pages = {cle(p['u']): (p, d, g) for d in D for g in d['groups'] for p in g['pages']}
+    verifier(cat, pages, set(re.findall(r'<symbol id="m-([^"]+)"', modele)))
     par_disc = {}
     for d in D: par_disc.setdefault(d['discipline'], []).append(d)
     nb = lambda d: sum(len(g['pages']) for g in d['groups'])
@@ -156,30 +217,29 @@ def rendu(cat):
             nav.append(f'<div class="dd"><button class="nl" type="button" data-disc="{disc}" aria-pressed="false" aria-haspopup="true">{lab} ▾</button><div class="dd-menu">{menu}</div></div>')
         else:
             nav.append(f'<button class="nl" type="button" data-disc="{disc}" aria-pressed="false">{lab}</button>')
+    sauts = ['<a href="#parcours" style="--c:#0F766E">Parcours</a>'] if cat.get('parcours') else []
     for d in D:
         c = d['color']
-        h = [f'<section class="dom" data-disc="{d["discipline"]}" style="--c:{c}">',
-             f'<div class="dom-h"><div><small>{e(d["kicker"])}</small><h2>{e(d["title"])}</h2><p>{e(d["desc"])}</p></div>']
+        sauts.append(f'<a href="#{d["id"]}" style="--c:{c}">{e(d.get("court") or d["title"])}</a>')
+        onde = '<svg viewBox="0 0 64 64" aria-hidden="true"><use href="#m-onde"/></svg>' if d['id'] == 'podcasts' else ''
+        h = [f'<section class="dom" id="{d["id"]}" data-disc="{d["discipline"]}" style="--c:{c}">',
+             f'<div class="dom-h"><div><small>{e(d["kicker"])}</small><h2>{onde}{e(d["title"])}</h2><p>{e(d["desc"])}</p></div>']
         if d.get('repo'):
             h.append(f'<a class="repo" href="{e(d["repo"])}" target="_blank" rel="noopener">Code source ↗</a>')
             depots.append(f'<li><a href="{e(d["repo"])}" target="_blank" rel="noopener">{e(d["title"].split(" — ")[0])}</a></li>')
-        h.append('</div>')
-        for g in d['groups']:
+        h.append(f'<div class="prog"><span class="pbar" aria-hidden="true"><i class="v"></i><i class="f"></i></span><span class="ptxt">0 / {nb(d)} explorés</span></div></div>')
+        liste = d['id'] == 'podcasts'
+        for i, g in enumerate(d['groups']):
             gc = g.get('color') or c
-            h.append(f'<div class="grp" style="--c:{gc}">' + (f'<h3><i></i>{e(g["title"])}</h3>' if g.get('title') else ''))
-            h.append('<div class="grid">')
-            for p in g['pages']:
-                h.append(
-                    f'<a class="card" href="{e(p["u"])}" data-d="{d["id"]}" data-g="{e(g.get("id") or "")}" data-disc="{d["discipline"]}" data-n="{e(p.get("lvl") or "")}">'
-                    f'<div class="card-h"><b>{e(p["t"])}</b><span class="meta"><span class="tag d">{e(p.get("badge", ""))}</span><span class="tag">{e(p.get("lvlLabel", ""))}</span></span></div>'
-                    f'<p>{e(p["d"])}</p><div class="hit"></div><span class="sp"></span>'
-                    f'<span class="go"><span>{ACTION.get(d["discipline"], "Ouvrir")}</span>{ARROW}</span></a>')
-            h.append('</div></div>')
+            h.append(f'<details class="grp" data-id="{d["id"]}-{e(g.get("id") or g.get("title") or str(i))}" style="--c:{gc}" open><summary><h3>{e(g.get("title") or "Toutes les pages")}</h3><span class="gn">{len(g["pages"])}</span></summary>')
+            h.append(f'<div class="{"list" if liste else "grid"}">')
+            h += [ligne(d, g, p) if liste else carte(cat, d, g, p, pages) for p in g['pages']]
+            h.append('</div></details>')
         h.append('</section>')
         cartes.append('\n'.join(h))
-    modele = open(os.path.join(ICI, 'modele.html'), encoding='utf-8').read()
     total = sum(nb(d) for d in D)
-    out = (modele.replace('<!--NAV-->', ''.join(nav)).replace('<!--CARDS-->', '\n'.join(cartes))
+    out = (modele.replace('<!--NAV-->', ''.join(nav)).replace('<!--SAUTS-->', ''.join(sauts))
+           .replace('<!--CARDS-->', rendu_parcours(cat, pages) + '\n' + '\n'.join(cartes))
            .replace('<!--REPOS-->', ''.join(dict.fromkeys(depots)))
            .replace('<!--THEMES-->', json.dumps(cat['themes'], ensure_ascii=False).replace('</', '<\\/'))
            .replace('<!--STAMP-->', f'{total} pages · mis à jour le {datetime.date.today().strftime("%d/%m/%Y")}'))

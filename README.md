@@ -18,7 +18,11 @@ Ce dépôt contient la page d'accueil qui regroupe toutes les ressources interac
 ## Fonctionnement de la page d'accueil
 
 - **Filtrage instantané** par discipline, par thématique (menus SII et ITC) et par niveau.
-- **Podcasts** : une carte par épisode ; elle ouvre le lecteur audio directement sur cet épisode (`podcasts/#SII_2A_14_dynamique_PFD`, par exemple).
+- **Programme déroulant** : domaine, puis sous-rubrique, puis pages. Colonne de gauche sur ordinateur, bouton « Programme » sur téléphone.
+- **Parcours guidés** : podcasts et simulateurs d’un même chapitre, dans l’ordre. Chaque parcours a son lien (`?p=reducteurs-dynamique`).
+- **Suivi de l’élève** : pages vues, faites ou à revoir, favoris, progression et pages récentes. Tout reste dans le navigateur (clé `sii-accueil` de `localStorage`), rien n’est envoyé.
+- **Groupes repliables**, avec « Tout replier / Tout déplier ».
+- **Podcasts** : une ligne par épisode ; elle ouvre le lecteur audio directement sur cet épisode (`podcasts/#SII_2A_14_dynamique_PFD`, par exemple).
 - **Recherche plein texte** : la barre de recherche porte sur les titres et sur le contenu de toutes les pages (cours, activités, quiz). Plusieurs mots possibles, accents facultatifs ; un extrait surligné indique où le mot a été trouvé. Raccourcis : <kbd>/</kbd> pour rechercher, <kbd>Échap</kbd> pour effacer.
 - **Lien partageable** : l'adresse reflète la sélection (`?q=bode&n=2`, `?t=itc-graphes`…) ; le bouton « Copier le lien » la copie.
 - **Thème sombre** partagé avec toutes les pages du site.
@@ -29,6 +33,8 @@ La liste des pages n'est écrite qu'à un seul endroit : **`catalogue.json`** (d
 
 1. Modifier `catalogue.json`.
    Pour un épisode de podcast, l'adresse est `https://siicpgeamansur.github.io/podcasts/#<fichier sans extension>` et la clé `texte` donne le texte indexé par la recherche (la page du lecteur n'est pas téléchargée).
+   Champs facultatifs d'une page : `motif` (dessin en filigrane, à choisir parmi les `<symbol id="m-…">` de `outils/modele.html`), `type` (icône, à choisir dans `types` ; par défaut celui du domaine), `podcasts` (épisodes associés) et `duree` (épisodes).
+   Les parcours guidés se modifient dans la liste `parcours` : chaque étape est l'adresse d'une page sans `https://siicpgeamansur.github.io/`. Le script signale toute adresse inexistante.
 2. Lancer `python3 outils/construire.py` (Python 3.8+, aucune dépendance).
    Le script régénère `index.html` (cartes, menus, compteurs) et `search-index.json` (texte de chaque page, téléchargé depuis le site).
    Avec des clones locaux des dépôts : `python3 outils/construire.py --sources chemin/vers/les/clones`.

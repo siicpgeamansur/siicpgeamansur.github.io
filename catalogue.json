@@ -89,6 +89,288 @@
    "gradient": "linear-gradient(135deg, #5B21B6 0%, #7C3AED 100%)"
   }
  },
+ "types": {
+  "meca": {
+   "icone": "⚙️",
+   "nom": "Mécanique"
+  },
+  "auto": {
+   "icone": "🎯",
+   "nom": "Asservissement"
+  },
+  "capteur": {
+   "icone": "📡",
+   "nom": "Capteurs"
+  },
+  "energie": {
+   "icone": "⚡",
+   "nom": "Énergie"
+  },
+  "num": {
+   "icone": "🧮",
+   "nom": "Numérique"
+  },
+  "syst": {
+   "icone": "🧩",
+   "nom": "Système"
+  },
+  "python": {
+   "icone": "🐍",
+   "nom": "Python"
+  },
+  "podcast": {
+   "icone": "🎧",
+   "nom": "Podcast"
+  },
+  "jeu": {
+   "icone": "🎮",
+   "nom": "Jeu"
+  },
+  "quiz": {
+   "icone": "📝",
+   "nom": "Quiz / Exam"
+  },
+  "methode": {
+   "icone": "🧭",
+   "nom": "Méthode"
+  },
+  "snt": {
+   "icone": "💡",
+   "nom": "Activité SNT"
+  }
+ },
+ "parcours": [
+  {
+   "id": "cinematique",
+   "t": "Cinématique",
+   "d": "Des outils géométriques au roulement sans glissement.",
+   "lvl": "1",
+   "discipline": "sii",
+   "etapes": [
+    "podcasts/#SII_1A_5_outils_geometriques",
+    "mecanique/coordonnees.html",
+    "mecanique/figures_geometrales.html",
+    "podcasts/#SII_1A_6_cinematique",
+    "mecanique/animation_2R.html",
+    "mecanique/rsg.html",
+    "mecanique/loi_entree_sortie.html"
+   ]
+  },
+  {
+   "id": "liaisons-mecanismes",
+   "t": "Liaisons et théorie des mécanismes",
+   "d": "Reconnaître les liaisons, tracer le schéma, compter les mobilités.",
+   "lvl": "2",
+   "discipline": "sii",
+   "etapes": [
+    "mecanique/liaisons_usuelles.html",
+    "mecanique/schema_cinematique.html",
+    "podcasts/#SII_culture_torseur",
+    "mecanique/champ_vectoriel.html",
+    "podcasts/#SII_2A_13_theorie_mecanismes",
+    "mecanique/TdM.html"
+   ]
+  },
+  {
+   "id": "statique-frottement",
+   "t": "Statique et frottement",
+   "d": "Choisir un isolement, écrire le PFS, traiter l’adhérence.",
+   "lvl": "1",
+   "discipline": "sii",
+   "etapes": [
+    "podcasts/#SII_1A_11_statique",
+    "mecanique/strategie_isolement.html",
+    "podcasts/#SII_1A_12_frottement_hyperstatisme",
+    "mecanique/arc-boutement.html",
+    "mecanique/poulies_courroies_palan.html"
+   ]
+  },
+  {
+   "id": "reducteurs-dynamique",
+   "t": "Réducteurs et dynamique",
+   "d": "Du rapport de réduction au choix du moteur.",
+   "lvl": "2",
+   "discipline": "sii",
+   "etapes": [
+    "podcasts/#SII_1A_10_transmissions",
+    "mecanique/reducteurs.html",
+    "podcasts/#SII_2A_14_dynamique_PFD",
+    "mecanique/cinetique.html",
+    "podcasts/#SII_2A_15_energetique",
+    "mecanique/TEC.html",
+    "mecanique/trapeze_de_vitesse.html"
+   ]
+  },
+  {
+   "id": "solides-tournants",
+   "t": "Solides en rotation",
+   "d": "Matrice d’inertie, équilibrage et effets gyroscopiques.",
+   "lvl": "2",
+   "discipline": "sii",
+   "etapes": [
+    "mecanique/cinetique.html",
+    "podcasts/#SII_2A_14_dynamique_PFD",
+    "mecanique/equation_differentielle_mouvement.html",
+    "mecanique/equilibrage_dynamique.html",
+    "mecanique/gyroscope.html"
+   ]
+  },
+  {
+   "id": "slci-modeliser",
+   "t": "Modéliser un SLCI",
+   "d": "Schéma-bloc, fonctions de transfert et identification.",
+   "lvl": "1",
+   "discipline": "sii",
+   "etapes": [
+    "podcasts/#SII_1A_3_SLCI_modeliser",
+    "SLCI/calcul_ftbf.html",
+    "SLCI/abaques_reponse_echelon_unitaire.html",
+    "SLCI/identification_temporelle.html",
+    "SLCI/performances.html"
+   ]
+  },
+  {
+   "id": "stabilite-correcteurs",
+   "t": "Stabilité et correcteurs",
+   "d": "Marges, pôles, puis réglage d’un correcteur.",
+   "lvl": "2",
+   "discipline": "sii",
+   "etapes": [
+    "SLCI/Bode.html",
+    "SLCI/etude_poles.html",
+    "podcasts/#SII_2A_20_stabilite_FTBO_FTBF",
+    "SLCI/stabilite_ft.html",
+    "podcasts/#SII_2A_18_SLCI_performances",
+    "SLCI/asservissement_P_PI_PID.html",
+    "podcasts/#SII_2A_19_reglages_systemes_instables",
+    "SLCI/reglage_correcteurs.html"
+   ]
+  },
+  {
+   "id": "capteurs-numerisation",
+   "t": "Capteurs et numérisation",
+   "d": "De la grandeur mesurée au signal numérique.",
+   "lvl": "1",
+   "discipline": "sii",
+   "etapes": [
+    "podcasts/#SII_culture_capteurs",
+    "SLCI/capteurs.html",
+    "podcasts/#SII_1A_7_information_numerique",
+    "SLCI/CAN_CNA.html",
+    "podcasts/#SII_culture_incertitudes_mesure"
+   ]
+  },
+  {
+   "id": "moteurs-energie",
+   "t": "Énergie et moteurs",
+   "d": "Alimenter, comprendre et identifier un moteur électrique.",
+   "lvl": "2",
+   "discipline": "sii",
+   "etapes": [
+    "podcasts/#SII_culture_conversion_electrique",
+    "SLCI/alimentation_elec.html",
+    "podcasts/#SII_2A_16_puissance_RdM",
+    "SLCI/moteurs_electriques.html",
+    "SLCI/identification_mcc.html"
+   ]
+  },
+  {
+   "id": "recherche-complexite",
+   "t": "Recherche et complexité",
+   "d": "Chercher dans une liste, puis mesurer le coût.",
+   "lvl": "1",
+   "discipline": "itc",
+   "etapes": [
+    "podcasts/#ITC_1A_3_chercher",
+    "ITC/recherche_sequentielle_boucles_imbriquees.html",
+    "ITC/dichotomie.html",
+    "podcasts/#ITC_1A_10_prouver_mesurer",
+    "podcasts/#ITC_1A_11_complexite",
+    "ITC/methodes_analyse_algorithmes.html"
+   ]
+  },
+  {
+   "id": "recursivite-tris",
+   "t": "Récursivité et tris",
+   "d": "La pile d’appels, puis les tris qui l’utilisent.",
+   "lvl": "1",
+   "discipline": "itc",
+   "etapes": [
+    "podcasts/#ITC_1A_6_recursivite",
+    "ITC/recursivite.html",
+    "podcasts/#ITC_1A_9_tris",
+    "ITC/algorithmes_tri.html"
+   ]
+  },
+  {
+   "id": "graphes",
+   "t": "Graphes",
+   "d": "Parcours, plus courts chemins, et le Rubik’s Cube.",
+   "lvl": "1",
+   "discipline": "itc",
+   "etapes": [
+    "podcasts/#ITC_1A_13_graphes",
+    "ITC/dfs_bfs_dijkstra.html",
+    "ITC/parcours_graphes.html",
+    "podcasts/#ITC_1A_14_nombre_de_Dieu_Rubik",
+    "SNT/atelier_rubiks_cube.html"
+   ]
+  },
+  {
+   "id": "dynamique-hachage",
+   "t": "Hachage et programmation dynamique",
+   "d": "Des dictionnaires à la mémoïsation.",
+   "lvl": "2",
+   "discipline": "itc",
+   "etapes": [
+    "podcasts/#ITC_2A_16_tables_hachage",
+    "ITC/tables_de_hachage.html",
+    "podcasts/#ITC_2A_17_programmation_dynamique",
+    "ITC/programmation_dynamique.html"
+   ]
+  },
+  {
+   "id": "ia-jeux",
+   "t": "IA et théorie des jeux",
+   "d": "Apprentissage automatique, puis stratégies gagnantes.",
+   "lvl": "2",
+   "discipline": "itc",
+   "etapes": [
+    "podcasts/#ITC_2A_18_IA",
+    "ITC/ia.html",
+    "podcasts/#ITC_2A_19_theorie_des_jeux_1",
+    "podcasts/#ITC_2A_20_theorie_des_jeux_2",
+    "podcasts/#ITC_2A_21_theorie_des_jeux_3",
+    "ITC/theorie_des_jeux.html"
+   ]
+  },
+  {
+   "id": "internet-web",
+   "t": "Internet et le Web",
+   "d": "Des paquets aux réseaux sociaux.",
+   "lvl": "s",
+   "discipline": "snt",
+   "etapes": [
+    "SNT/activite_snt_internet.html",
+    "SNT/activite_snt_Web.html",
+    "SNT/activite_snt_reseaux_sociaux.html",
+    "SNT/activite_snt_lan.html"
+   ]
+  },
+  {
+   "id": "objets-donnees",
+   "t": "Images, objets et données",
+   "d": "Photo numérique, GPS, objets connectés et tables.",
+   "lvl": "s",
+   "discipline": "snt",
+   "etapes": [
+    "SNT/activite_snt_photographie_numerique.html",
+    "SNT/activite_snt_carte_GPS.html",
+    "SNT/activite_snt_objets_connectes.html",
+    "SNT/activite_snt_donnees_structurees.html"
+   ]
+  }
+ ],
  "domains": [
   {
    "id": "sii-mecanique",
@@ -110,7 +392,11 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Visualiser les différents systèmes de coordonnées d'un point : cartésiennes, cylindriques et sphériques.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "axes",
+       "podcasts": [
+        "podcasts/#SII_1A_5_outils_geometriques"
+       ]
       },
       {
        "t": "Figures géométriques",
@@ -118,7 +404,11 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Visualiser et s'entraîner à manipuler les figures géométriques et leurs projections.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "solide",
+       "podcasts": [
+        "podcasts/#SII_1A_5_outils_geometriques"
+       ]
       },
       {
        "t": "Loi entrée-sortie",
@@ -126,7 +416,11 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Visualiser et s'entraîner aux lois entrée-sortie.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "courbe",
+       "podcasts": [
+        "podcasts/#SII_1A_10_transmissions"
+       ]
       }
      ]
     },
@@ -141,7 +435,11 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Visualiser et s'entraîner à connaître les torseurs statiques et cinématiques de chaque liaison usuelle.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "pivot",
+       "podcasts": [
+        "podcasts/#SII_1A_6_cinematique"
+       ]
       },
       {
        "t": "Dessiner un schéma cinématique",
@@ -149,7 +447,11 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Passer du schéma cinématique au graphe des liaisons et inversement, puis analyser un plan ou une maquette 3D : 28 mécanismes animés.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "schema",
+       "podcasts": [
+        "podcasts/#SII_1A_6_cinematique"
+       ]
       },
       {
        "t": "Champ vectoriel d'un torseur",
@@ -157,7 +459,12 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Visualiser le champ vectoriel associé à un torseur.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "vecteurs",
+       "podcasts": [
+        "podcasts/#SII_culture_torseur",
+        "podcasts/#SII_1A_5_outils_geometriques"
+       ]
       }
      ]
     },
@@ -172,7 +479,11 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Deux pivots en série, et l'ensemble des positions que peut atteindre leur extrémité. Bras plan 2R : modèles géométriques direct et inverse, espace de travail limité par des murs. Éolienne en 3D : portion de sphère atteinte par l'extrémité d'une pale quand la nacelle et le rotor tournent.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "bras",
+       "podcasts": [
+        "podcasts/#SII_1A_6_cinematique"
+       ]
       },
       {
        "t": "Roulement sans glissement",
@@ -180,7 +491,11 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Comprendre le glissement et la condition de roulement sans glissement d'une roue sur le sol.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "roue",
+       "podcasts": [
+        "podcasts/#SII_1A_6_cinematique"
+       ]
       },
       {
        "t": "Réducteurs",
@@ -188,7 +503,11 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "d": "Visualiser des réducteurs à train d'engrenages simple ou à train épicycloïdal.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "engrenages",
+       "podcasts": [
+        "podcasts/#SII_1A_10_transmissions"
+       ]
       },
       {
        "t": "Théorie des mécanismes",
@@ -196,7 +515,11 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "d": "Déterminer le degré de mobilité, l'hyperstatisme et la liaison équivalente d'un mécanisme.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "quadrilatere",
+       "podcasts": [
+        "podcasts/#SII_2A_13_theorie_mecanismes"
+       ]
       }
      ]
     },
@@ -211,7 +534,11 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "d": "Comprendre comment la matrice d'inertie se simplifie selon la géométrie du solide.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "inertie",
+       "podcasts": [
+        "podcasts/#SII_2A_14_dynamique_PFD"
+       ]
       }
      ]
     },
@@ -226,7 +553,11 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "d": "Choisir le point où écrire le théorème de l'énergie cinétique.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "eclair",
+       "podcasts": [
+        "podcasts/#SII_2A_15_energetique"
+       ]
       }
      ]
     },
@@ -241,7 +572,11 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Choisir le système à isoler et faire le bilan des actions mécaniques extérieures pour résoudre un problème de statique.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "isolement",
+       "podcasts": [
+        "podcasts/#SII_1A_11_statique"
+       ]
       },
       {
        "t": "Arc-boutement",
@@ -249,7 +584,11 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Visualiser le phénomène d'arc-boutement.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "cone",
+       "podcasts": [
+        "podcasts/#SII_1A_12_frottement_hyperstatisme"
+       ]
       },
       {
        "t": "Poulies, courroies et palan",
@@ -257,7 +596,11 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Visualiser les poulies et comprendre le principe du palan.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "poulie",
+       "podcasts": [
+        "podcasts/#SII_2A_21_poulie_courroie_palan"
+       ]
       },
       {
        "t": "Équilibrage dynamique d'un rotor",
@@ -265,7 +608,11 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "d": "Visualiser l'équilibrage dynamique d'un rotor.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "rotor",
+       "podcasts": [
+        "podcasts/#SII_2A_14_dynamique_PFD"
+       ]
       },
       {
        "t": "Équations différentielles du mouvement",
@@ -273,7 +620,11 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "d": "Établir et résoudre les équations différentielles du mouvement.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "ressort",
+       "podcasts": [
+        "podcasts/#SII_2A_14_dynamique_PFD"
+       ]
       },
       {
        "t": "Effets gyroscopiques",
@@ -281,7 +632,11 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "d": "Visualiser et comprendre les effets gyroscopiques.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "gyroscope",
+       "podcasts": [
+        "podcasts/#SII_2A_14_dynamique_PFD"
+       ]
       },
       {
        "t": "Hydro-nettoyeur",
@@ -289,7 +644,11 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Visualiser l'hydro-nettoyeur vu en TD.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "goutte",
+       "podcasts": [
+        "podcasts/#SII_1A_10_transmissions"
+       ]
       },
       {
        "t": "Pertes dynamiques",
@@ -297,7 +656,12 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "d": "Visualiser les pertes dynamiques.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "vis",
+       "podcasts": [
+        "podcasts/#SII_1A_12_frottement_hyperstatisme",
+        "podcasts/#SII_2A_16_puissance_RdM"
+       ]
       }
      ]
     },
@@ -312,7 +676,11 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "d": "Dimensionner un actionneur commandé en trapèze de vitesse sur l'exemple d'un palan (moteur, réducteur à deux étages, tambour, charge) : animation du cycle, couple statique de maintien, couple dynamique en accélération, inertie équivalente et vérification du moteur (couple de pic, couple efficace, vitesse, accélération maximale admissible).",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "trapeze",
+       "podcasts": [
+        "podcasts/#SII_2A_15_energetique"
+       ]
       },
       {
        "t": "Circuits hydrauliques",
@@ -320,11 +688,17 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "d": "Schémas hydrauliques normalisés interactifs : piloter un vérin simple ou double effet, un moteur hydraulique et deux vérins en séquence (distributeurs à commande manuelle ou électrique, limiteur, soupape de séquence, réducteur de débit, accumulateur, vannes). Haute pression en rouge, basse pression en bleu.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "verin",
+       "podcasts": [
+        "podcasts/#SII_culture_circuits_hydrauliques"
+       ]
       }
      ]
     }
-   ]
+   ],
+   "type": "meca",
+   "court": "Méca"
   },
   {
    "id": "sii-slci",
@@ -346,7 +720,11 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Visualiser le lien entre les abaques et la réponse d'un système du second ordre à un échelon unitaire.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "echelon",
+       "podcasts": [
+        "podcasts/#SII_1A_3_SLCI_modeliser"
+       ]
       },
       {
        "t": "Identification temporelle",
@@ -354,7 +732,11 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Identification temporelle d'une fonction de transfert (1er et 2nd ordre) à partir d'une réponse.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "echelon1",
+       "podcasts": [
+        "podcasts/#SII_1A_3_SLCI_modeliser"
+       ]
       },
       {
        "t": "Calcul de FTBF",
@@ -362,7 +744,11 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Calculer les fonctions de transfert en boucle fermée de différents schémas-blocs.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "boucle",
+       "podcasts": [
+        "podcasts/#SII_1A_3_SLCI_modeliser"
+       ]
       },
       {
        "t": "Diagramme de Bode",
@@ -370,7 +756,12 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "d": "Tracer le diagramme de Bode d'un produit de fonctions de transfert et lire les marges de stabilité (gain et phase).",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "bode",
+       "podcasts": [
+        "podcasts/#SII_1A_3_SLCI_modeliser",
+        "podcasts/#SII_2A_18_SLCI_performances"
+       ]
       },
       {
        "t": "Étude des pôles",
@@ -378,7 +769,11 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "d": "Visualiser les pôles dans le domaine complexe et temporel.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "poles",
+       "podcasts": [
+        "podcasts/#SII_2A_20_stabilite_FTBO_FTBF"
+       ]
       },
       {
        "t": "Stabilité d'une FT",
@@ -386,7 +781,11 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "d": "Conclure sur la stabilité : Bode de la FTBO et marges, critère des signes et pôles de la FTBF, 14 exemples avec réponses à un Dirac, un échelon et une rampe.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "marges",
+       "podcasts": [
+        "podcasts/#SII_2A_20_stabilite_FTBO_FTBF"
+       ]
       },
       {
        "t": "Non-linéarités",
@@ -394,7 +793,11 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "d": "Étude des principales non-linéarités (saturation, seuil, hystérésis, jeu) et de leur impact sur les systèmes asservis.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "saturation",
+       "podcasts": [
+        "podcasts/#SII_2A_18_SLCI_performances"
+       ]
       },
       {
        "t": "Linéarisation, matrisation",
@@ -402,7 +805,8 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "d": "Écriture matricielle d'un système et linéarisation autour d'un point d'équilibre.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "matrice"
       },
       {
        "t": "Performances des SLCI",
@@ -410,7 +814,11 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Rappels des performances (stabilité, précision, rapidité) et expérimentation des formules pour bien les assimiler.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "jauge",
+       "podcasts": [
+        "podcasts/#SII_2A_18_SLCI_performances"
+       ]
       },
       {
        "t": "Correcteurs P, PI et PID",
@@ -418,7 +826,11 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "d": "Observer l'effet des correcteurs proportionnel, intégral et dérivé sur un asservissement.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "curseurs",
+       "podcasts": [
+        "podcasts/#SII_2A_18_SLCI_performances"
+       ]
       },
       {
        "t": "Correcteurs SLCI : vision physique",
@@ -426,7 +838,11 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "d": "Comprendre ce que fait chaque correcteur (P, I, PI, PD, PID, avance de phase) sur la stabilité, la précision et la rapidité. Réponse temporelle, Bode de la FTBO avec marges, démarches de réglage pas à pas, quiz et mode examen chronométré.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "curseurs",
+       "podcasts": [
+        "podcasts/#SII_2A_18_SLCI_performances"
+       ]
       },
       {
        "t": "Réglages de correcteurs",
@@ -434,7 +850,11 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "d": "Méthodes de réglage des différents types de correcteurs.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "curseurs",
+       "podcasts": [
+        "podcasts/#SII_2A_19_reglages_systemes_instables"
+       ]
       },
       {
        "t": "Correcteurs numériques",
@@ -442,7 +862,11 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "d": "Les SLCI dans la vraie vie sont discrets et non continus : discrétisation et comportement en temps discret.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "escalier",
+       "podcasts": [
+        "podcasts/#SII_1A_7_information_numerique"
+       ]
       },
       {
        "t": "IA et asservissement",
@@ -450,7 +874,11 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "d": "L'IA pour asservir l'impossible : des systèmes non linéaires.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "neurones",
+       "podcasts": [
+        "podcasts/#SII_2A_17_IA"
+       ]
       },
       {
        "t": "CAN, CNA et récurrences",
@@ -458,7 +886,11 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "badge": "SII",
-       "d": "Échantillonnage, quantification, Shannon, bloqueur d'ordre zéro, discrétisation d'Euler et correcteur PI numérique."
+       "d": "Échantillonnage, quantification, Shannon, bloqueur d'ordre zéro, discrétisation d'Euler et correcteur PI numérique.",
+       "motif": "escalier",
+       "podcasts": [
+        "podcasts/#SII_1A_7_information_numerique"
+       ]
       },
       {
        "t": "Identification fréquentielle",
@@ -466,7 +898,11 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "badge": "SII",
-       "d": "Identifier un premier ou un second ordre à partir d'un diagramme de Bode : réponse harmonique, lecture des asymptotes, ajustement."
+       "d": "Identifier un premier ou un second ordre à partir d'un diagramme de Bode : réponse harmonique, lecture des asymptotes, ajustement.",
+       "motif": "bode",
+       "podcasts": [
+        "podcasts/#SII_1A_3_SLCI_modeliser"
+       ]
       }
      ]
     },
@@ -481,7 +917,12 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Quatre onglets : potentiomètre rotatif, codeur incrémental, codeur absolu (binaire et code Gray), jauge de contrainte et pont de Wheatstone.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "codeur",
+       "type": "capteur",
+       "podcasts": [
+        "podcasts/#SII_culture_capteurs"
+       ]
       }
      ]
     },
@@ -496,7 +937,12 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Principe d'une alimentation réglable en alternatif ou en continu.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "sinus",
+       "type": "energie",
+       "podcasts": [
+        "podcasts/#SII_culture_conversion_electrique"
+       ]
       },
       {
        "t": "Moteurs électriques",
@@ -504,7 +950,12 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "d": "Fonctionnement et caractéristiques des moteurs électriques.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "moteur",
+       "type": "energie",
+       "podcasts": [
+        "podcasts/#SII_2A_16_puissance_RdM"
+       ]
       },
       {
        "t": "Identification d'une MCC",
@@ -512,11 +963,18 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "d": "Identification des paramètres d'un moteur à courant continu (MCC).",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "moteur",
+       "type": "energie",
+       "podcasts": [
+        "podcasts/#SII_2A_16_puissance_RdM"
+       ]
       }
      ]
     }
-   ]
+   ],
+   "type": "auto",
+   "court": "SLCI"
   },
   {
    "id": "sii-numerique",
@@ -538,7 +996,11 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Méthodes numériques de résolution d'équations algébriques et différentielles.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "racine",
+       "podcasts": [
+        "podcasts/#SII_1A_8_methodes_numeriques"
+       ]
       },
       {
        "t": "Traitement de données",
@@ -546,11 +1008,18 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Manipulation, filtrage et exploitation de jeux de données expérimentales.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "nuage",
+       "podcasts": [
+        "podcasts/#SII_1A_8_methodes_numeriques",
+        "podcasts/#SII_culture_incertitudes_mesure"
+       ]
       }
      ]
     }
-   ]
+   ],
+   "type": "num",
+   "court": "Num"
   },
   {
    "id": "sii-systeme",
@@ -572,7 +1041,11 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Visualiser et s'entraîner à connaître les éléments des chaînes fonctionnelles et la réversibilité des éléments.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "chaine",
+       "podcasts": [
+        "podcasts/#SII_1A_2_analyse_systemes"
+       ]
       },
       {
        "t": "Diagrammes d'états",
@@ -580,11 +1053,17 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Visualiser et s'entraîner à manipuler les diagrammes d'états et les chronogrammes.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "etats",
+       "podcasts": [
+        "podcasts/#SII_1A_9_diagrammes_etat"
+       ]
       }
      ]
     }
-   ]
+   ],
+   "type": "syst",
+   "court": "Syst"
   },
   {
    "id": "itc",
@@ -606,7 +1085,11 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Types de base, chaînes, tuples, listes et structures de contrôle (if, while, for) : ateliers, cours et QCM.",
-       "badge": "ITC"
+       "badge": "ITC",
+       "motif": "accolades",
+       "podcasts": [
+        "podcasts/#ITC_1A_1_variables_boucles_fonctions"
+       ]
       },
       {
        "t": "Modules et bibliothèques",
@@ -614,7 +1097,11 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Découverte des modules et bibliothèques en Python.",
-       "badge": "ITC"
+       "badge": "ITC",
+       "motif": "modules",
+       "podcasts": [
+        "podcasts/#ITC_1A_4_boucles_imbriquees"
+       ]
       },
       {
        "t": "Matrices de pixels et images",
@@ -622,7 +1109,11 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Manipulation d'images numériques comme matrices de pixels.",
-       "badge": "ITC"
+       "badge": "ITC",
+       "motif": "pixels",
+       "podcasts": [
+        "podcasts/#ITC_1A_8_images"
+       ]
       },
       {
        "t": "Récursivité",
@@ -630,7 +1121,11 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Visualisation de la pile d'appels et apprentissage des concepts de base de la récursivité.",
-       "badge": "ITC"
+       "badge": "ITC",
+       "motif": "recursion",
+       "podcasts": [
+        "podcasts/#ITC_1A_6_recursivite"
+       ]
       }
      ]
     },
@@ -645,7 +1140,12 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Entraînement à la recherche séquentielle et aux boucles imbriquées.",
-       "badge": "ITC"
+       "badge": "ITC",
+       "motif": "loupe",
+       "podcasts": [
+        "podcasts/#ITC_1A_3_chercher",
+        "podcasts/#ITC_1A_4_boucles_imbriquees"
+       ]
       },
       {
        "t": "Dichotomie",
@@ -653,7 +1153,11 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Visualisation et pratique pas à pas de la recherche dichotomique.",
-       "badge": "ITC"
+       "badge": "ITC",
+       "motif": "dichotomie",
+       "podcasts": [
+        "podcasts/#ITC_1A_3_chercher"
+       ]
       },
       {
        "t": "Algorithmes gloutons",
@@ -661,7 +1165,11 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Illustration du principe glouton et de ses applications classiques.",
-       "badge": "ITC"
+       "badge": "ITC",
+       "motif": "pieces",
+       "podcasts": [
+        "podcasts/#ITC_1A_7_gloutons"
+       ]
       },
       {
        "t": "Algorithmes de tri",
@@ -669,7 +1177,11 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "d": "Visualisation et entraînement sur les principaux algorithmes de tri.",
-       "badge": "ITC"
+       "badge": "ITC",
+       "motif": "tri",
+       "podcasts": [
+        "podcasts/#ITC_1A_9_tris"
+       ]
       }
      ]
     },
@@ -684,7 +1196,12 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Méthodes de conception, terminaison, correction et complexité asymptotique.",
-       "badge": "ITC"
+       "badge": "ITC",
+       "motif": "complexite",
+       "podcasts": [
+        "podcasts/#ITC_1A_10_prouver_mesurer",
+        "podcasts/#ITC_1A_11_complexite"
+       ]
       }
      ]
     },
@@ -699,7 +1216,11 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Visualisation du codage binaire des entiers et de la norme IEEE 754 (virgule flottante).",
-       "badge": "ITC"
+       "badge": "ITC",
+       "motif": "binaire",
+       "podcasts": [
+        "podcasts/#ITC_1A_12_representation_nombres"
+       ]
       },
       {
        "t": "Tables de hachage",
@@ -707,7 +1228,11 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "d": "Fonctionnement interne des dictionnaires, fonctions de hachage et gestion des collisions.",
-       "badge": "ITC"
+       "badge": "ITC",
+       "motif": "hachage",
+       "podcasts": [
+        "podcasts/#ITC_2A_16_tables_hachage"
+       ]
       }
      ]
     },
@@ -722,7 +1247,11 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "d": "Parcours de graphes (DFS, BFS) et recherche de plus court chemin.",
-       "badge": "ITC"
+       "badge": "ITC",
+       "motif": "graphe",
+       "podcasts": [
+        "podcasts/#ITC_1A_13_graphes"
+       ]
       },
       {
        "t": "Parcours de graphes animés",
@@ -730,7 +1259,11 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "d": "Largeur, profondeur, Dijkstra, Bellman-Ford et Floyd-Warshall pas à pas sur sept graphes, avec tableur des distances, cours et quiz corrigé.",
-       "badge": "ITC"
+       "badge": "ITC",
+       "motif": "graphe",
+       "podcasts": [
+        "podcasts/#ITC_1A_13_graphes"
+       ]
       }
      ]
     },
@@ -745,7 +1278,11 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "d": "Console SQL interactive embarquée : jointures, agrégats, HAVING et liaison Python (sqlite3).",
-       "badge": "ITC"
+       "badge": "ITC",
+       "motif": "base",
+       "podcasts": [
+        "podcasts/#ITC_2A_15_SQL"
+       ]
       }
      ]
     },
@@ -760,7 +1297,11 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "d": "Illustration de la résolution de problèmes d'optimisation par programmation dynamique.",
-       "badge": "ITC"
+       "badge": "ITC",
+       "motif": "grille",
+       "podcasts": [
+        "podcasts/#ITC_2A_17_programmation_dynamique"
+       ]
       },
       {
        "t": "Intelligence artificielle & Machine Learning",
@@ -768,7 +1309,11 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "d": "k-NN, k-moyennes, descente de gradient, arbres de décision, matrice de confusion et perceptron.",
-       "badge": "ITC"
+       "badge": "ITC",
+       "motif": "neurones",
+       "podcasts": [
+        "podcasts/#ITC_2A_18_IA"
+       ]
       },
       {
        "t": "Théorie des jeux",
@@ -776,11 +1321,18 @@
        "lvl": "2",
        "lvlLabel": "2e année",
        "d": "Exploration des stratégies et des algorithmes de théorie des jeux (MinMax, etc.).",
-       "badge": "ITC"
+       "badge": "ITC",
+       "motif": "morpion",
+       "podcasts": [
+        "podcasts/#ITC_2A_19_theorie_des_jeux_1",
+        "podcasts/#ITC_2A_20_theorie_des_jeux_2"
+       ]
       }
      ]
     }
-   ]
+   ],
+   "type": "python",
+   "court": "ITC"
   },
   {
    "id": "podcasts",
@@ -803,7 +1355,8 @@
        "lvlLabel": "1re année · S1",
        "d": "Langage Python (annexe).",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 1. Variables, boucles, fonctions. Langage Python (annexe)."
+       "texte": "Podcast audio ITC. 1. Variables, boucles, fonctions. Langage Python (annexe).",
+       "duree": "20 min"
       },
       {
        "t": "2. Programmer proprement",
@@ -812,7 +1365,8 @@
        "lvlLabel": "1re année · S1",
        "d": "Bonnes pratiques : spécification, tests, lisibilité.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 2. Programmer proprement. Bonnes pratiques : spécification, tests, lisibilité."
+       "texte": "Podcast audio ITC. 2. Programmer proprement. Bonnes pratiques : spécification, tests, lisibilité.",
+       "duree": "22 min"
       },
       {
        "t": "3. Chercher",
@@ -821,7 +1375,8 @@
        "lvlLabel": "1re année · S1",
        "d": "Recherche séquentielle, dictionnaire, dichotomie, exponentiation rapide.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 3. Chercher. Recherche séquentielle, dictionnaire, dichotomie, exponentiation rapide."
+       "texte": "Podcast audio ITC. 3. Chercher. Recherche séquentielle, dictionnaire, dichotomie, exponentiation rapide.",
+       "duree": "16 min"
       },
       {
        "t": "4. Boucles imbriquées et données",
@@ -830,7 +1385,8 @@
        "lvlLabel": "1re année · S1",
        "d": "Structures séquentielles, modules et bibliothèques.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 4. Boucles imbriquées et données. Structures séquentielles, modules et bibliothèques."
+       "texte": "Podcast audio ITC. 4. Boucles imbriquées et données. Structures séquentielles, modules et bibliothèques.",
+       "duree": "13 min"
       },
       {
        "t": "5. Mémoire en Python",
@@ -839,7 +1395,8 @@
        "lvlLabel": "1re année · S1",
        "d": "Variables, références, objets mutables et copies.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 5. Mémoire en Python. Variables, références, objets mutables et copies."
+       "texte": "Podcast audio ITC. 5. Mémoire en Python. Variables, références, objets mutables et copies.",
+       "duree": "15 min"
       },
       {
        "t": "6. Récursivité",
@@ -848,7 +1405,8 @@
        "lvlLabel": "1re année · S1",
        "d": "Fonctions récursives.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 6. Récursivité. Fonctions récursives."
+       "texte": "Podcast audio ITC. 6. Récursivité. Fonctions récursives.",
+       "duree": "22 min"
       },
       {
        "t": "7. Gloutons",
@@ -857,7 +1415,8 @@
        "lvlLabel": "1re année · S1",
        "d": "Algorithmes gloutons.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 7. Gloutons. Algorithmes gloutons."
+       "texte": "Podcast audio ITC. 7. Gloutons. Algorithmes gloutons.",
+       "duree": "20 min"
       },
       {
        "t": "8. Images",
@@ -866,7 +1425,8 @@
        "lvlLabel": "1re année · S1",
        "d": "Matrices de pixels et images.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 8. Images. Matrices de pixels et images."
+       "texte": "Podcast audio ITC. 8. Images. Matrices de pixels et images.",
+       "duree": "17 min"
       },
       {
        "t": "9. Tris",
@@ -875,7 +1435,8 @@
        "lvlLabel": "1re année · S1",
        "d": "Tris par insertion, sélection, fusion, rapide, comptage.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 9. Tris. Tris par insertion, sélection, fusion, rapide, comptage."
+       "texte": "Podcast audio ITC. 9. Tris. Tris par insertion, sélection, fusion, rapide, comptage.",
+       "duree": "17 min"
       },
       {
        "t": "10. Prouver et mesurer",
@@ -884,7 +1445,8 @@
        "lvlLabel": "1re année · S2",
        "d": "Méthodes de programmation et analyse des algorithmes.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 10. Prouver et mesurer. Méthodes de programmation et analyse des algorithmes."
+       "texte": "Podcast audio ITC. 10. Prouver et mesurer. Méthodes de programmation et analyse des algorithmes.",
+       "duree": "25 min"
       },
       {
        "t": "11. Complexité d'un algorithme",
@@ -893,7 +1455,8 @@
        "lvlLabel": "1re année · S2",
        "d": "Définition et analyse des complexités d'algorithmes.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 11. Complexité d'un algorithme. Définition et analyse des complexités d'algorithmes."
+       "texte": "Podcast audio ITC. 11. Complexité d'un algorithme. Définition et analyse des complexités d'algorithmes.",
+       "duree": "25 min"
       },
       {
        "t": "12. Les nombres",
@@ -902,7 +1465,8 @@
        "lvlLabel": "1re année · S2",
        "d": "Représentation des nombres.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 12. Les nombres. Représentation des nombres."
+       "texte": "Podcast audio ITC. 12. Les nombres. Représentation des nombres.",
+       "duree": "21 min"
       },
       {
        "t": "13. Graphes",
@@ -911,7 +1475,8 @@
        "lvlLabel": "1re année · S2",
        "d": "Bases des graphes, plus courts chemins.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 13. Graphes. Bases des graphes, plus courts chemins."
+       "texte": "Podcast audio ITC. 13. Graphes. Bases des graphes, plus courts chemins.",
+       "duree": "16 min"
       },
       {
        "t": "14. Graphes : le nombre de Dieu du Rubik's Cube",
@@ -920,7 +1485,8 @@
        "lvlLabel": "1re année · S2",
        "d": "Une application des graphes : résoudre le Rubik's Cube en un minimum de coups.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 14. Graphes : le nombre de Dieu du Rubik's Cube. Une application des graphes : résoudre le Rubik's Cube en un minimum de coups."
+       "texte": "Podcast audio ITC. 14. Graphes : le nombre de Dieu du Rubik's Cube. Une application des graphes : résoudre le Rubik's Cube en un minimum de coups.",
+       "duree": "17 min"
       }
      ]
     },
@@ -936,7 +1502,8 @@
        "lvlLabel": "2e année · S3",
        "d": "Bases de données.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 15. Bases de données (SQL). Bases de données."
+       "texte": "Podcast audio ITC. 15. Bases de données (SQL). Bases de données.",
+       "duree": "27 min"
       },
       {
        "t": "16. Tables de hachage",
@@ -945,7 +1512,8 @@
        "lvlLabel": "2e année · S3",
        "d": "Dictionnaires.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 16. Tables de hachage. Dictionnaires."
+       "texte": "Podcast audio ITC. 16. Tables de hachage. Dictionnaires.",
+       "duree": "21 min"
       },
       {
        "t": "17. Programmation dynamique",
@@ -954,7 +1522,8 @@
        "lvlLabel": "2e année · S3",
        "d": "Dictionnaires et programmation dynamique.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 17. Programmation dynamique. Dictionnaires et programmation dynamique."
+       "texte": "Podcast audio ITC. 17. Programmation dynamique. Dictionnaires et programmation dynamique.",
+       "duree": "23 min"
       },
       {
        "t": "18. Intelligence artificielle",
@@ -963,7 +1532,8 @@
        "lvlLabel": "2e année · S3",
        "d": "Algorithmique pour l’intelligence artificielle.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 18. Intelligence artificielle. Algorithmique pour l’intelligence artificielle."
+       "texte": "Podcast audio ITC. 18. Intelligence artificielle. Algorithmique pour l’intelligence artificielle.",
+       "duree": "21 min"
       },
       {
        "t": "19. Théorie des jeux (partie 1)",
@@ -972,7 +1542,8 @@
        "lvlLabel": "2e année · S3",
        "d": "Algorithmique pour l’étude des jeux.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 19. Théorie des jeux (partie 1). Algorithmique pour l’étude des jeux."
+       "texte": "Podcast audio ITC. 19. Théorie des jeux (partie 1). Algorithmique pour l’étude des jeux.",
+       "duree": "30 min"
       },
       {
        "t": "20. Théorie des jeux (partie 2)",
@@ -981,7 +1552,8 @@
        "lvlLabel": "2e année · S3",
        "d": "Algorithmique pour l’étude des jeux.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 20. Théorie des jeux (partie 2). Algorithmique pour l’étude des jeux."
+       "texte": "Podcast audio ITC. 20. Théorie des jeux (partie 2). Algorithmique pour l’étude des jeux.",
+       "duree": "13 min"
       },
       {
        "t": "21. Théorie des jeux (partie 3)",
@@ -990,7 +1562,8 @@
        "lvlLabel": "2e année · S3",
        "d": "Algorithmique pour l’étude des jeux.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. 21. Théorie des jeux (partie 3). Algorithmique pour l’étude des jeux."
+       "texte": "Podcast audio ITC. 21. Théorie des jeux (partie 3). Algorithmique pour l’étude des jeux.",
+       "duree": "19 min"
       }
      ]
     },
@@ -1006,7 +1579,8 @@
        "lvlLabel": "Culture",
        "d": "Épisode de culture ITC : Informaticiens.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. Informaticiens. Épisode de culture ITC : Informaticiens."
+       "texte": "Podcast audio ITC. Informaticiens. Épisode de culture ITC : Informaticiens.",
+       "duree": "18 min"
       },
       {
        "t": "IA et programmation Python",
@@ -1015,7 +1589,8 @@
        "lvlLabel": "Culture",
        "d": "Épisode de culture ITC : IA et programmation Python.",
        "badge": "ITC",
-       "texte": "Podcast audio ITC. IA et programmation Python. Épisode de culture ITC : IA et programmation Python."
+       "texte": "Podcast audio ITC. IA et programmation Python. Épisode de culture ITC : IA et programmation Python.",
+       "duree": "10 min"
       }
      ]
     },
@@ -1031,7 +1606,8 @@
        "lvlLabel": "Introduction",
        "d": "Introduction au domaine SLCI.",
        "badge": "SII",
-       "texte": "Podcast audio SII. Introduction SLCI. Introduction au domaine SLCI."
+       "texte": "Podcast audio SII. Introduction SLCI. Introduction au domaine SLCI.",
+       "duree": "18 min"
       },
       {
        "t": "Introduction Mécanique",
@@ -1040,7 +1616,8 @@
        "lvlLabel": "Introduction",
        "d": "Introduction au domaine Mécanique.",
        "badge": "SII",
-       "texte": "Podcast audio SII. Introduction Mécanique. Introduction au domaine Mécanique."
+       "texte": "Podcast audio SII. Introduction Mécanique. Introduction au domaine Mécanique.",
+       "duree": "16 min"
       }
      ]
     },
@@ -1056,7 +1633,8 @@
        "lvlLabel": "Épisode 1 · 1re année",
        "d": "Impact environnemental, ACV · S1.",
        "badge": "SII",
-       "texte": "Podcast audio SII. 1. Analyse du cycle de vie. Impact environnemental, ACV · S1."
+       "texte": "Podcast audio SII. 1. Analyse du cycle de vie. Impact environnemental, ACV · S1.",
+       "duree": "18 min"
       },
       {
        "t": "2. Analyse des systèmes",
@@ -1065,7 +1643,8 @@
        "lvlLabel": "Épisode 2 · 1re année",
        "d": "Matière d’œuvre, chaînes, exigences · SysML, écarts, modèles.",
        "badge": "SII",
-       "texte": "Podcast audio SII. 2. Analyse des systèmes. Matière d’œuvre, chaînes, exigences · SysML, écarts, modèles."
+       "texte": "Podcast audio SII. 2. Analyse des systèmes. Matière d’œuvre, chaînes, exigences · SysML, écarts, modèles.",
+       "duree": "16 min"
       },
       {
        "t": "3. SLCI : modéliser",
@@ -1074,7 +1653,8 @@
        "lvlLabel": "Épisode 3 · 1re année",
        "d": "Boucle fermée, Laplace, 1er ordre · 2e ordre, Bode, identification.",
        "badge": "SII",
-       "texte": "Podcast audio SII. 3. SLCI : modéliser. Boucle fermée, Laplace, 1er ordre · 2e ordre, Bode, identification."
+       "texte": "Podcast audio SII. 3. SLCI : modéliser. Boucle fermée, Laplace, 1er ordre · 2e ordre, Bode, identification.",
+       "duree": "18 min"
       },
       {
        "t": "4. Modélisation causale/acausale",
@@ -1083,7 +1663,8 @@
        "lvlLabel": "Épisode 4 · 1re année",
        "d": "Des efforts/flux à la modélisation acausale numérique.",
        "badge": "SII",
-       "texte": "Podcast audio SII. 4. Modélisation causale/acausale. Des efforts/flux à la modélisation acausale numérique."
+       "texte": "Podcast audio SII. 4. Modélisation causale/acausale. Des efforts/flux à la modélisation acausale numérique.",
+       "duree": "16 min"
       },
       {
        "t": "5. Outils géométriques",
@@ -1092,7 +1673,8 @@
        "lvlLabel": "Épisode 5 · 1re année",
        "d": "Projection, produit scalaire, moment · Produit vectoriel, torseurs.",
        "badge": "SII",
-       "texte": "Podcast audio SII. 5. Outils géométriques. Projection, produit scalaire, moment · Produit vectoriel, torseurs."
+       "texte": "Podcast audio SII. 5. Outils géométriques. Projection, produit scalaire, moment · Produit vectoriel, torseurs.",
+       "duree": "22 min"
       },
       {
        "t": "6. Cinématique",
@@ -1101,7 +1683,8 @@
        "lvlLabel": "Épisode 6 · 1re année",
        "d": "Liaisons, V = rω, composition · Torseur cinématique, RSG, CIR, accélération.",
        "badge": "SII",
-       "texte": "Podcast audio SII. 6. Cinématique. Liaisons, V = rω, composition · Torseur cinématique, RSG, CIR, accélération."
+       "texte": "Podcast audio SII. 6. Cinématique. Liaisons, V = rω, composition · Torseur cinématique, RSG, CIR, accélération.",
+       "duree": "25 min"
       },
       {
        "t": "7. Information numérique",
@@ -1110,7 +1693,8 @@
        "lvlLabel": "Épisode 7 · 1re année",
        "d": "Binaire, logique, machines à états · CAN, Shannon, Gray, réseaux.",
        "badge": "SII",
-       "texte": "Podcast audio SII. 7. Information numérique. Binaire, logique, machines à états · CAN, Shannon, Gray, réseaux."
+       "texte": "Podcast audio SII. 7. Information numérique. Binaire, logique, machines à états · CAN, Shannon, Gray, réseaux.",
+       "duree": "25 min"
       },
       {
        "t": "8. Méthodes numériques",
@@ -1119,7 +1703,8 @@
        "lvlLabel": "Épisode 8 · 1re année",
        "d": "Intégrations, dérivée, résolution d'équations différentielles, .",
        "badge": "SII",
-       "texte": "Podcast audio SII. 8. Méthodes numériques. Intégrations, dérivée, résolution d'équations différentielles, ."
+       "texte": "Podcast audio SII. 8. Méthodes numériques. Intégrations, dérivée, résolution d'équations différentielles, .",
+       "duree": "17 min"
       },
       {
        "t": "9. Diagrammes d'états",
@@ -1128,7 +1713,8 @@
        "lvlLabel": "Épisode 9 · 1re année",
        "d": "Comportement séquentiel · S2.",
        "badge": "SII",
-       "texte": "Podcast audio SII. 9. Diagrammes d'états. Comportement séquentiel · S2."
+       "texte": "Podcast audio SII. 9. Diagrammes d'états. Comportement séquentiel · S2.",
+       "duree": "17 min"
       },
       {
        "t": "10. Transmissions",
@@ -1137,7 +1723,8 @@
        "lvlLabel": "Épisode 10 · 1re année",
        "d": "Engrenages, vis-écrou, crémaillère · Trains épicycloïdaux, loi entrée-sortie.",
        "badge": "SII",
-       "texte": "Podcast audio SII. 10. Transmissions. Engrenages, vis-écrou, crémaillère · Trains épicycloïdaux, loi entrée-sortie."
+       "texte": "Podcast audio SII. 10. Transmissions. Engrenages, vis-écrou, crémaillère · Trains épicycloïdaux, loi entrée-sortie.",
+       "duree": "25 min"
       },
       {
        "t": "11. Statique",
@@ -1146,7 +1733,8 @@
        "lvlLabel": "Épisode 11 · 1re année",
        "d": "PFS, leviers, centre de gravité · Stratégie d’isolement, stabilité.",
        "badge": "SII",
-       "texte": "Podcast audio SII. 11. Statique. PFS, leviers, centre de gravité · Stratégie d’isolement, stabilité."
+       "texte": "Podcast audio SII. 11. Statique. PFS, leviers, centre de gravité · Stratégie d’isolement, stabilité.",
+       "duree": "15 min"
       },
       {
        "t": "12. Frottement, hyperstatisme",
@@ -1155,7 +1743,8 @@
        "lvlLabel": "Épisode 12 · 1re année",
        "d": "Coulomb, arc-boutement · Degré h, liaisons équivalentes.",
        "badge": "SII",
-       "texte": "Podcast audio SII. 12. Frottement, hyperstatisme. Coulomb, arc-boutement · Degré h, liaisons équivalentes."
+       "texte": "Podcast audio SII. 12. Frottement, hyperstatisme. Coulomb, arc-boutement · Degré h, liaisons équivalentes.",
+       "duree": "23 min"
       }
      ]
     },
@@ -1171,7 +1760,8 @@
        "lvlLabel": "Épisode 13 · 2e année",
        "d": "Mobilité, hyperstatisme, liaisons équivalentes.",
        "badge": "SII",
-       "texte": "Podcast audio SII. 13. Théorie des mécanismes. Mobilité, hyperstatisme, liaisons équivalentes."
+       "texte": "Podcast audio SII. 13. Théorie des mécanismes. Mobilité, hyperstatisme, liaisons équivalentes.",
+       "duree": "24 min"
       },
       {
        "t": "14. Dynamique (PFD)",
@@ -1180,7 +1770,8 @@
        "lvlLabel": "Épisode 14 · 2e année",
        "d": "PFD, moment d’inertie, Huygens · Matrice d’inertie, gyroscopie, équilibrage.",
        "badge": "SII",
-       "texte": "Podcast audio SII. 14. Dynamique (PFD). PFD, moment d’inertie, Huygens · Matrice d’inertie, gyroscopie, équilibrage."
+       "texte": "Podcast audio SII. 14. Dynamique (PFD). PFD, moment d’inertie, Huygens · Matrice d’inertie, gyroscopie, équilibrage.",
+       "duree": "17 min"
       },
       {
        "t": "15. Énergétique",
@@ -1189,7 +1780,8 @@
        "lvlLabel": "Épisode 15 · 2e année",
        "d": "Puissance, TEC, rendement · Inertie équivalente, choix moteur.",
        "badge": "SII",
-       "texte": "Podcast audio SII. 15. Énergétique. Puissance, TEC, rendement · Inertie équivalente, choix moteur."
+       "texte": "Podcast audio SII. 15. Énergétique. Puissance, TEC, rendement · Inertie équivalente, choix moteur.",
+       "duree": "13 min"
       },
       {
        "t": "16. Puissance et RdM",
@@ -1198,7 +1790,8 @@
        "lvlLabel": "Épisode 16 · 2e année",
        "d": "Wh, MLI, moteur CC · Irréversibilité, traction, flexion.",
        "badge": "SII",
-       "texte": "Podcast audio SII. 16. Puissance et RdM. Wh, MLI, moteur CC · Irréversibilité, traction, flexion."
+       "texte": "Podcast audio SII. 16. Puissance et RdM. Wh, MLI, moteur CC · Irréversibilité, traction, flexion.",
+       "duree": "25 min"
       },
       {
        "t": "17. Intelligence artificielle",
@@ -1207,7 +1800,8 @@
        "lvlLabel": "Épisode 17 · 2e année",
        "d": "Démarche IA, matrice de confusion · S3-S4.",
        "badge": "SII",
-       "texte": "Podcast audio SII. 17. Intelligence artificielle. Démarche IA, matrice de confusion · S3-S4."
+       "texte": "Podcast audio SII. 17. Intelligence artificielle. Démarche IA, matrice de confusion · S3-S4.",
+       "duree": "22 min"
       },
       {
        "t": "18. SLCI : performances",
@@ -1216,7 +1810,8 @@
        "lvlLabel": "Épisode 18 · 2e année",
        "d": "Stabilité, précision, P-I-D · Marges, correcteurs, non-linéarités.",
        "badge": "SII",
-       "texte": "Podcast audio SII. 18. SLCI : performances. Stabilité, précision, P-I-D · Marges, correcteurs, non-linéarités."
+       "texte": "Podcast audio SII. 18. SLCI : performances. Stabilité, précision, P-I-D · Marges, correcteurs, non-linéarités.",
+       "duree": "12 min"
       },
       {
        "t": "19. SLCI : réglages instabilités",
@@ -1225,7 +1820,8 @@
        "lvlLabel": "Épisode 19 · 2e année",
        "d": "Anti-wind up, compensation pôles dominants, réglage fréquentiel.",
        "badge": "SII",
-       "texte": "Podcast audio SII. 19. SLCI : réglages instabilités. Anti-wind up, compensation pôles dominants, réglage fréquentiel."
+       "texte": "Podcast audio SII. 19. SLCI : réglages instabilités. Anti-wind up, compensation pôles dominants, réglage fréquentiel.",
+       "duree": "20 min"
       },
       {
        "t": "20. SLCI : stabilité, FTBO et FTBF",
@@ -1234,7 +1830,8 @@
        "lvlLabel": "Épisode 20 · 2e année",
        "d": "Stabilité en boucle fermée à partir de la FTBO.",
        "badge": "SII",
-       "texte": "Podcast audio SII. 20. SLCI : stabilité, FTBO et FTBF. Stabilité en boucle fermée à partir de la FTBO."
+       "texte": "Podcast audio SII. 20. SLCI : stabilité, FTBO et FTBF. Stabilité en boucle fermée à partir de la FTBO.",
+       "duree": "15 min"
       },
       {
        "t": "21. Poulies, courroies et palans",
@@ -1243,7 +1840,8 @@
        "lvlLabel": "Épisode 21 · 2e année",
        "d": "Transmission de puissance par lien flexible, palans.",
        "badge": "SII",
-       "texte": "Podcast audio SII. 21. Poulies, courroies et palans. Transmission de puissance par lien flexible, palans."
+       "texte": "Podcast audio SII. 21. Poulies, courroies et palans. Transmission de puissance par lien flexible, palans.",
+       "duree": "23 min"
       }
      ]
     },
@@ -1259,7 +1857,8 @@
        "lvlLabel": "Culture",
        "d": "Épisode de culture SII : Torseur.",
        "badge": "SII",
-       "texte": "Podcast audio SII. Torseur. Épisode de culture SII : Torseur."
+       "texte": "Podcast audio SII. Torseur. Épisode de culture SII : Torseur.",
+       "duree": "21 min"
       },
       {
        "t": "Capteurs",
@@ -1268,7 +1867,8 @@
        "lvlLabel": "Culture",
        "d": "Épisode de culture SII : Capteurs.",
        "badge": "SII",
-       "texte": "Podcast audio SII. Capteurs. Épisode de culture SII : Capteurs."
+       "texte": "Podcast audio SII. Capteurs. Épisode de culture SII : Capteurs.",
+       "duree": "27 min"
       },
       {
        "t": "Conversion électrique",
@@ -1277,7 +1877,8 @@
        "lvlLabel": "Culture",
        "d": "Épisode de culture SII : Conversion électrique.",
        "badge": "SII",
-       "texte": "Podcast audio SII. Conversion électrique. Épisode de culture SII : Conversion électrique."
+       "texte": "Podcast audio SII. Conversion électrique. Épisode de culture SII : Conversion électrique.",
+       "duree": "18 min"
       },
       {
        "t": "Ingénieurs",
@@ -1286,7 +1887,8 @@
        "lvlLabel": "Culture",
        "d": "Épisode de culture SII : Ingénieurs.",
        "badge": "SII",
-       "texte": "Podcast audio SII. Ingénieurs. Épisode de culture SII : Ingénieurs."
+       "texte": "Podcast audio SII. Ingénieurs. Épisode de culture SII : Ingénieurs.",
+       "duree": "25 min"
       },
       {
        "t": "Incertitudes de mesure",
@@ -1295,7 +1897,8 @@
        "lvlLabel": "Culture",
        "d": "Épisode de culture SII : Incertitudes de mesure.",
        "badge": "SII",
-       "texte": "Podcast audio SII. Incertitudes de mesure. Épisode de culture SII : Incertitudes de mesure."
+       "texte": "Podcast audio SII. Incertitudes de mesure. Épisode de culture SII : Incertitudes de mesure.",
+       "duree": "21 min"
       },
       {
        "t": "Roulements à billes",
@@ -1304,7 +1907,8 @@
        "lvlLabel": "Culture",
        "d": "Culture SII.",
        "badge": "SII",
-       "texte": "Podcast audio SII. Roulements à billes. Culture SII."
+       "texte": "Podcast audio SII. Roulements à billes. Culture SII.",
+       "duree": "25 min"
       },
       {
        "t": "Circuits hydrauliques",
@@ -1313,11 +1917,14 @@
        "lvlLabel": "Culture",
        "d": "Culture SII.",
        "badge": "SII",
-       "texte": "Podcast audio SII. Circuits hydrauliques. Culture SII."
+       "texte": "Podcast audio SII. Circuits hydrauliques. Culture SII.",
+       "duree": "25 min"
       }
      ]
     }
-   ]
+   ],
+   "type": "podcast",
+   "court": "Podcasts"
   },
   {
    "id": "gestion",
@@ -1339,7 +1946,8 @@
        "lvl": "1",
        "lvlLabel": "Tous",
        "d": "Synthèse globale des compétences, planning de révision et conseils méthodologiques pour la CPGE.",
-       "badge": "CPGE"
+       "badge": "CPGE",
+       "motif": "calendrier"
       },
       {
        "t": "Compétences SII CPGE",
@@ -1347,7 +1955,8 @@
        "lvl": "1",
        "lvlLabel": "1re/2e",
        "d": "Suivi interactif des compétences de Sciences Industrielles de l'Ingénieur.",
-       "badge": "SII"
+       "badge": "SII",
+       "motif": "engrenages"
       },
       {
        "t": "Compétences Maths CPGE",
@@ -1355,7 +1964,8 @@
        "lvl": "1",
        "lvlLabel": "1re/2e",
        "d": "Suivi interactif des compétences et savoir-faire en Mathématiques.",
-       "badge": "Maths"
+       "badge": "Maths",
+       "motif": "integrale"
       },
       {
        "t": "Compétences Physique / Chimie CPGE",
@@ -1363,7 +1973,8 @@
        "lvl": "1",
        "lvlLabel": "1re/2e",
        "d": "Suivi interactif des compétences en Physique et Chimie.",
-       "badge": "Physique"
+       "badge": "Physique",
+       "motif": "fiole"
       },
       {
        "t": "Compétences ITC CPGE",
@@ -1371,7 +1982,8 @@
        "lvl": "1",
        "lvlLabel": "1re/2e",
        "d": "Suivi interactif des compétences en Informatique pour Tous.",
-       "badge": "ITC"
+       "badge": "ITC",
+       "motif": "accolades"
       },
       {
        "t": "Compétences LVA CPGE",
@@ -1379,7 +1991,8 @@
        "lvl": "1",
        "lvlLabel": "1re/2e",
        "d": "Suivi interactif des compétences en Langue Vivante A.",
-       "badge": "Langues"
+       "badge": "Langues",
+       "motif": "bulle"
       },
       {
        "t": "Compétences Français / Philosophie CPGE",
@@ -1387,11 +2000,14 @@
        "lvl": "1",
        "lvlLabel": "1re/2e",
        "d": "Suivi interactif des compétences littéraires et méthodologiques.",
-       "badge": "Fr-Philo"
+       "badge": "Fr-Philo",
+       "motif": "livre"
       }
      ]
     }
-   ]
+   ],
+   "type": "methode",
+   "court": "Gestion"
   },
   {
    "id": "snt",
@@ -1413,7 +2029,8 @@
        "lvl": "s",
        "lvlLabel": "Seconde",
        "badge": "SNT",
-       "d": "Les notions de Python utiles toute l'année."
+       "d": "Les notions de Python utiles toute l'année.",
+       "motif": "accolades"
       },
       {
        "t": "Représentation des nombres",
@@ -1421,7 +2038,8 @@
        "lvl": "s",
        "lvlLabel": "Seconde",
        "badge": "SNT",
-       "d": "Binaire, hexadécimal, code Gray : comment un ordinateur représente les nombres."
+       "d": "Binaire, hexadécimal, code Gray : comment un ordinateur représente les nombres.",
+       "motif": "binaire"
       }
      ]
     },
@@ -1436,7 +2054,8 @@
        "lvl": "s",
        "lvlLabel": "Seconde",
        "badge": "SNT",
-       "d": "Découvrir le fonctionnement d'Internet : paquets, adresses IP, routage."
+       "d": "Découvrir le fonctionnement d'Internet : paquets, adresses IP, routage.",
+       "motif": "globe"
       },
       {
        "t": "Web",
@@ -1444,7 +2063,8 @@
        "lvl": "s",
        "lvlLabel": "Seconde",
        "badge": "SNT",
-       "d": "Les dessous du Web : HTML, CSS, HTTP."
+       "d": "Les dessous du Web : HTML, CSS, HTTP.",
+       "motif": "balises"
       },
       {
        "t": "Cartographie et GPS",
@@ -1452,7 +2072,8 @@
        "lvl": "s",
        "lvlLabel": "Seconde",
        "badge": "SNT",
-       "d": "Comprendre le fonctionnement des cartes et du GPS."
+       "d": "Comprendre le fonctionnement des cartes et du GPS.",
+       "motif": "repere"
       }
      ]
     },
@@ -1467,7 +2088,8 @@
        "lvl": "s",
        "lvlLabel": "Seconde",
        "badge": "SNT",
-       "d": "Comprendre le fonctionnement des réseaux sociaux."
+       "d": "Comprendre le fonctionnement des réseaux sociaux.",
+       "motif": "graphe"
       },
       {
        "t": "Données structurées",
@@ -1475,7 +2097,8 @@
        "lvl": "s",
        "lvlLabel": "Seconde",
        "badge": "SNT",
-       "d": "Comprendre la structuration des données : tables, descripteurs, formats."
+       "d": "Comprendre la structuration des données : tables, descripteurs, formats.",
+       "motif": "grille"
       }
      ]
     },
@@ -1490,7 +2113,8 @@
        "lvl": "s",
        "lvlLabel": "Seconde",
        "badge": "SNT",
-       "d": "Capteur, pixels, traitement : comprendre la photographie numérique."
+       "d": "Capteur, pixels, traitement : comprendre la photographie numérique.",
+       "motif": "appareil"
       },
       {
        "t": "Objets connectés",
@@ -1498,7 +2122,8 @@
        "lvl": "s",
        "lvlLabel": "Seconde",
        "badge": "SNT",
-       "d": "Capteurs, actionneurs et communication : comprendre l'Internet des objets."
+       "d": "Capteurs, actionneurs et communication : comprendre l'Internet des objets.",
+       "motif": "ondes"
       }
      ]
     },
@@ -1513,7 +2138,9 @@
        "lvl": "s",
        "lvlLabel": "Seconde",
        "badge": "SNT",
-       "d": "108 questions sur 3 niveaux : mode entraînement corrigé, mode examen chronométré et bilan."
+       "d": "108 questions sur 3 niveaux : mode entraînement corrigé, mode examen chronométré et bilan.",
+       "motif": "copie",
+       "type": "quiz"
       },
       {
        "t": "Créer une LAN et jouer en ligne",
@@ -1521,7 +2148,9 @@
        "lvl": "s",
        "lvlLabel": "Seconde",
        "badge": "SNT",
-       "d": "Réseau local, client-serveur et pair à pair, puis un quiz pour débloquer l'arène."
+       "d": "Réseau local, client-serveur et pair à pair, puis un quiz pour débloquer l'arène.",
+       "motif": "manette",
+       "type": "jeu"
       },
       {
        "t": "Escape game : Opération Cyclope",
@@ -1529,7 +2158,9 @@
        "lvl": "s",
        "lvlLabel": "Seconde",
        "badge": "SNT",
-       "d": "Huit salles, une par thème du programme, pour démasquer la taupe."
+       "d": "Huit salles, une par thème du programme, pour démasquer la taupe.",
+       "motif": "cadenas",
+       "type": "jeu"
       },
       {
        "t": "Atelier Rubik's Cube",
@@ -1537,11 +2168,18 @@
        "lvl": "s",
        "lvlLabel": "Seconde",
        "badge": "SNT",
-       "d": "Un Rubik's Cube en 3D pour comprendre ce qu'est un algorithme : notation, suite inverse et ordre d'une séquence."
+       "d": "Un Rubik's Cube en 3D pour comprendre ce qu'est un algorithme : notation, suite inverse et ordre d'une séquence.",
+       "motif": "rubik",
+       "type": "jeu",
+       "podcasts": [
+        "podcasts/#ITC_1A_14_nombre_de_Dieu_Rubik"
+       ]
       }
      ]
     }
-   ]
+   ],
+   "type": "snt",
+   "court": "SNT"
   }
  ]
 }
