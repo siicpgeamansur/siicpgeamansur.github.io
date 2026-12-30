@@ -144,6 +144,14 @@
        "badge": "SII"
       },
       {
+       "t": "Dessiner un schéma cinématique",
+       "u": "https://siicpgeamansur.github.io/mecanique/schema_cinematique.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Passer du schéma cinématique au graphe des liaisons et inversement, puis analyser un plan ou une maquette 3D : 28 mécanismes animés.",
+       "badge": "SII"
+      },
+      {
        "t": "Champ vectoriel d'un torseur",
        "u": "https://siicpgeamansur.github.io/mecanique/champ_vectoriel.html",
        "lvl": "1",
