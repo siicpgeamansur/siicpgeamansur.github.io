@@ -112,7 +112,8 @@ summary::-webkit-details-marker{display:none}
 .card{position:relative;display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem .6rem;overflow:hidden;
   box-shadow:var(--shadow);transition:transform .18s var(--ease),box-shadow .18s,border-color .18s}
 .card:hover{transform:translateY(-2px);box-shadow:var(--shadow-h);border-color:var(--k)}
-.mo{position:absolute;top:-6px;right:-8px;width:96px;height:96px;color:var(--k);opacity:.2;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;pointer-events:none;transition:opacity .2s,transform .3s var(--ease)}
+.card{isolation:isolate}
+.mo{position:absolute;z-index:-1;top:-6px;right:-10px;width:88px;height:88px;color:var(--k);opacity:.2;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;pointer-events:none;transition:opacity .2s,transform .3s var(--ease)}
 .card:hover .mo{opacity:.42;transform:rotate(-5deg) scale(1.05)}
 .meta{display:flex;gap:.3rem;flex-wrap:wrap;margin-bottom:.5rem}
 .tag{font-size:.74rem;font-weight:600;padding:.12rem .5rem;border-radius:999px;background:var(--subtle);color:var(--fg2);white-space:nowrap}
