@@ -192,6 +192,8 @@ mark{background:var(--mark);color:inherit;border-radius:2px;padding:0 1px}
 /* reprendre et favoris */
 .note{margin-top:1.400rem;padding:.8rem 1rem;border-radius:12px;background:color-mix(in srgb,var(--accent) 9%,var(--surface));border:1px solid color-mix(in srgb,var(--accent) 30%,var(--surface));font-size:.92rem}
 .note ul{list-style:none;display:grid;grid-template-columns:1fr 1fr 1.7fr;gap:.2rem 1.5rem;margin-top:.35rem;color:var(--fg2)}
+.who{margin-top:.5rem;padding-top:.45rem;border-top:1px solid color-mix(in srgb,var(--accent) 22%,var(--surface));font-size:.87rem;color:var(--fg2)}
+.who a,footer .mail a{color:var(--at);font-weight:600;overflow-wrap:anywhere}
 .note li b{color:var(--at)}
 .mine{display:grid;gap:.5rem;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem;margin-bottom:1.500rem;box-shadow:var(--shadow)}
 .mine>div{display:flex;align-items:center;gap:.4rem .5rem;flex-wrap:wrap}
@@ -370,6 +372,7 @@ footer ul a{text-decoration:none}footer ul a:hover{color:var(--accent)}
    <li><b>Préparer</b> un cours à venir, en classe inversée.</li>
    <li><b>Réviser</b>, une fois le cours relu, les TD refaits, les DS revus et les TP compris.</li>
   </ul>
+  <p class="who">M. Mansur, enseignant en PSI* à Jean-Baptiste Say et en MPSI à Fénelon Sainte-Marie · <a href="mailto:alexandre.mansur@ac-paris.fr">alexandre.mansur@ac-paris.fr</a></p>
  </section>
  <div class="bar">
   <div class="chips" role="group" aria-label="Niveau"><span>Niveau :</span>
@@ -395,7 +398,7 @@ footer ul a{text-decoration:none}footer ul a:hover{color:var(--accent)}
 <footer>
  <div class="wrap">
   <div class="fgrid">
-   <div><h4>SII &amp; ITC en CPGE — ressources interactives</h4><p>Simulateurs et ateliers autonomes en HTML/JavaScript pour comprendre les phénomènes physiques, géométriques et algorithmiques du programme. Chaque page fonctionne seule, sur ordinateur, tablette ou téléphone.</p></div>
+   <div><h4>SII &amp; ITC en CPGE — ressources interactives</h4><p>Simulateurs et ateliers autonomes en HTML/JavaScript pour comprendre les phénomènes physiques, géométriques et algorithmiques du programme. Chaque page fonctionne seule, sur ordinateur, tablette ou téléphone.</p><p class="mail" style="margin-top:.6rem">Contact : M. Mansur, <a href="mailto:alexandre.mansur@ac-paris.fr">alexandre.mansur@ac-paris.fr</a></p></div>
    <div><h4>Dépôts GitHub</h4><ul><!--REPOS--></ul></div>
    <div><h4>Astuces</h4><ul><li><kbd>/</kbd> pour rechercher, <kbd>Échap</kbd> pour effacer</li><li>La recherche porte aussi sur le contenu des pages (cours, activités, quiz).</li><li>« Copier le lien » partage la sélection en cours.</li><li>Le rond d’une carte passe de « faite » à « à revoir ». L’étoile l’ajoute aux favoris.</li><li>Ce suivi reste dans ce navigateur, sur cet appareil. <button class="link" id="raz" type="button">Effacer mon suivi</button></li></ul></div>
   </div>
