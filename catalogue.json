@@ -154,7 +154,8 @@
     "mecanique/animation_2R.html",
     "mecanique/rsg.html",
     "mecanique/loi_entree_sortie.html"
-   ]
+   ],
+   "motif": "roue"
   },
   {
    "id": "liaisons-mecanismes",
@@ -169,7 +170,8 @@
     "mecanique/champ_vectoriel.html",
     "podcasts/#SII_2A_13_theorie_mecanismes",
     "mecanique/TdM.html"
-   ]
+   ],
+   "motif": "pivot"
   },
   {
    "id": "statique-frottement",
@@ -183,7 +185,8 @@
     "podcasts/#SII_1A_12_frottement_hyperstatisme",
     "mecanique/arc-boutement.html",
     "mecanique/poulies_courroies_palan.html"
-   ]
+   ],
+   "motif": "cone"
   },
   {
    "id": "reducteurs-dynamique",
@@ -199,7 +202,8 @@
     "podcasts/#SII_2A_15_energetique",
     "mecanique/TEC.html",
     "mecanique/trapeze_de_vitesse.html"
-   ]
+   ],
+   "motif": "engrenages"
   },
   {
    "id": "solides-tournants",
@@ -213,7 +217,8 @@
     "mecanique/equation_differentielle_mouvement.html",
     "mecanique/equilibrage_dynamique.html",
     "mecanique/gyroscope.html"
-   ]
+   ],
+   "motif": "gyroscope"
   },
   {
    "id": "slci-modeliser",
@@ -227,7 +232,8 @@
     "SLCI/abaques_reponse_echelon_unitaire.html",
     "SLCI/identification_temporelle.html",
     "SLCI/performances.html"
-   ]
+   ],
+   "motif": "boucle"
   },
   {
    "id": "stabilite-correcteurs",
@@ -244,7 +250,8 @@
     "SLCI/asservissement_P_PI_PID.html",
     "podcasts/#SII_2A_19_reglages_systemes_instables",
     "SLCI/reglage_correcteurs.html"
-   ]
+   ],
+   "motif": "bode"
   },
   {
    "id": "capteurs-numerisation",
@@ -258,7 +265,8 @@
     "podcasts/#SII_1A_7_information_numerique",
     "SLCI/CAN_CNA.html",
     "podcasts/#SII_culture_incertitudes_mesure"
-   ]
+   ],
+   "motif": "codeur"
   },
   {
    "id": "moteurs-energie",
@@ -272,7 +280,8 @@
     "podcasts/#SII_2A_16_puissance_RdM",
     "SLCI/moteurs_electriques.html",
     "SLCI/identification_mcc.html"
-   ]
+   ],
+   "motif": "moteur"
   },
   {
    "id": "recherche-complexite",
@@ -287,7 +296,8 @@
     "podcasts/#ITC_1A_10_prouver_mesurer",
     "podcasts/#ITC_1A_11_complexite",
     "ITC/methodes_analyse_algorithmes.html"
-   ]
+   ],
+   "motif": "loupe"
   },
   {
    "id": "recursivite-tris",
@@ -300,7 +310,8 @@
     "ITC/recursivite.html",
     "podcasts/#ITC_1A_9_tris",
     "ITC/algorithmes_tri.html"
-   ]
+   ],
+   "motif": "recursion"
   },
   {
    "id": "graphes",
@@ -314,7 +325,8 @@
     "ITC/parcours_graphes.html",
     "podcasts/#ITC_1A_14_nombre_de_Dieu_Rubik",
     "SNT/atelier_rubiks_cube.html"
-   ]
+   ],
+   "motif": "graphe"
   },
   {
    "id": "dynamique-hachage",
@@ -327,7 +339,8 @@
     "ITC/tables_de_hachage.html",
     "podcasts/#ITC_2A_17_programmation_dynamique",
     "ITC/programmation_dynamique.html"
-   ]
+   ],
+   "motif": "grille"
   },
   {
    "id": "ia-jeux",
@@ -342,33 +355,8 @@
     "podcasts/#ITC_2A_20_theorie_des_jeux_2",
     "podcasts/#ITC_2A_21_theorie_des_jeux_3",
     "ITC/theorie_des_jeux.html"
-   ]
-  },
-  {
-   "id": "internet-web",
-   "t": "Internet et le Web",
-   "d": "Des paquets aux réseaux sociaux.",
-   "lvl": "s",
-   "discipline": "snt",
-   "etapes": [
-    "SNT/activite_snt_internet.html",
-    "SNT/activite_snt_Web.html",
-    "SNT/activite_snt_reseaux_sociaux.html",
-    "SNT/activite_snt_lan.html"
-   ]
-  },
-  {
-   "id": "objets-donnees",
-   "t": "Images, objets et données",
-   "d": "Photo numérique, GPS, objets connectés et tables.",
-   "lvl": "s",
-   "discipline": "snt",
-   "etapes": [
-    "SNT/activite_snt_photographie_numerique.html",
-    "SNT/activite_snt_carte_GPS.html",
-    "SNT/activite_snt_objets_connectes.html",
-    "SNT/activite_snt_donnees_structurees.html"
-   ]
+   ],
+   "motif": "neurones"
   }
  ],
  "domains": [
@@ -474,7 +462,7 @@
      "color": "#0070B8",
      "pages": [
       {
-       "t": "Bras 2R et éolienne",
+       "t": "Surface atteignable par un point du mécanisme",
        "u": "https://siicpgeamansur.github.io/mecanique/animation_2R.html",
        "lvl": "1",
        "lvlLabel": "1re année",
@@ -495,6 +483,18 @@
        "motif": "roue",
        "podcasts": [
         "podcasts/#SII_1A_6_cinematique"
+       ]
+      },
+      {
+       "t": "Hydro-nettoyeur",
+       "u": "https://siicpgeamansur.github.io/mecanique/hydronettoyeur.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Visualiser l'hydro-nettoyeur vu en TD.",
+       "badge": "SII",
+       "motif": "goutte",
+       "podcasts": [
+        "podcasts/#SII_1A_10_transmissions"
        ]
       },
       {
@@ -525,45 +525,7 @@
     },
     {
      "id": null,
-     "title": "Cinétique et inertie",
-     "color": "#0070B8",
-     "pages": [
-      {
-       "t": "Matrices d'inertie et symétries",
-       "u": "https://siicpgeamansur.github.io/mecanique/cinetique.html",
-       "lvl": "2",
-       "lvlLabel": "2e année",
-       "d": "Comprendre comment la matrice d'inertie se simplifie selon la géométrie du solide.",
-       "badge": "SII",
-       "motif": "inertie",
-       "podcasts": [
-        "podcasts/#SII_2A_14_dynamique_PFD"
-       ]
-      }
-     ]
-    },
-    {
-     "id": null,
-     "title": "Énergie cinétique et TEC",
-     "color": "#0070B8",
-     "pages": [
-      {
-       "t": "Théorème de l'énergie cinétique (TEC)",
-       "u": "https://siicpgeamansur.github.io/mecanique/TEC.html",
-       "lvl": "2",
-       "lvlLabel": "2e année",
-       "d": "Choisir le point où écrire le théorème de l'énergie cinétique.",
-       "badge": "SII",
-       "motif": "eclair",
-       "podcasts": [
-        "podcasts/#SII_2A_15_energetique"
-       ]
-      }
-     ]
-    },
-    {
-     "id": null,
-     "title": "Statique, frottement et dynamique",
+     "title": "Statique et frottement",
      "color": "#0070B8",
      "pages": [
       {
@@ -601,6 +563,44 @@
        "podcasts": [
         "podcasts/#SII_2A_21_poulie_courroie_palan"
        ]
+      }
+     ]
+    },
+    {
+     "id": null,
+     "title": "Cinétique et inertie",
+     "color": "#0070B8",
+     "pages": [
+      {
+       "t": "Matrices d'inertie et symétries",
+       "u": "https://siicpgeamansur.github.io/mecanique/cinetique.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "Comprendre comment la matrice d'inertie se simplifie selon la géométrie du solide.",
+       "badge": "SII",
+       "motif": "inertie",
+       "podcasts": [
+        "podcasts/#SII_2A_14_dynamique_PFD"
+       ]
+      }
+     ]
+    },
+    {
+     "id": null,
+     "title": "Dynamique et TEC",
+     "color": "#0070B8",
+     "pages": [
+      {
+       "t": "Équations différentielles du mouvement",
+       "u": "https://siicpgeamansur.github.io/mecanique/equation_differentielle_mouvement.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "Établir et résoudre les équations différentielles du mouvement.",
+       "badge": "SII",
+       "motif": "ressort",
+       "podcasts": [
+        "podcasts/#SII_2A_14_dynamique_PFD"
+       ]
       },
       {
        "t": "Équilibrage dynamique d'un rotor",
@@ -610,18 +610,6 @@
        "d": "Visualiser l'équilibrage dynamique d'un rotor.",
        "badge": "SII",
        "motif": "rotor",
-       "podcasts": [
-        "podcasts/#SII_2A_14_dynamique_PFD"
-       ]
-      },
-      {
-       "t": "Équations différentielles du mouvement",
-       "u": "https://siicpgeamansur.github.io/mecanique/equation_differentielle_mouvement.html",
-       "lvl": "2",
-       "lvlLabel": "2e année",
-       "d": "Établir et résoudre les équations différentielles du mouvement.",
-       "badge": "SII",
-       "motif": "ressort",
        "podcasts": [
         "podcasts/#SII_2A_14_dynamique_PFD"
        ]
@@ -639,15 +627,15 @@
        ]
       },
       {
-       "t": "Hydro-nettoyeur",
-       "u": "https://siicpgeamansur.github.io/mecanique/hydronettoyeur.html",
-       "lvl": "1",
-       "lvlLabel": "1re année",
-       "d": "Visualiser l'hydro-nettoyeur vu en TD.",
+       "t": "Théorème de l'énergie cinétique (TEC)",
+       "u": "https://siicpgeamansur.github.io/mecanique/TEC.html",
+       "lvl": "2",
+       "lvlLabel": "2e année",
+       "d": "Choisir le point où écrire le théorème de l'énergie cinétique.",
        "badge": "SII",
-       "motif": "goutte",
+       "motif": "eclair",
        "podcasts": [
-        "podcasts/#SII_1A_10_transmissions"
+        "podcasts/#SII_2A_15_energetique"
        ]
       },
       {

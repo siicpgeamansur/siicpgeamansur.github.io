@@ -34,7 +34,7 @@ La liste des pages n'est écrite qu'à un seul endroit : **`catalogue.json`** (d
 1. Modifier `catalogue.json`.
    Pour un épisode de podcast, l'adresse est `https://siicpgeamansur.github.io/podcasts/#<fichier sans extension>` et la clé `texte` donne le texte indexé par la recherche (la page du lecteur n'est pas téléchargée).
    Champs facultatifs d'une page : `motif` (dessin en filigrane, à choisir parmi les `<symbol id="m-…">` de `outils/modele.html`), `type` (icône, à choisir dans `types` ; par défaut celui du domaine), `podcasts` (épisodes associés) et `duree` (épisodes).
-   Les parcours guidés se modifient dans la liste `parcours` : chaque étape est l'adresse d'une page sans `https://siicpgeamansur.github.io/`. Le script signale toute adresse inexistante.
+   Les parcours guidés se modifient dans la liste `parcours` : chaque étape est l'adresse d'une page sans `https://siicpgeamansur.github.io/`. La couleur et la pastille (Méca, SLCI, ITC…) viennent du domaine du premier simulateur ; `motif` choisit le dessin. Le script signale toute adresse inexistante.
 2. Lancer `python3 outils/construire.py` (Python 3.8+, aucune dépendance).
    Le script régénère `index.html` (cartes, menus, compteurs) et `search-index.json` (texte de chaque page, téléchargé depuis le site).
    Avec des clones locaux des dépôts : `python3 outils/construire.py --sources chemin/vers/les/clones`.

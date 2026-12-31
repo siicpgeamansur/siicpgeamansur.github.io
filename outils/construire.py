@@ -150,6 +150,7 @@ def verifier(cat, pages, motifs):
         if p.get('motif') and p['motif'] not in motifs: pb.append(f'{k} : motif inconnu « {p["motif"]} »')
         pb += [f'{k} : podcast introuvable {x}' for x in p.get('podcasts', []) if x not in pages]
     for q in cat.get('parcours', []):
+        if q.get('motif') and q['motif'] not in motifs: pb.append(f'parcours {q["id"]} : motif inconnu « {q["motif"]} »')
         pb += [f'parcours {q["id"]} : page introuvable {x}' for x in q['etapes'] if x not in pages]
     if pb: sys.exit('catalogue.json à corriger :\n  ' + '\n  '.join(pb))
 
@@ -184,14 +185,13 @@ def rendu_parcours(cat, pages):
         li = ''.join(f'<li data-k="{e(x)}"><a href="{e(BASE + x)}"><span aria-hidden="true">{cat["types"][p.get("type", d["type"])]["icone"]}</span>'
                      f'<span>{e(re.sub(r"^[0-9]+[.] ", "", p["t"]))}</span><i aria-hidden="true"></i></a></li>' for x, (p, d, g) in zip(q['etapes'], et))
         themes = ' '.join(dict.fromkeys(y for p, d, g in et for y in (d['id'], g.get('id')) if y and d['id'] != 'podcasts'))
-        h.append(f'<details class="pack" id="p-{q["id"]}" data-p="{q["id"]}" data-disc="{q["discipline"]}" data-n="{q["lvl"]}" data-t="{themes}" style="--c:{coul(cat, et)}">'
-                 f'<summary><span class="pt"><b>{e(q["t"])}</b><small>{niv.get(q["lvl"], "")} · <span class="pn">{len(et)} étapes</span></small></span><span class="pb" aria-hidden="true"><i></i></span></summary>'
+        dp = next((d for p, d, g in et if d['id'] != 'podcasts'), et[0][1])      # domaine du premier simulateur : couleur et pastille
+        motif = f'<svg class="mo" viewBox="0 0 64 64" aria-hidden="true"><use href="#m-{q["motif"]}"/></svg>' if q.get('motif') else ''
+        h.append(f'<details class="pack" id="p-{q["id"]}" data-p="{q["id"]}" data-disc="{q["discipline"]}" data-n="{q["lvl"]}" data-t="{themes}" style="--c:{dp["color"]}">'
+                 f'<summary>{motif}<span class="pk"><span aria-hidden="true">{cat["types"][dp["type"]]["icone"]}</span> {e(dp["court"])}</span><span class="pt"><b>{e(q["t"])}</b><small>{niv.get(q["lvl"], "")} · <span class="pn">{len(et)} étapes</span></small></span><span class="pb" aria-hidden="true"><i></i></span></summary>'
                  f'<p>{e(q["d"])}</p><ol>{li}</ol><button class="link plink" type="button">Copier le lien du parcours</button></details>')
     h.append('</div></details></section>')
     return '\n'.join(h)
-
-def coul(cat, etapes):
-    return next((d['color'] for p, d, g in etapes if d['id'] != 'podcasts'), '#0F766E')
 
 def rendu(cat):
     D, nav, cartes, depots = cat['domains'], [], [], []

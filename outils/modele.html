@@ -166,17 +166,20 @@ mark{background:var(--mark);color:inherit;border-radius:2px;padding:0 1px}
 #parcours h2{font-size:1.3rem}
 .sd{font-size:.88rem;color:var(--fg2)}
 .packs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:.6rem;align-items:start}
-.pack{background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow)}
-.pack[open]{border-color:var(--k)}
+.pack{position:relative;isolation:isolate;overflow:hidden;background:color-mix(in srgb,var(--c) 17%,var(--surface));border:1px solid color-mix(in srgb,var(--c) 45%,var(--surface));border-radius:10px;box-shadow:var(--shadow);transition:box-shadow .18s,border-color .18s}
+.pack:hover,.pack[open]{border-color:var(--k)}.pack:hover{box-shadow:var(--shadow-h)}
+[data-theme="dark"] .pack{background:color-mix(in srgb,var(--c) 30%,var(--surface))}
+.pack .mo{top:-4px;right:-6px;width:78px;height:78px;opacity:.3}
+.pk{display:inline-block;margin-bottom:.35rem;padding:.1rem .55rem;border-radius:999px;font-size:.76rem;font-weight:700;color:#fff;background:color-mix(in srgb,var(--c) 85%,#000)}
 .pack>summary{padding:.6rem .8rem;cursor:pointer;list-style:none;border-radius:10px}
 .pack>summary:hover b{color:var(--k)}
-.pt{display:block}.pt b{display:block;font-size:.95rem;line-height:1.3}.pt small{font-size:.79rem;color:var(--muted)}
-.pb{display:block;height:4px;border-radius:2px;background:var(--line);margin-top:.45rem;overflow:hidden}
+.pt{display:block}.pt b{display:block;font-size:.95rem;line-height:1.3}.pt small{font-size:.79rem;color:var(--fg2)}
+.pb{display:block;height:4px;border-radius:2px;background:color-mix(in srgb,var(--surface) 75%,transparent);margin-top:.45rem;overflow:hidden}
 .pb i{display:block;height:100%;width:0;background:var(--k);transition:width .3s var(--ease)}
 .pack>p{padding:0 .8rem;font-size:.86rem;color:var(--fg2)}
 .pack ol{list-style:none;padding:.4rem .4rem 0}
 .pack li a{display:flex;gap:.5rem;align-items:center;padding:.38rem .4rem;border-radius:7px;text-decoration:none;font-size:.89rem;line-height:1.3}
-.pack li a:hover{background:var(--subtle);color:var(--k)}
+.pack li a:hover{background:var(--surface);color:var(--k)}
 .pack li a>span:nth-child(2){flex:1}
 .pack li i,.tree i{flex:none;font-style:normal;font-weight:700;font-size:.85rem}
 .pack li i::before,.tree i::before{content:""}
@@ -361,6 +364,7 @@ footer ul a{text-decoration:none}footer ul a:hover{color:var(--accent)}
    <button class="chip" type="button" data-n="all" aria-pressed="true">Tous</button>
    <button class="chip" type="button" data-n="1" aria-pressed="false">1re année</button>
    <button class="chip" type="button" data-n="2" aria-pressed="false">2e année</button>
+   <button class="chip" type="button" data-n="s" aria-pressed="false">2de (SNT)</button>
   </div>
   <div class="chips" role="group" aria-label="Mon suivi"><span>Mon suivi :</span>
    <button class="chip" type="button" data-m="fav" aria-pressed="false">★ Favoris <span class="mn"></span></button>
@@ -623,7 +627,7 @@ footer ul a{text-decoration:none}footer ul a:hover{color:var(--accent)}
   const P = new URLSearchParams(location.search);
   if (P.get('t') && THEMES[P.get('t')]) { st.theme = P.get('t'); st.disc = THEMES[st.theme].discipline; }
   else if (P.get('d') && DISC[P.get('d')]) st.disc = P.get('d');
-  if (['1', '2'].includes(P.get('n'))) st.n = P.get('n');
+  if (['1', '2', 's'].includes(P.get('n'))) st.n = P.get('n');
   if (P.get('q')) { st.q = P.get('q'); q.value = st.q; }
   suivi(); apply(); repere();
   /* lien direct vers un parcours : ?p=reducteurs-dynamique */
