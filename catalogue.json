@@ -462,11 +462,11 @@
      "color": "#0070B8",
      "pages": [
       {
-       "t": "Surface atteignable par un point du mécanisme",
+       "t": "Trajectoires et surfaces atteignables par un point",
        "u": "https://siicpgeamansur.github.io/mecanique/animation_2R.html",
        "lvl": "1",
        "lvlLabel": "1re année",
-       "d": "Deux pivots en série, et l'ensemble des positions que peut atteindre leur extrémité. Bras plan 2R : modèles géométriques direct et inverse, espace de travail limité par des murs. Éolienne en 3D : portion de sphère atteinte par l'extrémité d'une pale quand la nacelle et le rotor tournent.",
+       "d": "Quelles positions un point d'un mécanisme peut-il atteindre ? Cinq mécanismes animés : bras plan 2R (modèles géométriques direct et inverse), éolienne (portion de sphère), mécanisme de Tchebychev (courbe de bielle quasi droite), robot à épaule déportée (tore) et robot SCARA avec butées (volume).",
        "badge": "SII",
        "motif": "bras",
        "podcasts": [
