@@ -152,6 +152,7 @@
     "mecanique/figures_geometrales.html",
     "podcasts/#SII_1A_6_cinematique",
     "mecanique/animation_2R.html",
+    "mecanique/vitesse_point.html",
     "mecanique/rsg.html",
     "mecanique/loi_entree_sortie.html"
    ],
@@ -469,6 +470,18 @@
        "d": "Quelles positions un point d'un mécanisme peut-il atteindre ? Cinq mécanismes animés : bras plan 2R (modèles géométriques direct et inverse), éolienne (portion de sphère), mécanisme de Tchebychev (courbe de bielle quasi droite), robot à épaule déportée (tore) et robot SCARA avec butées (volume).",
        "badge": "SII",
        "motif": "bras",
+       "podcasts": [
+        "podcasts/#SII_1A_6_cinematique"
+       ]
+      },
+      {
+       "t": "Vitesse d'un point",
+       "u": "https://siicpgeamansur.github.io/mecanique/vitesse_point.html",
+       "lvl": "1",
+       "lvlLabel": "1re année",
+       "d": "Calculer la vitesse d'un point : dérivation vectorielle, formule de Bour, relation de Varignon et composition des vitesses. Schémas à manipuler, choix de la méthode et 8 exercices corrigés, en plan et en 3D.",
+       "badge": "SII",
+       "motif": "vecteurs",
        "podcasts": [
         "podcasts/#SII_1A_6_cinematique"
        ]
