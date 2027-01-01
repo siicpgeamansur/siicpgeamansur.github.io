@@ -3,8 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SII & ITC en CPGE — Simulateurs et ateliers interactifs</title>
-<meta name="description" content="Simulateurs et ateliers interactifs de Sciences de l’ingénieur et d’Informatique pour la CPGE (PCSI, PSI, MPSI, MP) et podcasts de cours.">
+<title>SII et ITC en CPGE : simulateurs et cours interactifs</title>
+<meta name="description" content="Simulateurs, cours, exercices et quiz gratuits de sciences de l’ingénieur (SII) et d’informatique (ITC) pour la CPGE : MPSI, PCSI, PSI, MP. Podcasts de cours.">
+<link rel="canonical" href="https://siicpgeamansur.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SII et ITC en CPGE : simulateurs et cours interactifs">
+<meta property="og:description" content="Simulateurs, cours, exercices et quiz gratuits de sciences de l’ingénieur (SII) et d’informatique (ITC) pour la CPGE : MPSI, PCSI, PSI, MP. Podcasts de cours.">
+<meta property="og:url" content="https://siicpgeamansur.github.io/">
+<meta property="og:locale" content="fr_FR">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "SII & ITC en CPGE", "url": "https://siicpgeamansur.github.io/", "description": "Simulateurs, cours, exercices et quiz gratuits de sciences de l’ingénieur (SII) et d’informatique (ITC) pour la CPGE : MPSI, PCSI, PSI, MP. Podcasts de cours.", "inLanguage": "fr"}]}</script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="48x48">
 <script>/* anciens liens SNT de l’accueil commun */if(/[?&](d=snt|n=s)(&|$)/.test(location.search)||location.hash==='#snt')location.replace('SNT/');</script>
 <script>(function(){try{var t=localStorage.getItem('sii-theme')||localStorage.getItem('theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -61,7 +70,7 @@ kbd{font:600 .72rem 'IBM Plex Sans',sans-serif;border:1px solid var(--line);bord
 .hero.on{max-height:240px}
 .hero .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:1.4rem;padding-bottom:1.4rem;flex-wrap:wrap}
 .hero small{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;opacity:.85}
-.hero h1{font-size:1.7rem;line-height:1.2}
+.hero h2{font-size:1.7rem;line-height:1.2}
 .hero p{opacity:.92;max-width:720px}
 .hero button{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:8px;padding:.45rem .9rem;font-weight:600;cursor:pointer}
 
@@ -255,7 +264,7 @@ footer ul a{text-decoration:none}footer ul a:hover{color:var(--accent)}
 @media (max-width:900px){.fgrid{grid-template-columns:1fr}.right{width:100%;order:3}.search{flex:1;width:auto}nav.main{order:2}}
 @media (max-width:760px){.note ul{grid-template-columns:1fr}}
 @media (max-width:640px){.top .wrap{gap:.45rem}.brand{flex:1}nav.main{flex:1 1 100%;gap:0}.nl{padding:.35rem .5rem;font-size:.86rem}.dd-menu{min-width:230px}
-  .hero h1{font-size:1.35rem}.dom-h h2{font-size:1.2rem}.grid,.list{grid-template-columns:minmax(0,1fr)}.repo{display:none}.bar{margin:1rem 0 1.2rem}
+  .hero h2{font-size:1.35rem}.dom-h h2{font-size:1.2rem}.grid,.list{grid-template-columns:minmax(0,1fr)}.repo{display:none}.bar{margin:1rem 0 1.2rem}
   .grp{margin-bottom:.4rem}.sd{display:none}.packs{grid-template-columns:1fr}.fav,.st{width:40px;height:40px}.row .fav,.row .st{width:32px}.row .tag,.row p{display:none}.row h4{white-space:normal;line-height:1.25}
   .mine>div{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.mine b,.mine a{flex:none;max-width:70vw}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
@@ -340,7 +349,7 @@ footer ul a{text-decoration:none}footer ul a:hover{color:var(--accent)}
  <div class="wrap">
   <a class="brand" href="./" id="home">
    <svg viewBox="0 0 44 44" fill="none" aria-hidden="true"><rect width="44" height="44" rx="10" fill="#EBF5FC"/><ellipse cx="22" cy="22" rx="14" ry="9" transform="rotate(-28 22 22)" stroke="#0070B8" stroke-width="2.4"/><circle cx="13" cy="17" r="3.2" fill="#0070B8"/><circle cx="31" cy="16" r="3.2" fill="#00897B"/><circle cx="30" cy="28" r="3.2" fill="#673AB7"/><circle cx="15" cy="29" r="3.2" fill="#E65100"/><circle cx="22" cy="12" r="3.2" fill="#C2185B"/></svg>
-   <span><b>SII &amp; ITC en CPGE</b><small id="sub">Simulateurs interactifs</small></span>
+   <span><h1 style="all:unset"><b>SII &amp; ITC en CPGE</b></h1><small id="sub">Simulateurs interactifs</small></span>
   </a>
   <nav class="main" aria-label="Disciplines"><!--NAV--></nav>
   <div class="right">
@@ -358,7 +367,7 @@ footer ul a{text-decoration:none}footer ul a:hover{color:var(--accent)}
 </header>
 
 <section class="hero" id="hero" aria-live="polite">
- <div class="wrap"><div><small id="hk"></small><h1 id="ht"></h1><p id="hd"></p></div><button type="button" id="hb">← Tout afficher</button></div>
+ <div class="wrap"><div><small id="hk"></small><h2 id="ht"></h2><p id="hd"></p></div><button type="button" id="hb">← Tout afficher</button></div>
 </section>
 
 <div class="wrap cols">

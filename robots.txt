@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /outils/
+Disallow: /SNT/outils/
+
+Sitemap: https://siicpgeamansur.github.io/sitemap.xml
+Sitemap: https://siicpgeamansur.github.io/SNT/sitemap.xml

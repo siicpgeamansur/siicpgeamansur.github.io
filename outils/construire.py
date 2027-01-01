@@ -14,6 +14,7 @@ alors pas téléchargée (utile pour les épisodes de podcast, qui partagent la 
 Produit :
   index.html         page d'accueil (cartes statiques, filtrage instantané)
   search-index.json  texte de chaque page, pour la recherche plein texte
+  sitemap.xml        liste des pages du catalogue, pour Google (signalée dans robots.txt)
 Aucune dépendance hors bibliothèque standard Python 3.8+.
 """
 import argparse, datetime, html, json, os, re, sys, unicodedata, urllib.request
@@ -101,6 +102,7 @@ def replie(s):
     return ''.join(c for c in s if unicodedata.category(c) != 'Mn').lower()
 
 def texte_page(source):
+    source = re.sub(r'<script type="application/ld\+json">.*?</script>', '', source, flags=re.S)      # données pour Google, pas du texte de cours
     p = Texte(); p.feed(source)
     brut = html.unescape(''.join(p.parts))
     vus, lignes = set(), []
@@ -249,6 +251,15 @@ def rendu(cat):
     return total
 
 
+def plan_du_site(cat):
+    """sitemap.xml : l'accueil et toutes les pages du catalogue (les épisodes partagent la page du lecteur)"""
+    urls = dict.fromkeys([BASE] + [p['u'].split('#')[0] for d in cat['domains'] for g in d['groups'] for p in g['pages']])
+    with open(os.path.join(RACINE, 'sitemap.xml'), 'w', encoding='utf-8') as f:
+        f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                + ''.join(f'  <url><loc>{e(u)}</loc></url>\n' for u in urls) + '</urlset>\n')
+    return len(urls)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     ap.add_argument('--sources', help='dossier contenant les clones des dépôts (mecanique, SLCI, ITC…)')
@@ -257,6 +268,7 @@ def main():
     cat = json.load(open(os.path.join(RACINE, 'catalogue.json'), encoding='utf-8'))
     n = rendu(cat)
     print(f'index.html : {n} cartes')
+    print(f'sitemap.xml : {plan_du_site(cat)} adresses')
     if a.sans_index: return
     brutes, erreurs = [], []
     for d in cat['domains']:

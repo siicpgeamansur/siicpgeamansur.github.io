@@ -40,7 +40,14 @@ La liste des pages n'est écrite qu'à un seul endroit : **`catalogue.json`** (d
    Le script régénère `index.html` (cartes, menus, compteurs) et `search-index.json` (texte de chaque page, téléchargé depuis le site).
    Avec des clones locaux des dépôts : `python3 outils/construire.py --sources chemin/vers/les/clones`.
    Pour ne régénérer que la page : `--sans-index`.
-3. Publier `catalogue.json`, `index.html` et `search-index.json`.
+3. Publier `catalogue.json`, `index.html`, `search-index.json` et `sitemap.xml`.
+
+## Référencement dans Google
+
+- `sitemap.xml` (généré par le script) liste l’accueil et toutes les pages du catalogue ; `robots.txt` le signale, ainsi que celui de la SNT. Une page absente du catalogue n’y figure pas.
+- Chaque page porte dans son `<head>` un `<title>` qui commence par les mots que l’on cherche (« Diagramme de Bode : traceur en ligne… — SII CPGE »), une `description` d’environ 150 caractères, son adresse `canonical`, les balises `og:` et un bloc `application/ld+json` (fil d’Ariane). Pour une nouvelle page, copier ce bloc depuis une page voisine et adapter les textes et les adresses.
+- Le titre affiché dans la barre du haut est un `<h1>`.
+- Une page déplacée garde une redirection immédiate avec l’adresse `canonical` de la nouvelle page, sans `noindex`.
 
 Le gabarit de la page se trouve dans `outils/modele.html` ; ne pas modifier `index.html` à la main (il serait écrasé à la prochaine génération).
 
