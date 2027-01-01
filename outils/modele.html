@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SII & ITC en CPGE — Simulateurs et ateliers interactifs</title>
-<meta name="description" content="Simulateurs et ateliers interactifs de Sciences de l’ingénieur et d’Informatique pour la CPGE (PCSI, PSI, MPSI, MP), podcasts de cours et activités SNT de seconde.">
+<meta name="description" content="Simulateurs et ateliers interactifs de Sciences de l’ingénieur et d’Informatique pour la CPGE (PCSI, PSI, MPSI, MP) et podcasts de cours.">
+<script>/* anciens liens SNT de l’accueil commun */if(/[?&](d=snt|n=s)(&|$)/.test(location.search)||location.hash==='#snt')location.replace('SNT/');</script>
 <script>(function(){try{var t=localStorage.getItem('sii-theme')||localStorage.getItem('theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,6 +32,8 @@ button{font:inherit;color:inherit}
 nav.main{display:flex;gap:.15rem;flex-wrap:wrap;align-items:center;flex:1}
 .nl{background:none;border:0;padding:.45rem .7rem;border-radius:7px;font-weight:600;font-size:.92rem;cursor:pointer;color:var(--fg2)}
 .nl:hover{background:var(--subtle);color:var(--fg)}
+a.nl{text-decoration:none;border:1px solid color-mix(in srgb,#2E7D32 45%,var(--line));color:#2E7D32;margin-left:.35rem}a.nl:hover{color:#2E7D32}
+[data-theme="dark"] a.nl{color:#81C784}
 .nl[aria-pressed="true"]{color:var(--at);background:color-mix(in srgb,var(--accent) 10%,transparent)}
 .dd{position:relative}
 .dd-menu{position:absolute;top:calc(100% + 4px);left:0;min-width:250px;background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow-h);padding:.35rem;
@@ -377,7 +380,6 @@ footer ul a{text-decoration:none}footer ul a:hover{color:var(--accent)}
    <button class="chip" type="button" data-n="all" aria-pressed="true">Tous</button>
    <button class="chip" type="button" data-n="1" aria-pressed="false">1re année</button>
    <button class="chip" type="button" data-n="2" aria-pressed="false">2e année</button>
-   <button class="chip" type="button" data-n="s" aria-pressed="false">2de (SNT)</button>
   </div>
   <div class="chips" role="group" aria-label="Mon suivi"><span>Mon suivi :</span>
    <button class="chip" type="button" data-m="fav" aria-pressed="false">★ Favoris <span class="mn"></span></button>
@@ -411,7 +413,7 @@ footer ul a{text-decoration:none}footer ul a:hover{color:var(--accent)}
   'use strict';
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
   const THEMES = JSON.parse($('#themes').textContent);
-  const DISC = { all: ['Simulateurs interactifs', '#0070B8'], sii: ['Sciences de l’ingénieur', '#0070B8'], itc: ['Informatique (ITC)', '#E65100'], podcasts: ['Podcasts SII & ITC', '#0284C7'], gestion: ['Gestion & compétences', '#C2185B'], snt: ['SNT — Seconde', '#2E7D32'] };
+  const DISC = { all: ['Simulateurs interactifs', '#0070B8'], sii: ['Sciences de l’ingénieur', '#0070B8'], itc: ['Informatique (ITC)', '#E65100'], podcasts: ['Podcasts SII & ITC', '#0284C7'], gestion: ['Gestion & compétences', '#C2185B'] };
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
   const fold = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/œ/g, 'oe').replace(/æ/g, 'ae').toLowerCase();
   const foldKeep = s => s.split('').map(ch => { const f = fold(ch); return f.length === 1 ? f : (f[0] || ch); }).join('');
@@ -592,7 +594,7 @@ footer ul a{text-decoration:none}footer ul a:hover{color:var(--accent)}
     if (document.startViewTransition && !reduce.matches) document.startViewTransition(fn); else fn();
   }
   function ui() {
-    $$('nav.main .nl').forEach(b => b.setAttribute('aria-pressed', b.dataset.disc === st.disc ? 'true' : 'false'));
+    $$('nav.main button.nl').forEach(b => b.setAttribute('aria-pressed', b.dataset.disc === st.disc ? 'true' : 'false'));
     $$('.chip').forEach(b => b.setAttribute('aria-pressed', (b.dataset.m ? b.dataset.m === st.m : b.dataset.n === st.n) ? 'true' : 'false'));
     const t = st.theme && THEMES[st.theme], col = t ? t.color : (DISC[st.disc] || DISC.all)[1];
     document.documentElement.style.setProperty('--accent', col);
@@ -610,7 +612,7 @@ footer ul a{text-decoration:none}footer ul a:hover{color:var(--accent)}
   function setTheme(id) { withTransition(() => { st.theme = id; st.disc = THEMES[id] ? THEMES[id].discipline : 'all'; apply(); }); closeMenus(); scrollTo({ top: 0, behavior: reduce.matches ? 'auto' : 'smooth' }); }
   function closeMenus() { $$('.dd').forEach(d => d.classList.remove('open')); if (document.activeElement && document.activeElement.closest('.dd-menu')) document.activeElement.blur(); }
 
-  $$('nav.main .nl').forEach(b => b.addEventListener('click', () => { const dd = b.parentNode.classList.contains('dd') ? b.parentNode : null, was = dd && dd.classList.contains('open');
+  $$('nav.main button.nl').forEach(b => b.addEventListener('click', () => { const dd = b.parentNode.classList.contains('dd') ? b.parentNode : null, was = dd && dd.classList.contains('open');
     setDisc(b.dataset.disc); if (dd && !was && matchMedia('(hover: none)').matches) dd.classList.add('open'); }));
   document.addEventListener('click', e => { if (!e.target.closest('.dd')) $$('.dd').forEach(d => d.classList.remove('open')); });
   $$('.dd-menu button').forEach(b => b.addEventListener('click', () => setTheme(b.dataset.t)));
@@ -640,7 +642,7 @@ footer ul a{text-decoration:none}footer ul a:hover{color:var(--accent)}
   const P = new URLSearchParams(location.search);
   if (P.get('t') && THEMES[P.get('t')]) { st.theme = P.get('t'); st.disc = THEMES[st.theme].discipline; }
   else if (P.get('d') && DISC[P.get('d')]) st.disc = P.get('d');
-  if (['1', '2', 's'].includes(P.get('n'))) st.n = P.get('n');
+  if (['1', '2'].includes(P.get('n'))) st.n = P.get('n');
   if (P.get('q')) { st.q = P.get('q'); q.value = st.q; }
   suivi(); apply(); repere();
   /* lien direct vers un parcours : ?p=reducteurs-dynamique */

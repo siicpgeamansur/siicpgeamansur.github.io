@@ -13,7 +13,8 @@ Ce dépôt contient la page d'accueil qui regroupe toutes les ressources interac
 | Informatique (ITC) | CPGE 1re et 2e année | [ITC](https://github.com/siicpgeamansur/ITC) |
 | Podcasts : synthèses audio ITC (1re et 2e année) et série de cours SII (21 épisodes) | CPGE 1re et 2e année | [podcasts](https://github.com/siicpgeamansur/podcasts) |
 | Gestion : compétences et révisions | CPGE | [gestion](https://github.com/siicpgeamansur/gestion) |
-| SNT | Seconde | [SNT](https://github.com/siicpgeamansur/SNT) |
+
+La **SNT** (classe de seconde) a son propre site : page d’accueil [siicpgeamansur.github.io/SNT](https://siicpgeamansur.github.io/SNT/), catalogue, recherche et suivi dans le dépôt [SNT](https://github.com/siicpgeamansur/SNT). L’accueil CPGE n’y renvoie que par le bouton « SNT (2de) » (liste `liens` de `catalogue.json`).
 
 ## Fonctionnement de la page d'accueil
 

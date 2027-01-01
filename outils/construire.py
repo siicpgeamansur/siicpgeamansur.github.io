@@ -23,7 +23,7 @@ ICI = os.path.dirname(os.path.abspath(__file__))
 RACINE = os.path.dirname(ICI)
 BASE = 'https://siicpgeamansur.github.io/'
 ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>'
-ACTION = {'sii': 'Lancer la simulation', 'itc': 'Lancer l’atelier', 'podcasts': 'Écouter', 'gestion': 'Ouvrir', 'snt': 'Ouvrir l’activité'}
+ACTION = {'sii': 'Lancer la simulation', 'itc': 'Lancer l’atelier', 'podcasts': 'Écouter', 'gestion': 'Ouvrir'}
 MAX_TEXTE = 9000          # caractères de texte conservés par page (pour les extraits)
 
 
@@ -177,7 +177,7 @@ def ligne(d, g, p):
 
 def rendu_parcours(cat, pages):
     if not cat.get('parcours'): return ''
-    niv = {'1': '1re année', '2': '2e année', 's': 'Seconde'}
+    niv = {'1': '1re année', '2': '2e année'}
     h = ['<section class="dom" id="parcours" style="--c:#0F766E"><details class="grp" data-id="parcours" open><summary><h2>Parcours guidés</h2>'
          '<span class="sd">Podcasts et simulateurs d’un même chapitre, dans l’ordre pour réviser.</span></summary><div class="packs">']
     for q in cat['parcours']:
@@ -202,7 +202,7 @@ def rendu(cat):
     for d in D: par_disc.setdefault(d['discipline'], []).append(d)
     nb = lambda d: sum(len(g['pages']) for g in d['groups'])
     nav.append('<button class="nl" type="button" data-disc="all" aria-pressed="true">Tout</button>')
-    libelles = {'sii': 'SII', 'itc': 'ITC', 'podcasts': 'Podcasts', 'gestion': 'Gestion CPGE', 'snt': 'SNT (2de)'}
+    libelles = {'sii': 'SII', 'itc': 'ITC', 'podcasts': 'Podcasts', 'gestion': 'Gestion CPGE'}
     for disc, doms in par_disc.items():
         items = []
         for d in doms:
@@ -217,6 +217,8 @@ def rendu(cat):
             nav.append(f'<div class="dd"><button class="nl" type="button" data-disc="{disc}" aria-pressed="false" aria-haspopup="true">{lab} ▾</button><div class="dd-menu">{menu}</div></div>')
         else:
             nav.append(f'<button class="nl" type="button" data-disc="{disc}" aria-pressed="false">{lab}</button>')
+    for l in cat.get('liens', []):                                         # sites voisins, hors catalogue (SNT)
+        nav.append(f'<a class="nl" href="{e(l["u"])}" title="{e(l["d"])}">{e(l["t"])} →</a>')
     sauts = ['<a href="#parcours" style="--c:#0F766E">Parcours</a>'] if cat.get('parcours') else []
     for d in D:
         c = d['color']

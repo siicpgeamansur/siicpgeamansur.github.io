@@ -1,4 +1,11 @@
 {
+ "liens": [
+  {
+   "t": "SNT (2de)",
+   "u": "SNT/",
+   "d": "Site de SNT, pour la classe de seconde"
+  }
+ ],
  "themes": {
   "sii-mecanique": {
    "discipline": "sii",
@@ -133,10 +140,6 @@
   "methode": {
    "icone": "🧭",
    "nom": "Méthode"
-  },
-  "snt": {
-   "icone": "💡",
-   "nom": "Activité SNT"
   }
  },
  "parcours": [
@@ -317,15 +320,14 @@
   {
    "id": "graphes",
    "t": "Graphes",
-   "d": "Parcours, plus courts chemins, et le Rubik’s Cube.",
+   "d": "Parcours, plus courts chemins, et le nombre de Dieu du Rubik’s Cube.",
    "lvl": "1",
    "discipline": "itc",
    "etapes": [
     "podcasts/#ITC_1A_13_graphes",
     "ITC/dfs_bfs_dijkstra.html",
     "ITC/parcours_graphes.html",
-    "podcasts/#ITC_1A_14_nombre_de_Dieu_Rubik",
-    "SNT/atelier_rubiks_cube.html"
+    "podcasts/#ITC_1A_14_nombre_de_Dieu_Rubik"
    ],
    "motif": "graphe"
   },
@@ -2009,178 +2011,6 @@
    ],
    "type": "methode",
    "court": "Gestion"
-  },
-  {
-   "id": "snt",
-   "discipline": "snt",
-   "kicker": "Lycée — Seconde",
-   "title": "SNT — Sciences numériques et technologie",
-   "color": "#2E7D32",
-   "desc": "Activités interactives pour découvrir les thèmes du programme de seconde, s'entraîner et se tester.",
-   "repo": "https://github.com/siicpgeamansur/SNT",
-   "groups": [
-    {
-     "id": null,
-     "title": "Fondamentaux",
-     "color": "#2E7D32",
-     "pages": [
-      {
-       "t": "Python",
-       "u": "https://siicpgeamansur.github.io/SNT/activite_snt_python.html",
-       "lvl": "s",
-       "lvlLabel": "Seconde",
-       "badge": "SNT",
-       "d": "Les notions de Python utiles toute l'année.",
-       "motif": "accolades"
-      },
-      {
-       "t": "Représentation des nombres",
-       "u": "https://siicpgeamansur.github.io/SNT/activite_snt_representation_nombres.html",
-       "lvl": "s",
-       "lvlLabel": "Seconde",
-       "badge": "SNT",
-       "d": "Binaire, hexadécimal, code Gray : comment un ordinateur représente les nombres.",
-       "motif": "binaire"
-      }
-     ]
-    },
-    {
-     "id": null,
-     "title": "Le Web et Internet",
-     "color": "#2E7D32",
-     "pages": [
-      {
-       "t": "Internet",
-       "u": "https://siicpgeamansur.github.io/SNT/activite_snt_internet.html",
-       "lvl": "s",
-       "lvlLabel": "Seconde",
-       "badge": "SNT",
-       "d": "Découvrir le fonctionnement d'Internet : paquets, adresses IP, routage.",
-       "motif": "globe"
-      },
-      {
-       "t": "Web",
-       "u": "https://siicpgeamansur.github.io/SNT/activite_snt_Web.html",
-       "lvl": "s",
-       "lvlLabel": "Seconde",
-       "badge": "SNT",
-       "d": "Les dessous du Web : HTML, CSS, HTTP.",
-       "motif": "balises"
-      },
-      {
-       "t": "Cartographie et GPS",
-       "u": "https://siicpgeamansur.github.io/SNT/activite_snt_carte_GPS.html",
-       "lvl": "s",
-       "lvlLabel": "Seconde",
-       "badge": "SNT",
-       "d": "Comprendre le fonctionnement des cartes et du GPS.",
-       "motif": "repere"
-      }
-     ]
-    },
-    {
-     "id": null,
-     "title": "Données et société",
-     "color": "#2E7D32",
-     "pages": [
-      {
-       "t": "Réseaux sociaux",
-       "u": "https://siicpgeamansur.github.io/SNT/activite_snt_reseaux_sociaux.html",
-       "lvl": "s",
-       "lvlLabel": "Seconde",
-       "badge": "SNT",
-       "d": "Comprendre le fonctionnement des réseaux sociaux.",
-       "motif": "graphe"
-      },
-      {
-       "t": "Données structurées",
-       "u": "https://siicpgeamansur.github.io/SNT/activite_snt_donnees_structurees.html",
-       "lvl": "s",
-       "lvlLabel": "Seconde",
-       "badge": "SNT",
-       "d": "Comprendre la structuration des données : tables, descripteurs, formats.",
-       "motif": "grille"
-      }
-     ]
-    },
-    {
-     "id": null,
-     "title": "Objets et images numériques",
-     "color": "#2E7D32",
-     "pages": [
-      {
-       "t": "Photographie numérique",
-       "u": "https://siicpgeamansur.github.io/SNT/activite_snt_photographie_numerique.html",
-       "lvl": "s",
-       "lvlLabel": "Seconde",
-       "badge": "SNT",
-       "d": "Capteur, pixels, traitement : comprendre la photographie numérique.",
-       "motif": "appareil"
-      },
-      {
-       "t": "Objets connectés",
-       "u": "https://siicpgeamansur.github.io/SNT/activite_snt_objets_connectes.html",
-       "lvl": "s",
-       "lvlLabel": "Seconde",
-       "badge": "SNT",
-       "d": "Capteurs, actionneurs et communication : comprendre l'Internet des objets.",
-       "motif": "ondes"
-      }
-     ]
-    },
-    {
-     "id": null,
-     "title": "S'entraîner et jouer",
-     "color": "#2E7D32",
-     "pages": [
-      {
-       "t": "Entraînement SNT en Python",
-       "u": "https://siicpgeamansur.github.io/SNT/entrainement_snt_interro_ds.html",
-       "lvl": "s",
-       "lvlLabel": "Seconde",
-       "badge": "SNT",
-       "d": "108 questions sur 3 niveaux : mode entraînement corrigé, mode examen chronométré et bilan.",
-       "motif": "copie",
-       "type": "quiz"
-      },
-      {
-       "t": "Créer une LAN et jouer en ligne",
-       "u": "https://siicpgeamansur.github.io/SNT/activite_snt_lan.html",
-       "lvl": "s",
-       "lvlLabel": "Seconde",
-       "badge": "SNT",
-       "d": "Réseau local, client-serveur et pair à pair, puis un quiz pour débloquer l'arène.",
-       "motif": "manette",
-       "type": "jeu"
-      },
-      {
-       "t": "Escape game : Opération Cyclope",
-       "u": "https://siicpgeamansur.github.io/SNT/escape_game_snt.html",
-       "lvl": "s",
-       "lvlLabel": "Seconde",
-       "badge": "SNT",
-       "d": "Huit salles, une par thème du programme, pour démasquer la taupe.",
-       "motif": "cadenas",
-       "type": "jeu"
-      },
-      {
-       "t": "Atelier Rubik's Cube",
-       "u": "https://siicpgeamansur.github.io/SNT/atelier_rubiks_cube.html",
-       "lvl": "s",
-       "lvlLabel": "Seconde",
-       "badge": "SNT",
-       "d": "Un Rubik's Cube en 3D pour comprendre ce qu'est un algorithme : notation, suite inverse et ordre d'une séquence.",
-       "motif": "rubik",
-       "type": "jeu",
-       "podcasts": [
-        "podcasts/#ITC_1A_14_nombre_de_Dieu_Rubik"
-       ]
-      }
-     ]
-    }
-   ],
-   "type": "snt",
-   "court": "SNT"
   }
  ]
 }
