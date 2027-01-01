@@ -44,7 +44,7 @@ La liste des pages n'est écrite qu'à un seul endroit : **`catalogue.json`** (d
 
 ## Référencement dans Google
 
-- `sitemap.xml` (généré par le script) liste l’accueil et toutes les pages du catalogue ; `robots.txt` le signale, ainsi que celui de la SNT. Une page absente du catalogue n’y figure pas.
+- `sitemap.xml` (généré par le script) liste l’accueil et les pages du catalogue, sauf les podcasts (leur page demande à Google de ne pas l’afficher) ; `robots.txt` le signale, ainsi que celui de la SNT. Une page absente du catalogue n’y figure pas.
 - Chaque page porte dans son `<head>` un `<title>` qui commence par les mots que l’on cherche (« Diagramme de Bode : traceur en ligne… — SII CPGE »), une `description` d’environ 150 caractères, son adresse `canonical`, les balises `og:` et un bloc `application/ld+json` (fil d’Ariane). Pour une nouvelle page, copier ce bloc depuis une page voisine et adapter les textes et les adresses.
 - Le titre affiché dans la barre du haut est un `<h1>`.
 - Une page déplacée garde une redirection immédiate avec l’adresse `canonical` de la nouvelle page, sans `noindex`.

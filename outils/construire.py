@@ -252,8 +252,8 @@ def rendu(cat):
 
 
 def plan_du_site(cat):
-    """sitemap.xml : l'accueil et toutes les pages du catalogue (les épisodes partagent la page du lecteur)"""
-    urls = dict.fromkeys([BASE] + [p['u'].split('#')[0] for d in cat['domains'] for g in d['groups'] for p in g['pages']])
+    """sitemap.xml : l'accueil et les pages du catalogue, sauf les podcasts (page en « noindex », hors de Google)"""
+    urls = dict.fromkeys([BASE] + [p['u'].split('#')[0] for d in cat['domains'] if d['id'] != 'podcasts' for g in d['groups'] for p in g['pages']])
     with open(os.path.join(RACINE, 'sitemap.xml'), 'w', encoding='utf-8') as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                 + ''.join(f'  <url><loc>{e(u)}</loc></url>\n' for u in urls) + '</urlset>\n')
