@@ -138,8 +138,8 @@ def e(s): return html.escape(s or '', quote=True)
 def cle(u): return u[len(BASE):] if u.startswith(BASE) else u
 
 STATUT = '<button class="st" type="button" data-s="" aria-label="Marquer comme faite"></button>'
-ETOILE = ('<button class="fav" type="button" aria-pressed="false" aria-label="Ajouter aux favoris"><svg viewBox="0 0 24 24" aria-hidden="true">'
-          '<path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1L3.2 9.6l6.1-.8z"/></svg></button>')
+COEUR = ('<button class="fav" type="button" aria-pressed="false" aria-label="Ajouter aux favoris"><svg viewBox="0 0 24 24" aria-hidden="true">'
+          '<path d="M12 20.3C6.2 16 3 12.700 3 8.900A4.900 4.900 0 0 1 12 6.200 4.900 4.900 0 0 1 21 8.900c0 3.800-3.200 7.100-9 11.400z"/></svg></button>')
 LECTURE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>'
 
 def verifier(cat, pages, motifs):
@@ -163,7 +163,7 @@ def carte(cat, d, g, p, pages):
             f'{motif}<div class="meta"><span class="tag d"><span aria-hidden="true">{ty["icone"]}</span> {e(ty["nom"])}</span><span class="tag">{e(p.get("lvlLabel", ""))}</span></div>'
             f'<h4><a class="lk" href="{e(p["u"])}">{e(p["t"])}</a></h4>'
             f'<p>{e(p["d"])}</p><div class="hit"></div>' + (f'<div class="pods">{pods}</div>' if pods else '') +
-            f'<div class="go"><span class="act">{ACTION.get(d["discipline"], "Ouvrir")}{ARROW}</span>{ETOILE}{STATUT}</div></article>')
+            f'<div class="go"><span class="act">{ACTION.get(d["discipline"], "Ouvrir")}{ARROW}</span>{COEUR}{STATUT}</div></article>')
 
 def ligne(d, g, p):
     """épisode de podcast : une ligne de liste de lecture"""
@@ -173,7 +173,7 @@ def ligne(d, g, p):
     return (f'<div class="card row" data-k="{e(cle(p["u"]))}" data-d="{d["id"]}" data-g="{e(g.get("id") or "")}" data-disc="{d["discipline"]}" data-n="{e(p.get("lvl") or "")}" data-b="{e(p.get("badge") or "")} {e(p.get("lvlLabel") or "")} podcast">'
             f'<span class="play">{LECTURE}</span><span class="num">{num}</span>'
             f'<div class="rt"><h4><a class="lk" href="{e(p["u"])}" title="{e(p["d"])}">{e(titre)}</a></h4>' + (f'<p>{e(desc)}</p>' if desc else '') + '<div class="hit"></div></div>'
-            f'<span class="tag d">{e(p.get("badge", ""))}</span><span class="dur">{e(p.get("duree", ""))}</span>{ETOILE}{STATUT}</div>')
+            f'<span class="tag d">{e(p.get("badge", ""))}</span><span class="dur">{e(p.get("duree", ""))}</span>{COEUR}{STATUT}</div>')
 
 def rendu_parcours(cat, pages):
     if not cat.get('parcours'): return ''

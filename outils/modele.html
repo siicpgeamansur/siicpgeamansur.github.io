@@ -138,11 +138,11 @@ mark{background:var(--mark);color:inherit;border-radius:2px;padding:0 1px}
 .act svg{width:15px;height:15px;transition:transform .15s}
 .card:hover .act svg{transform:translateX(4px)}
 
-/* étoile et statut */
+/* cœur (favoris) et statut */
 .fav,.st{position:relative;z-index:1;flex:none;width:34px;height:34px;display:grid;place-items:center;border:0;background:none;border-radius:8px;cursor:pointer}
 .fav:hover,.st:hover{background:var(--subtle)}
 .fav svg{width:19px;height:19px;fill:none;stroke:var(--muted);stroke-width:1.800;stroke-linejoin:round}
-.fav[aria-pressed="true"] svg{fill:#F5B301;stroke:#C98A00}
+.fav[aria-pressed="true"] svg{fill:#E0245E;stroke:#B3164A}
 .st::before{content:"";box-sizing:border-box;width:20px;height:20px;border-radius:50%;border:2px dashed var(--muted);font:700 12px/16px 'IBM Plex Sans',sans-serif;text-align:center;color:#fff}
 .st[data-s="v"]::before{border-style:solid;border-color:var(--k)}
 .st[data-s="f"]::before{content:"✓";border:2px solid #15803D;background:#15803D}
@@ -382,7 +382,7 @@ footer ul a{text-decoration:none}footer ul a:hover{color:var(--accent)}
    <button class="chip" type="button" data-n="2" aria-pressed="false">2e année</button>
   </div>
   <div class="chips" role="group" aria-label="Mon suivi"><span>Mon suivi :</span>
-   <button class="chip" type="button" data-m="fav" aria-pressed="false">★ Favoris <span class="mn"></span></button>
+   <button class="chip" type="button" data-m="fav" aria-pressed="false">♥︎ Favoris <span class="mn"></span></button>
    <button class="chip" type="button" data-m="r" aria-pressed="false">↻ À revoir <span class="mn"></span></button>
    <button class="chip" type="button" data-m="new" aria-pressed="false">Pas encore vues</button>
   </div>
@@ -400,7 +400,7 @@ footer ul a{text-decoration:none}footer ul a:hover{color:var(--accent)}
   <div class="fgrid">
    <div><h4>SII &amp; ITC en CPGE — ressources interactives</h4><p>Simulateurs et ateliers autonomes en HTML/JavaScript pour comprendre les phénomènes physiques, géométriques et algorithmiques du programme. Chaque page fonctionne seule, sur ordinateur, tablette ou téléphone.</p><p class="mail" style="margin-top:.6rem">M. Mansur, enseignant en PSI* à Jean-Baptiste Say et en MPSI à Fénelon Sainte-Marie.<br>Contact : <a href="mailto:alexandre.mansur@ac-paris.fr">alexandre.mansur@ac-paris.fr</a></p></div>
    <div><h4>Dépôts GitHub</h4><ul><!--REPOS--></ul></div>
-   <div><h4>Astuces</h4><ul><li><kbd>/</kbd> pour rechercher, <kbd>Échap</kbd> pour effacer</li><li>La recherche porte aussi sur le contenu des pages (cours, activités, quiz).</li><li>« Copier le lien » partage la sélection en cours.</li><li>Le rond d’une carte passe de « faite » à « à revoir ». L’étoile l’ajoute aux favoris.</li><li>Ce suivi reste dans ce navigateur, sur cet appareil. <button class="link" id="raz" type="button">Effacer mon suivi</button></li></ul></div>
+   <div><h4>Astuces</h4><ul><li><kbd>/</kbd> pour rechercher, <kbd>Échap</kbd> pour effacer</li><li>La recherche porte aussi sur le contenu des pages (cours, activités, quiz).</li><li>« Copier le lien » partage la sélection en cours.</li><li>Le rond d’une carte passe de « faite » à « à revoir ». Le cœur l’ajoute aux favoris.</li><li>Ce suivi reste dans ce navigateur, sur cet appareil. <button class="link" id="raz" type="button">Effacer mon suivi</button></li></ul></div>
   </div>
   <div class="fbot"><span>Hébergé sur GitHub Pages — siicpgeamansur.github.io</span><span><!--STAMP--></span><span>Utilisation libre à des fins pédagogiques</span></div>
  </div>
@@ -456,7 +456,7 @@ footer ul a{text-decoration:none}footer ul a:hover{color:var(--accent)}
     const nr = cards.filter(c => S.s[c.k] === 'r').length;
     $('[data-m="fav"] .mn').textContent = S.fav.length || ''; $('[data-m="r"] .mn').textContent = nr || '';
     const lien = k => '<a href="' + esc(BYK.get(k).u) + '">' + (BYK.get(k).d === 'podcasts' ? '🎧 ' : '') + esc(BYK.get(k).t) + '</a>';
-    $('#mine').innerHTML = (S.rec.length ? '<div><b>Reprendre là où vous étiez</b>' + S.rec.map(lien).join('') + '</div>' : '') + (S.fav.length ? '<div><b>★ Favoris</b>' + S.fav.map(lien).join('') + '</div>' : '');
+    $('#mine').innerHTML = (S.rec.length ? '<div><b>Reprendre là où vous étiez</b>' + S.rec.map(lien).join('') + '</div>' : '') + (S.fav.length ? '<div><b>♥︎ Favoris</b>' + S.fav.map(lien).join('') + '</div>' : '');
     mine();
   }
   function mine() { $('#note').hidden = !!st.q || !!st.m || !!st.theme; $('#mine').hidden = !(S.rec.length || S.fav.length) || !!st.q || !!st.m || st.disc !== 'all'; }
@@ -587,7 +587,7 @@ footer ul a{text-decoration:none}footer ul a:hover{color:var(--accent)}
     if (IDX && terms.length) $('#ft').textContent = viaText ? '· ' + viaText + ' trouvée' + (viaText > 1 ? 's' : '') + ' dans le contenu' : '';
     else if (IDX) $('#ft').textContent = '';
     $('#empty').hidden = shown > 0;
-    $('#emptyT').innerHTML = st.q ? '<b>Aucune page</b> ne contient « ' + esc(st.q) + ' » dans cette sélection.' : st.m === 'fav' ? '<b>Aucun favori ici.</b> Cliquez sur l’étoile d’une carte pour l’épingler.' : st.m === 'r' ? '<b>Rien à revoir ici.</b> Cliquez sur le rond d’une carte pour la marquer.' : '<b>Aucune page trouvée</b> pour cette sélection.';
+    $('#emptyT').innerHTML = st.q ? '<b>Aucune page</b> ne contient « ' + esc(st.q) + ' » dans cette sélection.' : st.m === 'fav' ? '<b>Aucun favori ici.</b> Cliquez sur le cœur d’une carte pour l’épingler.' : st.m === 'r' ? '<b>Rien à revoir ici.</b> Cliquez sur le rond d’une carte pour la marquer.' : '<b>Aucune page trouvée</b> pour cette sélection.';
     ui(); url();
   }
   function withTransition(fn) {
