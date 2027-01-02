@@ -5,6 +5,7 @@ Source unique : catalogue.json (à la racine du dépôt). Pour ajouter une page 
 il suffit d'ajouter une entrée dans catalogue.json puis de relancer ce script.
 Une entrée peut fournir son propre texte de recherche (clé « texte ») : la page n'est
 alors pas téléchargée (utile pour les épisodes de podcast, qui partagent la même page).
+La clé « horsGoogle » garde la carte sur l'accueil, mais retire la page de sitemap.xml.
 
     python3 outils/construire.py                 # télécharge les pages depuis GitHub
     python3 outils/construire.py --sources ..    # lit les pages dans des clones locaux
@@ -252,8 +253,8 @@ def rendu(cat):
 
 
 def plan_du_site(cat):
-    """sitemap.xml : l'accueil et les pages du catalogue, sauf les podcasts (page en « noindex », hors de Google)"""
-    urls = dict.fromkeys([BASE] + [p['u'].split('#')[0] for d in cat['domains'] if d['id'] != 'podcasts' for g in d['groups'] for p in g['pages']])
+    """sitemap.xml : l'accueil et les pages du catalogue, sauf les podcasts et les pages « horsGoogle » (pages en « noindex »)"""
+    urls = dict.fromkeys([BASE] + [p['u'].split('#')[0] for d in cat['domains'] if d['id'] != 'podcasts' for g in d['groups'] for p in g['pages'] if not p.get('horsGoogle')])
     with open(os.path.join(RACINE, 'sitemap.xml'), 'w', encoding='utf-8') as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                 + ''.join(f'  <url><loc>{e(u)}</loc></url>\n' for u in urls) + '</urlset>\n')
