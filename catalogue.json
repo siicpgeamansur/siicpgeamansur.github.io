@@ -94,6 +94,14 @@
    "desc": "Optimisation par programmation dynamique, apprentissage automatique (k-NN, k-moyennes) et théorie des jeux.",
    "color": "#7C3AED",
    "gradient": "linear-gradient(135deg, #5B21B6 0%, #7C3AED 100%)"
+  },
+  "itc-revisions": {
+   "discipline": "itc",
+   "kicker": "ITC — Révisions",
+   "title": "Réviser tout le programme",
+   "desc": "Un escape game qui balaie les deux années, puis un bilan des compétences et un planning de révision.",
+   "color": "#7A3E9D",
+   "gradient": "linear-gradient(135deg, #4A2366 0%, #7A3E9D 100%)"
   }
  },
  "types": {
@@ -1330,6 +1338,24 @@
         "podcasts/#ITC_2A_19_theorie_des_jeux_1",
         "podcasts/#ITC_2A_20_theorie_des_jeux_2"
        ]
+      }
+     ]
+    },
+    {
+     "id": "itc-revisions",
+     "title": "Réviser tout le programme",
+     "color": "#7A3E9D",
+     "pages": [
+      {
+       "t": "Escape game : l’Algorithme des Fondateurs",
+       "u": "https://siicpgeamansur.github.io/ITC/escape_game_itc.html",
+       "lvl": "1",
+       "lvlLabel": "1re et 2e année",
+       "d": "83 énigmes dans l’univers de Harry Potter, avec six personnages au choix, pour réviser les deux années d’ITC. Bilan des compétences et planning de révision à la fin.",
+       "badge": "ITC",
+       "motif": "cadenas",
+       "type": "jeu",
+       "texte": "Escape game ITC, l’Algorithme des Fondateurs, Harry Potter, Poudlard. Révision de tout le programme d’informatique de CPGE, 1re et 2e année : bases de Python, algorithmique, tris, complexité, variant et invariant, entiers et flottants, hachage, graphes, Dijkstra, SQL, programmation dynamique, k plus proches voisins, k-moyennes, attracteurs, minimax. Bilan des compétences acquises, en cours ou non acquises, et planning de révision."
       }
      ]
     }
