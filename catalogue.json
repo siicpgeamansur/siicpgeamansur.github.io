@@ -39,6 +39,14 @@
    "color": "#3949AB",
    "gradient": "linear-gradient(135deg, #283593 0%, #3949AB 100%)"
   },
+  "sii-revisions": {
+   "discipline": "sii",
+   "kicker": "SII — Révisions",
+   "title": "Réviser la SII",
+   "desc": "Un jeu pour balayer les deux années de SII, avec bilan des compétences et planning de révision.",
+   "color": "#7A3E9D",
+   "gradient": "linear-gradient(135deg, #5B2C77 0%, #7A3E9D 100%)"
+  },
   "itc-bases": {
    "discipline": "itc",
    "kicker": "ITC — Thématique",
@@ -1075,6 +1083,36 @@
    ],
    "type": "syst",
    "court": "Syst"
+  },
+  {
+   "id": "sii-revisions",
+   "discipline": "sii",
+   "kicker": "SII — Révisions",
+   "title": "Réviser la SII",
+   "desc": "Un jeu pour balayer les deux années de SII, avec bilan des compétences et planning de révision.",
+   "color": "#7A3E9D",
+   "groups": [
+    {
+     "id": null,
+     "title": null,
+     "color": "#7A3E9D",
+     "pages": [
+      {
+       "t": "Escape game SII : deux mondes, huit pièces",
+       "u": "https://siicpgeamansur.github.io/gestion/escape_game_sii.html",
+       "lvl": "1",
+       "lvlLabel": "1re et 2e année",
+       "d": "140 énigmes et essais simulés dans l’univers de Rick et Morty ou de Zelda, avec douze personnages au choix, pour réviser les deux années de SII. Bilan des compétences et planning de révision à la fin.",
+       "badge": "SII",
+       "motif": "cadenas",
+       "type": "jeu",
+       "texte": "Escape game SII, deux mondes, huit pièces, Rick et Morty, Zelda, Hyrule. Révision de tout le programme de sciences de l’ingénieur de CPGE, 1re et 2e année : ingénierie système, exigences, analyse du cycle de vie, chaîne d’information, chaîne de puissance, diagramme d’états, liaisons, schéma cinématique, hyperstatisme, réducteur, train épicycloïdal, loi entrée-sortie, statique, frottement, arc-boutement, inertie, dynamique, énergie cinétique, équilibrage, asservissement, Laplace, Bode, stabilité, marges, correcteur PI, avance de phase, identification, échantillonnage, Euler, Newton, filtrage, intelligence artificielle, capteurs, multimètre, incertitudes, écarts, communication. Bilan des 88 compétences et planning de révision."
+      }
+     ]
+    }
+   ],
+   "type": "syst",
+   "court": "Jeu SII"
   },
   {
    "id": "itc",
