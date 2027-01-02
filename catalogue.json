@@ -889,7 +889,7 @@
        "lvl": "1",
        "lvlLabel": "1re année",
        "badge": "SII",
-       "d": "Échantillonnage, quantification, Shannon, bloqueur d'ordre zéro, discrétisation d'Euler et correcteur PI numérique.",
+       "d": "Échantillonnage, quantification, Shannon, bloqueur d'ordre zéro, Euler et PI numérique. Un drone à piloter par sa tension : binaire, quantifiée ou continue.",
        "motif": "escalier",
        "podcasts": [
         "podcasts/#SII_1A_7_information_numerique"
